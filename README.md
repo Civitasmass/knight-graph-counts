@@ -1,6 +1,7 @@
 # Counting on knight graphs
 
 [![Verify](https://github.com/Civitasmass/knight-graph-counts/actions/workflows/verify.yml/badge.svg)](https://github.com/Civitasmass/knight-graph-counts/actions/workflows/verify.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25203536.svg)](https://doi.org/10.5281/zenodo.25203536)
 
 Exact counts for the $n \times n$ knight graph $K_n$ (cells of an $n \times n$ board, adjacent by a knight's move):
 the number of longest cycles of the $7 \times 7$ board, and new values of the numbers of matchings, maximum

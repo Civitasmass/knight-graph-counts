@@ -99,4 +99,7 @@ $K_n$ = knight graph of the $n \times n$ board.
 
 ## Publication
 - Not submitted to the OEIS (its policy on AI-assisted contributions; see README).
-- Repository, archive and preprint: see README for the links once they exist.
+- Repository: https://github.com/Civitasmass/knight-graph-counts (public since 2026-12-15 00:49 JST).
+- Archive: Zenodo, release v1.0.0, DOI 10.5281/zenodo.25203537 (all versions: 10.5281/zenodo.25203536).
+- Preprint: `paper/knight_graph_counts.pdf`; deposit on Hexagon is the repository owner's step and had not
+  been made when this was written.
