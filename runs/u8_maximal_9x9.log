@@ -1,0 +1,11 @@
+pass8 9x9 mode=Maximal mod=256 residue=132 threads=4 secs=51.24
+pass8 9x9 mode=Maximal mod=255 residue=108 threads=4 secs=49.29
+pass8 9x9 mode=Maximal mod=253 residue=125 threads=4 secs=53.17
+pass8 9x9 mode=Maximal mod=251 residue=52 threads=4 secs=66.68
+pass8 9x9 mode=Maximal mod=247 residue=118 threads=4 secs=58.98
+pass8 9x9 mode=Maximal mod=241 residue=60 threads=4 secs=52.71
+pass8 9x9 mode=Maximal mod=239 residue=7 threads=4 secs=83.67
+pass8 9x9 mode=Maximal mod=233 residue=222 threads=4 secs=79.59
+pass8 9x9 mode=Maximal mod=229 residue=187 threads=4 secs=84.31
+pass8 9x9 mode=Maximal mod=227 residue=12 threads=4 secs=75.13
+RESULT maximal 9x9 value=188546271519433460868 moduli=[256, 255, 253, 251, 247, 241, 239, 233, 229] product_bits=72 value_bits=68 check_mod=227 check=OK finished=2026-12-14T23:21:05+09:00

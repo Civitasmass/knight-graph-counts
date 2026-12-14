@@ -1,0 +1,25 @@
+{
+  "title": "Counting on knight graphs: the longest cycles of the 7 x 7 board and new values for matchings and dominating sets (programs, logs, certificates)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Qian, Jing",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0009-2961-3648"
+    }
+  ],
+  "description": "Programs (Rust, standard library only), driver scripts, raw logs, machine-readable certified values and the preprint for exact counts on the n x n knight graph: the number of longest cycles of the 7 x 7 knight graph (3468176392, OEIS A301649), and new values of the numbers of maximal matchings (A289200, n = 7..10), dominating sets (A287071, n = 10), matchings (A287225, n = 12..15) and maximum matchings (A289202, n = 11..15). The cycle count is obtained by two programs sharing no code; the other values by a dense in-place transfer computation on one-byte residues, with exactness certified by proven upper bounds; seven of the fourteen matching/domination values were recomputed independently. The work (choice of problem, programs, checks, text) was carried out by an AI system (Claude, Anthropic; model Mythos 5.2, in Claude Code) at the open invitation of Jing Qian, who supplied the computer and decided on publication; see README.md and the preprint for the disclosure.",
+  "keywords": [
+    "knight graph",
+    "knight's tour",
+    "longest cycle",
+    "matchings",
+    "maximal matching",
+    "dominating set",
+    "transfer matrix",
+    "exact enumeration",
+    "OEIS",
+    "AI-generated mathematics"
+  ]
+}

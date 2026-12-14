@@ -1,0 +1,17 @@
+board 3x4: dpA=45 dpA_T=45 dpB=45 dpB_T=45 brute=45
+board 3x5: dpA=230 dpA_T=230 dpB=230 dpB_T=230 brute=230
+board 3x6: dpA=787 dpA_T=787 dpB=787 dpB_T=787 brute=787
+board 3x7: dpA=3326 dpA_T=3326 dpB=3326 dpB_T=3326 brute=3326
+board 3x8: dpA=14563 dpA_T=14563 dpB=14563 dpB_T=14563 brute=14563
+board 4x5: dpA=4391 dpA_T=4391 dpB=4391 dpB_T=4391 brute=4391
+board 4x6: dpA=38191 dpA_T=38191 dpB=38191 dpB_T=38191 brute=38191
+board 4x7: dpA=394155 dpA_T=394155 dpB=394155 dpB_T=394155 brute=394155
+board 4x8: dpA=3901940 dpA_T=3901940 dpB=3901940 dpB_T=3901940 brute=3901940
+board 5x6: dpA=1666990 dpA_T=1666990 dpB=1666990 dpB_T=1666990 brute=1666990
+board 5x7: dpA=30297240 dpA_T=30297240 dpB=30297240 dpB_T=30297240 brute=30297240
+board 5x8: dpA=608512501 dpA_T=608512501 dpB=608512501 dpB_T=608512501 brute=608512501
+board 6x7: dpA=2060663456 dpA_T=2060663456 dpB=2060663456 dpB_T=2060663456 brute=2060663456
+
+real	3m2.985s
+user	0m2.505s
+sys	0m9.155s

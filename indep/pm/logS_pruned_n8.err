@@ -1,0 +1,4 @@
+S 8x8 D=0 p=20 states=13161 elapsed 0.0s
+S 8x8 D=0 p=40 states=12870 elapsed 0.1s
+S 8x8 D=0 p=60 states=6 elapsed 0.1s
+S 8x8 D=0 p=64 states=1 elapsed 0.1s

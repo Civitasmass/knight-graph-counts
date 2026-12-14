@@ -1,0 +1,33 @@
+a(n) table: published | impl B exact (u256) | impl A (mod+CRT)
+1 1 ['B==pub']
+2 1 ['B==pub']
+3 47 ['B==pub']
+4 8617 ['B==pub']
+5 4437215 ['B==pub']
+6 18283403428 ['B==pub']
+7 478131755555352 ['B==pub']
+8 65146261730656227552 ['B==pub']
+9 51516890628947512147926356 ['B==pub']
+10 244151636345172523021724077440553 ['B==pub']
+11 6697138334086551576618194527162685383161 ['B==pub', 'A==pub', 'A==B']
+12 1063728448589768645046659074865171480315387206064 ['A==B']
+13 985551712070804058411218159242791830989962084285336525184 []
+A modulus checks (CRT residual moduli): {11: [], 12: [True, True], 13: [True, True]}
+BM (shift-based modular) residue checks at n=13: [True, True]
+
+b(n) table: published | unpruned max-plus DP (size,b) | pruned sparse DP | dense_b (CRT)
+1 1 maxsize 0 sources 1 agree ==pub
+2 1 maxsize 0 sources 1 agree ==pub
+3 2 maxsize 4 sources 3 agree ==pub
+4 16 maxsize 8 sources 3 agree ==pub
+5 644 maxsize 12 sources 3 agree ==pub
+6 10304 maxsize 18 sources 3 agree ==pub
+7 65113608 maxsize 24 sources 3 agree ==pub
+8 2849759680 maxsize 32 sources 3 agree ==pub
+9 118928612871184 maxsize 40 sources 3 agree ==pub
+10 58888109421793792 maxsize 50 sources 3 agree ==pub
+11 39590349016156548270368 maxsize 60 sources 3 agree 
+12 110398330187352570951589120 maxsize 72 sources 2 agree 
+13 978701703679153013743261536381760 maxsize None sources 1 agree 
+dense_b extra-modulus checks: {3: [True], 4: [True], 5: [True], 6: [True], 7: [True], 8: [True], 9: [True], 10: [True], 11: [True], 12: [True], 13: [True]}
+ALL OK

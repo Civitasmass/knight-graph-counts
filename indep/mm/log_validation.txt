@@ -1,0 +1,44 @@
+== reference A289200 n=1..6: 1, 1, 10, 538, 94868, 59059198
+== DP A (dp_a_sq.exe) n=1..6
+n=1 a(n)=1 peak_states=1 time=0.00s
+n=2 a(n)=1 peak_states=1 time=0.00s
+n=3 a(n)=10 peak_states=32 time=0.00s
+n=4 a(n)=538 peak_states=1118 time=0.00s
+n=5 a(n)=94868 peak_states=23282 time=0.02s
+n=6 a(n)=59059198 peak_states=441719 time=0.63s
+== DP B (dp_b.exe) n=1..6
+board=1x1 dpB a=1 peak_states=1 time=0.00s
+board=2x2 dpB a=1 peak_states=1 time=0.00s
+board=3x3 dpB a=10 peak_states=8 time=0.00s
+board=4x4 dpB a=538 peak_states=375 time=0.00s
+board=5x5 dpB a=94868 peak_states=7991 time=0.00s
+board=6x6 dpB a=59059198 peak_states=186350 time=0.18s
+== brute force Python (brute.py) n=1..5
+n=1 a(n)=1
+n=2 a(n)=1
+n=3 a(n)=10
+n=4 a(n)=538
+n=5 a(n)=94868
+== brute force Rust (brute_rect.exe, leaf verification on) n=1..6
+board=1x1 brute a=1 verify=true threads=2 time=0.00s
+board=2x2 brute a=1 verify=true threads=2 time=0.00s
+board=3x3 brute a=10 verify=true threads=2 time=0.00s
+board=4x4 brute a=538 verify=true threads=2 time=0.00s
+board=5x5 brute a=94868 verify=true threads=2 time=0.01s
+board=6x6 brute a=59059198 verify=true threads=4 time=3.35s
+== restricted slice: corner cell 0 unmatched (dp_a_r0 / dp_b_r0 / brute_r0), n=5,6 all three; n=7 DPs only
+board=5x5 a=54972 peak_states=16829 time=0.01s
+board=5x5 dpB a=54972 peak_states=6498 time=0.00s
+board=5x5 brute a=54972 verify=true threads=4 time=0.00s
+board=6x6 a=28753564 peak_states=423589 time=0.67s
+board=6x6 dpB a=28753564 peak_states=114055 time=0.10s
+board=6x6 brute a=28753564 verify=true threads=4 time=1.55s
+board=7x7 a=78215112642 peak_states=4029763 time=20.80s
+board=7x7 dpB a=78215112642 peak_states=1902790 time=3.96s
+== restricted slice: 4 corners unmatched (FORBID), n=6 all three; n=7 DPs (brute n=7 in log_brute_fz_7x7_corners.txt)
+board=6x6 a=3971240 peak_states=311757 time=0.31s
+board=6x6 dpB a=3971240 peak_states=76876 time=0.06s
+board=6x6 brute a=3971240 verify=true threads=4 time=0.40s
+board=7x7 a=6132871664 peak_states=3975211 time=10.89s
+board=7x7 dpB a=6132871664 peak_states=1219141 time=2.22s
+board=7x7 brute a=6132871664 verify=false threads=5 time=702.05s

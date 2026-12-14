@@ -1,0 +1,7 @@
+S 11x11 D=255 p=20 states=7860608 elapsed 15.2s
+S 11x11 D=255 p=40 states=7856640 elapsed 69.0s
+S 11x11 D=255 p=60 states=7325696 elapsed 121.9s
+S 11x11 D=255 p=80 states=6266880 elapsed 175.8s
+S 11x11 D=255 p=100 states=2097152 elapsed 232.5s
+S 11x11 D=255 p=120 states=2 elapsed 233.9s
+S 11x11 D=255 p=121 states=1 elapsed 233.9s

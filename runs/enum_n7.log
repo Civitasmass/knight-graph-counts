@@ -1,0 +1,6 @@
+enum 7x7 removed=[(2, 2)] cells=48 count=11608996 tasks=11790 threads=10 secs=4.55
+enum 7x7 removed=[(1, 3)] cells=48 count=15509512 tasks=12207 threads=10 secs=5.93
+enum 7x7 removed=[(1, 1)] cells=48 count=31895664 tasks=28406 threads=10 secs=13.50
+enum 7x7 removed=[(0, 2)] cells=48 count=51285696 tasks=24246 threads=10 secs=17.50
+enum 7x7 removed=[(3, 3)] cells=48 count=93075384 tasks=44033 threads=10 secs=29.16
+enum 7x7 removed=[(0, 0)] cells=48 count=682189688 tasks=72300 threads=10 secs=147.66

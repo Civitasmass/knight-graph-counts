@@ -1,0 +1,54 @@
+step 1/49 states 2 t=0.0s
+step 2/49 states 4 t=0.0s
+step 3/49 states 8 t=0.0s
+step 4/49 states 16 t=0.0s
+step 5/49 states 32 t=0.0s
+step 6/49 states 64 t=0.0s
+step 7/49 states 128 t=0.0s
+step 8/49 states 256 t=0.0s
+step 9/49 states 512 t=0.0s
+step 10/49 states 1152 t=0.0s
+step 11/49 states 2592 t=0.0s
+step 12/49 states 6156 t=0.0s
+step 13/49 states 13851 t=0.0s
+step 14/49 states 29241 t=0.0s
+step 15/49 states 70965 t=0.0s
+step 16/49 states 111501 t=0.0s
+step 17/49 states 189870 t=0.1s
+step 18/49 states 306965 t=0.1s
+step 19/49 states 489880 t=0.2s
+step 20/49 states 286074 t=0.3s
+step 21/49 states 322293 t=0.4s
+step 22/49 states 717459 t=0.5s
+step 23/49 states 772910 t=0.7s
+step 24/49 states 951978 t=1.0s
+step 25/49 states 1301234 t=1.4s
+step 26/49 states 1690793 t=1.9s
+step 27/49 states 965784 t=2.3s
+step 28/49 states 1109578 t=2.6s
+step 29/49 states 2532095 t=3.1s
+step 30/49 states 2647094 t=4.1s
+step 31/49 states 3193189 t=5.3s
+step 32/49 states 3411058 t=6.6s
+step 33/49 states 3695213 t=8.2s
+step 34/49 states 1573506 t=9.3s
+step 35/49 states 1687267 t=9.8s
+step 36/49 states 3722002 t=10.5s
+step 37/49 states 3542102 t=11.8s
+step 38/49 states 3952046 t=13.3s
+step 39/49 states 3961703 t=14.6s
+step 40/49 states 4040324 t=16.2s
+step 41/49 states 1681583 t=17.4s
+step 42/49 states 1734656 t=18.0s
+step 43/49 states 1330560 t=18.4s
+step 44/49 states 464640 t=18.7s
+step 45/49 states 85184 t=18.8s
+step 46/49 states 4224 t=18.8s
+step 47/49 states 192 t=18.8s
+step 48/49 states 9 t=18.8s
+step 49/49 states 1 t=18.8s
+n=7 a(n)=167292764792 peak_states=4040324 time=18.83s
+
+real	0m19.249s
+user	0m0.000s
+sys	0m0.405s

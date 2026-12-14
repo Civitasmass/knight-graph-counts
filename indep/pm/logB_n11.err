@@ -1,0 +1,7 @@
+B 11x11 p=20 reach=7460840 maxreach=7460840 elapsed 1.4s
+B 11x11 p=40 reach=7848960 maxreach=8253504 elapsed 3.6s
+B 11x11 p=60 reach=7311360 maxreach=8253504 elapsed 5.1s
+B 11x11 p=80 reach=6242304 maxreach=8253504 elapsed 6.8s
+B 11x11 p=100 reach=4128768 maxreach=8253504 elapsed 8.5s
+B 11x11 p=120 reach=4 maxreach=8253504 elapsed 9.4s
+B 11x11 p=121 reach=2 maxreach=8253504 elapsed 9.4s

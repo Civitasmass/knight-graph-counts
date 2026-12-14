@@ -1,0 +1,10 @@
+S R=1 C=1 D=255 uncovered=1 maxsize=0 b=1 maxstates=1 secs=0.0
+S R=2 C=2 D=255 uncovered=4 maxsize=0 b=1 maxstates=1 secs=0.0
+S R=3 C=3 D=255 uncovered=1 maxsize=4 b=2 maxstates=21 secs=0.0
+S R=4 C=4 D=255 uncovered=0 maxsize=8 b=16 maxstates=336 secs=0.0
+S R=5 C=5 D=255 uncovered=1 maxsize=12 b=644 maxstates=1736 secs=0.0
+S R=6 C=6 D=255 uncovered=0 maxsize=18 b=10304 maxstates=7168 secs=0.0
+S R=7 C=7 D=255 uncovered=1 maxsize=24 b=65113608 maxstates=30480 secs=0.1
+S R=8 C=8 D=255 uncovered=0 maxsize=32 b=2849759680 maxstates=122880 secs=1.1
+S R=9 C=9 D=255 uncovered=1 maxsize=40 b=118928612871184 maxstates=506912 secs=6.8
+S R=10 C=10 D=255 uncovered=0 maxsize=50 b=58888109421793792 maxstates=2031616 secs=40.9

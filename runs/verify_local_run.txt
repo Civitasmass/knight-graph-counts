@@ -1,0 +1,50 @@
+built hc, enumhc, km with rustc 1.98.0 (88d9e12ae 2026-08-18)
+== cycle programs against brute force and published closed-tour counts
+ok  selftest rounds=2000 nonzero=118 mismatches=0 secs=26.03
+ok  1  <-  build_verify/hc.exe lc 3
+ok  16  <-  build_verify/hc.exe lc 4
+ok  120  <-  build_verify/hc.exe lc 5
+ok  30  <-  build_verify/hc.exe dp 5 5 0,0
+ok  8  <-  build_verify/hc.exe dp 5 6
+ok  9862  <-  build_verify/hc.exe dp 6 6
+ok  44202  <-  build_verify/hc.exe dp 8 5
+ok  1067638  <-  build_verify/hc.exe dp 7 6
+ok  55488142  <-  build_verify/hc.exe dp 8 6
+ok  30  <-  build_verify/enumhc.exe 5 5 4 0,0
+ok  9862  <-  build_verify/enumhc.exe 6 6 4
+ok  44202  <-  build_verify/enumhc.exe 5 8 4
+ok  1067638  <-  build_verify/enumhc.exe 6 7 4
+== A301649(7): 48-cell cycles of the 7x7 board, by the cell left out (two programs)
+ok  682189688  <-  build_verify/hc.exe dp 7 7 0,0
+ok  51285696  <-  build_verify/hc.exe dp 7 7 0,2
+ok  31895664  <-  build_verify/hc.exe dp 7 7 1,1
+ok  15509512  <-  build_verify/hc.exe dp 7 7 1,3
+ok  11608996  <-  build_verify/hc.exe dp 7 7 2,2
+ok  93075384  <-  build_verify/hc.exe dp 7 7 3,3
+ok  51285696  <-  build_verify/enumhc.exe 7 7 4 0,2
+ok  31895664  <-  build_verify/enumhc.exe 7 7 4 1,1
+ok  15509512  <-  build_verify/enumhc.exe 7 7 4 1,3
+ok  11608996  <-  build_verify/enumhc.exe 7 7 4 2,2
+ok  93075384  <-  build_verify/enumhc.exe 7 7 4 3,3
+ok  3468176392 = 4*682189688 + 8*51285696 + 4*31895664 + 4*15509512 + 4*11608996 + 93075384
+== matching / domination program against brute force (all boards up to 30 cells, six modes)
+ok  selftest cases=2530 mismatches=0 secs=512.12
+== published values (OEIS A287225, A289200, A287071, A289202)
+ok  478131755555352  <-  build_verify/km.exe count 7 7 all2 4
+ok  65146261730656227552  <-  build_verify/km.exe count 8 8 all2 4
+ok  244151636345172523021724077440553  <-  build_verify/km.exe count 10 10 all2 4
+ok  478131755555352  <-  build_verify/km.exe count 7 7 all 4
+ok  59059198  <-  build_verify/km.exe count 6 6 maximal 4
+ok  20887111133  <-  build_verify/km.exe count 6 6 dom 4
+ok  3967227644736410265  <-  build_verify/km.exe count 8 8 dom 4
+ok  2849759680  <-  build_verify/km.exe count 8 8 perfect 4
+ok  118928612871184  <-  build_verify/km.exe count 9 9 near 4
+ok  58888109421793792  <-  build_verify/km.exe count 10 10 perfect 4
+== new values that fit in two 64-bit passes
+ok  167292764792  <-  build_verify/km.exe count 7 7 maximal 4
+ok  2817200655710536  <-  build_verify/km.exe count 8 8 maximal 4
+ok  39590349016156548270368  <-  build_verify/km.exe count 11 11 near 4
+ok  110398330187352570951589120  <-  build_verify/km.exe count 12 12 perfect 4
+== residues of larger new values (one-byte passes)
+ok  103  <-  build_verify/km.exe fast8 12 12 all2 251 4
+ALL CHECKS PASSED (quick)

@@ -1,0 +1,878 @@
+# 2026-12-14T23:42:14+09:00 run_base2 start exe=F:\git\bussiness-test\build\km.exe threads=12
+# 2026-12-14T23:42:14+09:00 started pid=42556: fast8 11 11 all2 256 12
+fast8 11x11 mode=All2 mod=256 residue=249 threads=12 kc=10 secs=0.42
+# 2026-12-14T23:42:14+09:00 started pid=17048: fast8 11 11 all2 255 12
+fast8 11x11 mode=All2 mod=255 residue=96 threads=12 kc=10 secs=0.37
+# 2026-12-14T23:42:15+09:00 started pid=42556: fast8 11 11 all2 253 12
+fast8 11x11 mode=All2 mod=253 residue=224 threads=12 kc=10 secs=0.26
+# 2026-12-14T23:42:15+09:00 started pid=45104: fast8 11 11 all2 251 12
+fast8 11x11 mode=All2 mod=251 residue=234 threads=12 kc=10 secs=0.24
+# 2026-12-14T23:42:15+09:00 started pid=18172: fast8 11 11 all2 247 12
+fast8 11x11 mode=All2 mod=247 residue=13 threads=12 kc=10 secs=0.27
+# 2026-12-14T23:42:16+09:00 started pid=48708: fast8 11 11 all2 241 12
+fast8 11x11 mode=All2 mod=241 residue=10 threads=12 kc=10 secs=0.22
+# 2026-12-14T23:42:16+09:00 started pid=17812: fast8 11 11 all2 239 12
+fast8 11x11 mode=All2 mod=239 residue=175 threads=12 kc=10 secs=0.13
+# 2026-12-14T23:42:17+09:00 started pid=31836: fast8 11 11 all2 233 12
+fast8 11x11 mode=All2 mod=233 residue=99 threads=12 kc=10 secs=0.12
+# 2026-12-14T23:42:17+09:00 started pid=38216: fast8 11 11 all2 229 12
+fast8 11x11 mode=All2 mod=229 residue=171 threads=12 kc=10 secs=0.28
+# 2026-12-14T23:42:17+09:00 started pid=26708: fast8 11 11 all2 227 12
+fast8 11x11 mode=All2 mod=227 residue=146 threads=12 kc=10 secs=0.16
+# 2026-12-14T23:42:17+09:00 started pid=28528: fast8 11 11 all2 223 12
+fast8 11x11 mode=All2 mod=223 residue=68 threads=12 kc=10 secs=0.12
+# 2026-12-14T23:42:17+09:00 started pid=47548: fast8 11 11 all2 217 12
+fast8 11x11 mode=All2 mod=217 residue=145 threads=12 kc=10 secs=0.21
+# 2026-12-14T23:42:18+09:00 started pid=53308: fast8 11 11 all2 211 12
+fast8 11x11 mode=All2 mod=211 residue=16 threads=12 kc=10 secs=0.17
+# 2026-12-14T23:42:18+09:00 started pid=51840: fast8 11 11 all2 199 12
+fast8 11x11 mode=All2 mod=199 residue=6 threads=12 kc=10 secs=0.16
+# 2026-12-14T23:42:18+09:00 started pid=19420: fast8 11 11 all2 197 12
+fast8 11x11 mode=All2 mod=197 residue=62 threads=12 kc=10 secs=0.27
+# 2026-12-14T23:42:18+09:00 started pid=42076: fast8 11 11 all2 193 12
+fast8 11x11 mode=All2 mod=193 residue=87 threads=12 kc=10 secs=0.30
+# 2026-12-14T23:42:19+09:00 started pid=27816: fast8 11 11 all2 191 12
+fast8 11x11 mode=All2 mod=191 residue=129 threads=12 kc=10 secs=0.22
+# 2026-12-14T23:42:19+09:00 started pid=47584: fast8 11 11 all2 181 12
+fast8 11x11 mode=All2 mod=181 residue=175 threads=12 kc=10 secs=0.18
+# 2026-12-14T23:42:19+09:00 started pid=28588: fast8 11 11 all2 179 12
+fast8 11x11 mode=All2 mod=179 residue=102 threads=12 kc=10 secs=0.18
+# 2026-12-14T23:42:19+09:00 started pid=45804: fast8 11 11 all2 173 12
+fast8 11x11 mode=All2 mod=173 residue=15 threads=12 kc=10 secs=0.19
+VALUE all2 11x11 value=6697138334086551576618194527162685383161 value_bits=133 product_bits=156 moduli=20 unchanged_for_last=3 finished=2026-12-14T23:42:20+09:00
+CHECK all2 11x11 against A287225(11): 6697138334086551576618194527162685383161 OK
+# 2026-12-14T23:42:20+09:00 started pid=37532: fast8 11 11 near 256 12
+fast8 11x11 mode=Near mod=256 residue=32 threads=12 kc=10 secs=0.29
+# 2026-12-14T23:42:20+09:00 started pid=43828: fast8 11 11 near 255 12
+fast8 11x11 mode=Near mod=255 residue=158 threads=12 kc=10 secs=0.30
+# 2026-12-14T23:42:20+09:00 started pid=2368: fast8 11 11 near 253 12
+fast8 11x11 mode=Near mod=253 residue=147 threads=12 kc=10 secs=0.41
+# 2026-12-14T23:42:21+09:00 started pid=43796: fast8 11 11 near 251 12
+fast8 11x11 mode=Near mod=251 residue=39 threads=12 kc=10 secs=0.76
+# 2026-12-14T23:42:22+09:00 started pid=40388: fast8 11 11 near 247 12
+fast8 11x11 mode=Near mod=247 residue=123 threads=12 kc=10 secs=0.33
+# 2026-12-14T23:42:22+09:00 started pid=50328: fast8 11 11 near 241 12
+fast8 11x11 mode=Near mod=241 residue=196 threads=12 kc=10 secs=0.14
+# 2026-12-14T23:42:22+09:00 started pid=46884: fast8 11 11 near 239 12
+fast8 11x11 mode=Near mod=239 residue=16 threads=12 kc=10 secs=0.18
+# 2026-12-14T23:42:22+09:00 started pid=5184: fast8 11 11 near 233 12
+fast8 11x11 mode=Near mod=233 residue=91 threads=12 kc=10 secs=0.39
+# 2026-12-14T23:42:23+09:00 started pid=44116: fast8 11 11 near 229 12
+fast8 11x11 mode=Near mod=229 residue=193 threads=12 kc=10 secs=0.41
+# 2026-12-14T23:42:23+09:00 started pid=2644: fast8 11 11 near 227 12
+fast8 11x11 mode=Near mod=227 residue=221 threads=12 kc=10 secs=0.55
+# 2026-12-14T23:42:24+09:00 started pid=34372: fast8 11 11 near 223 12
+fast8 11x11 mode=Near mod=223 residue=119 threads=12 kc=10 secs=0.31
+# 2026-12-14T23:42:24+09:00 started pid=16032: fast8 11 11 near 217 12
+fast8 11x11 mode=Near mod=217 residue=78 threads=12 kc=10 secs=0.33
+VALUE near 11x11 value=39590349016156548270368 value_bits=76 product_bits=95 moduli=12 unchanged_for_last=2 finished=2026-12-14T23:42:25+09:00
+# 2026-12-14T23:42:25+09:00 started pid=35300: fast8 12 11 all2 256 12
+fast8 12x11 mode=All2 mod=256 residue=115 threads=12 kc=10 secs=0.25
+# 2026-12-14T23:42:25+09:00 started pid=5532: fast8 12 11 all2 255 12
+fast8 12x11 mode=All2 mod=255 residue=208 threads=12 kc=10 secs=0.51
+# 2026-12-14T23:42:25+09:00 started pid=452: fast8 12 11 all2 253 12
+fast8 12x11 mode=All2 mod=253 residue=219 threads=12 kc=10 secs=0.28
+# 2026-12-14T23:42:26+09:00 started pid=27072: fast8 12 11 all2 251 12
+fast8 12x11 mode=All2 mod=251 residue=250 threads=12 kc=10 secs=0.40
+# 2026-12-14T23:42:26+09:00 started pid=28568: fast8 12 11 all2 247 12
+fast8 12x11 mode=All2 mod=247 residue=235 threads=12 kc=10 secs=0.16
+# 2026-12-14T23:42:26+09:00 started pid=48952: fast8 12 11 all2 241 12
+fast8 12x11 mode=All2 mod=241 residue=132 threads=12 kc=10 secs=0.23
+# 2026-12-14T23:42:27+09:00 started pid=21384: fast8 12 11 all2 239 12
+fast8 12x11 mode=All2 mod=239 residue=156 threads=12 kc=10 secs=0.24
+# 2026-12-14T23:42:27+09:00 started pid=51152: fast8 12 11 all2 233 12
+fast8 12x11 mode=All2 mod=233 residue=197 threads=12 kc=10 secs=0.41
+# 2026-12-14T23:42:28+09:00 started pid=40096: fast8 12 11 all2 229 12
+fast8 12x11 mode=All2 mod=229 residue=126 threads=12 kc=10 secs=0.51
+# 2026-12-14T23:42:28+09:00 started pid=54052: fast8 12 11 all2 227 12
+fast8 12x11 mode=All2 mod=227 residue=68 threads=12 kc=10 secs=0.22
+# 2026-12-14T23:42:29+09:00 started pid=41688: fast8 12 11 all2 223 12
+fast8 12x11 mode=All2 mod=223 residue=57 threads=12 kc=10 secs=0.23
+# 2026-12-14T23:42:29+09:00 started pid=26644: fast8 12 11 all2 217 12
+fast8 12x11 mode=All2 mod=217 residue=35 threads=12 kc=10 secs=0.22
+# 2026-12-14T23:42:29+09:00 started pid=15280: fast8 12 11 all2 211 12
+fast8 12x11 mode=All2 mod=211 residue=49 threads=12 kc=10 secs=0.33
+# 2026-12-14T23:42:29+09:00 started pid=53780: fast8 12 11 all2 199 12
+fast8 12x11 mode=All2 mod=199 residue=183 threads=12 kc=10 secs=0.40
+# 2026-12-14T23:42:30+09:00 started pid=34076: fast8 12 11 all2 197 12
+fast8 12x11 mode=All2 mod=197 residue=28 threads=12 kc=10 secs=0.68
+# 2026-12-14T23:42:31+09:00 started pid=41736: fast8 12 11 all2 193 12
+fast8 12x11 mode=All2 mod=193 residue=118 threads=12 kc=10 secs=0.60
+# 2026-12-14T23:42:31+09:00 started pid=43228: fast8 12 11 all2 191 12
+fast8 12x11 mode=All2 mod=191 residue=10 threads=12 kc=10 secs=0.60
+# 2026-12-14T23:42:32+09:00 started pid=39476: fast8 12 11 all2 181 12
+fast8 12x11 mode=All2 mod=181 residue=146 threads=12 kc=10 secs=0.55
+# 2026-12-14T23:42:33+09:00 started pid=51740: fast8 12 11 all2 179 12
+fast8 12x11 mode=All2 mod=179 residue=95 threads=12 kc=10 secs=0.36
+# 2026-12-14T23:42:33+09:00 started pid=28108: fast8 12 11 all2 173 12
+fast8 12x11 mode=All2 mod=173 residue=83 threads=12 kc=10 secs=0.46
+# 2026-12-14T23:42:34+09:00 started pid=40080: fast8 12 11 all2 167 12
+fast8 12x11 mode=All2 mod=167 residue=29 threads=12 kc=10 secs=0.32
+VALUE all2 12x11 value=54343271961347693973595006700313183250103923 value_bits=146 product_bits=163 moduli=21 unchanged_for_last=2 finished=2026-12-14T23:42:34+09:00
+# 2026-12-14T23:42:34+09:00 started pid=41508: fast8 11 12 all2 251 12
+fast8 11x12 mode=All2 mod=251 residue=250 threads=12 kc=10 secs=1.05
+CHECK transpose all2 11x12 mod 251 against exact 12x11: 250 OK
+# 2026-12-14T23:42:36+09:00 started pid=8464: fast8 11 12 all2 256 12
+fast8 11x12 mode=All2 mod=256 residue=115 threads=12 kc=10 secs=0.90
+CHECK transpose all2 11x12 mod 256 against exact 12x11: 115 OK
+# 2026-12-14T23:42:37+09:00 started pid=35372: fast8 12 11 perfect 256 12
+fast8 12x11 mode=Perfect mod=256 residue=64 threads=12 kc=10 secs=0.31
+# 2026-12-14T23:42:38+09:00 started pid=15944: fast8 12 11 perfect 255 12
+fast8 12x11 mode=Perfect mod=255 residue=188 threads=12 kc=10 secs=0.17
+# 2026-12-14T23:42:38+09:00 started pid=34620: fast8 12 11 perfect 253 12
+fast8 12x11 mode=Perfect mod=253 residue=198 threads=12 kc=10 secs=0.19
+# 2026-12-14T23:42:38+09:00 started pid=40276: fast8 12 11 perfect 251 12
+fast8 12x11 mode=Perfect mod=251 residue=74 threads=12 kc=10 secs=0.29
+# 2026-12-14T23:42:38+09:00 started pid=37528: fast8 12 11 perfect 247 12
+fast8 12x11 mode=Perfect mod=247 residue=150 threads=12 kc=10 secs=0.17
+# 2026-12-14T23:42:38+09:00 started pid=45844: fast8 12 11 perfect 241 12
+fast8 12x11 mode=Perfect mod=241 residue=41 threads=12 kc=10 secs=0.20
+# 2026-12-14T23:42:39+09:00 started pid=20200: fast8 12 11 perfect 239 12
+fast8 12x11 mode=Perfect mod=239 residue=167 threads=12 kc=10 secs=0.19
+# 2026-12-14T23:42:39+09:00 started pid=54080: fast8 12 11 perfect 233 12
+fast8 12x11 mode=Perfect mod=233 residue=174 threads=12 kc=10 secs=0.16
+# 2026-12-14T23:42:40+09:00 started pid=30352: fast8 12 11 perfect 229 12
+fast8 12x11 mode=Perfect mod=229 residue=118 threads=12 kc=10 secs=0.19
+# 2026-12-14T23:42:40+09:00 started pid=33304: fast8 12 11 perfect 227 12
+fast8 12x11 mode=Perfect mod=227 residue=217 threads=12 kc=10 secs=0.19
+# 2026-12-14T23:42:40+09:00 started pid=19452: fast8 12 11 perfect 223 12
+fast8 12x11 mode=Perfect mod=223 residue=131 threads=12 kc=10 secs=0.32
+# 2026-12-14T23:42:40+09:00 started pid=43224: fast8 12 11 perfect 217 12
+fast8 12x11 mode=Perfect mod=217 residue=193 threads=12 kc=10 secs=0.33
+VALUE perfect 12x11 value=299069839602930545999168 value_bits=78 product_bits=95 moduli=12 unchanged_for_last=2 finished=2026-12-14T23:42:41+09:00
+# 2026-12-14T23:42:41+09:00 started pid=35988: fast8 11 12 perfect 251 12
+fast8 11x12 mode=Perfect mod=251 residue=74 threads=12 kc=10 secs=0.58
+CHECK transpose perfect 11x12 mod 251 against exact 12x11: 74 OK
+# 2026-12-14T23:42:41+09:00 started pid=17816: fast8 11 12 perfect 256 12
+fast8 11x12 mode=Perfect mod=256 residue=64 threads=12 kc=10 secs=0.77
+CHECK transpose perfect 11x12 mod 256 against exact 12x11: 64 OK
+# 2026-12-14T23:42:42+09:00 started pid=52568: fast8 12 12 all2 256 12
+fast8 12x12 mode=All2 mod=256 residue=176 threads=12 kc=10 secs=0.66
+# 2026-12-14T23:42:43+09:00 started pid=16152: fast8 12 12 all2 255 12
+fast8 12x12 mode=All2 mod=255 residue=44 threads=12 kc=10 secs=0.47
+# 2026-12-14T23:42:43+09:00 started pid=44412: fast8 12 12 all2 253 12
+fast8 12x12 mode=All2 mod=253 residue=72 threads=12 kc=10 secs=0.46
+# 2026-12-14T23:42:44+09:00 started pid=51308: fast8 12 12 all2 251 12
+fast8 12x12 mode=All2 mod=251 residue=103 threads=12 kc=10 secs=0.61
+# 2026-12-14T23:42:45+09:00 started pid=47144: fast8 12 12 all2 247 12
+fast8 12x12 mode=All2 mod=247 residue=221 threads=12 kc=10 secs=0.94
+# 2026-12-14T23:42:46+09:00 started pid=2468: fast8 12 12 all2 241 12
+fast8 12x12 mode=All2 mod=241 residue=212 threads=12 kc=10 secs=0.85
+# 2026-12-14T23:42:46+09:00 started pid=12568: fast8 12 12 all2 239 12
+fast8 12x12 mode=All2 mod=239 residue=118 threads=12 kc=10 secs=1.13
+# 2026-12-14T23:42:48+09:00 started pid=50384: fast8 12 12 all2 233 12
+fast8 12x12 mode=All2 mod=233 residue=151 threads=12 kc=10 secs=0.66
+# 2026-12-14T23:42:48+09:00 started pid=35532: fast8 12 12 all2 229 12
+fast8 12x12 mode=All2 mod=229 residue=185 threads=12 kc=10 secs=0.80
+# 2026-12-14T23:42:49+09:00 started pid=18156: fast8 12 12 all2 227 12
+fast8 12x12 mode=All2 mod=227 residue=112 threads=12 kc=10 secs=0.67
+# 2026-12-14T23:42:50+09:00 started pid=15944: fast8 12 12 all2 223 12
+fast8 12x12 mode=All2 mod=223 residue=71 threads=12 kc=10 secs=0.70
+# 2026-12-14T23:42:51+09:00 started pid=30352: fast8 12 12 all2 217 12
+fast8 12x12 mode=All2 mod=217 residue=178 threads=12 kc=10 secs=0.61
+# 2026-12-14T23:42:51+09:00 started pid=39776: fast8 12 12 all2 211 12
+fast8 12x12 mode=All2 mod=211 residue=45 threads=12 kc=10 secs=0.81
+# 2026-12-14T23:42:52+09:00 started pid=52920: fast8 12 12 all2 199 12
+fast8 12x12 mode=All2 mod=199 residue=23 threads=12 kc=10 secs=0.75
+# 2026-12-14T23:42:53+09:00 started pid=36448: fast8 12 12 all2 197 12
+fast8 12x12 mode=All2 mod=197 residue=98 threads=12 kc=10 secs=0.85
+# 2026-12-14T23:42:54+09:00 started pid=12128: fast8 12 12 all2 193 12
+fast8 12x12 mode=All2 mod=193 residue=17 threads=12 kc=10 secs=0.78
+# 2026-12-14T23:42:55+09:00 started pid=51940: fast8 12 12 all2 191 12
+fast8 12x12 mode=All2 mod=191 residue=134 threads=12 kc=10 secs=0.41
+# 2026-12-14T23:42:55+09:00 started pid=8512: fast8 12 12 all2 181 12
+fast8 12x12 mode=All2 mod=181 residue=69 threads=12 kc=10 secs=0.66
+# 2026-12-14T23:42:56+09:00 started pid=52496: fast8 12 12 all2 179 12
+fast8 12x12 mode=All2 mod=179 residue=165 threads=12 kc=10 secs=1.00
+# 2026-12-14T23:42:57+09:00 started pid=2512: fast8 12 12 all2 173 12
+fast8 12x12 mode=All2 mod=173 residue=136 threads=12 kc=10 secs=0.94
+# 2026-12-14T23:42:58+09:00 started pid=7188: fast8 12 12 all2 167 12
+fast8 12x12 mode=All2 mod=167 residue=73 threads=12 kc=10 secs=1.02
+# 2026-12-14T23:42:59+09:00 started pid=16616: fast8 12 12 all2 163 12
+fast8 12x12 mode=All2 mod=163 residue=113 threads=12 kc=10 secs=0.57
+# 2026-12-14T23:43:00+09:00 started pid=51892: fast8 12 12 all2 157 12
+fast8 12x12 mode=All2 mod=157 residue=115 threads=12 kc=10 secs=0.50
+VALUE all2 12x12 value=1063728448589768645046659074865171480315387206064 value_bits=160 product_bits=178 moduli=23 unchanged_for_last=2 finished=2026-12-14T23:43:00+09:00
+# 2026-12-14T23:43:00+09:00 started pid=12920: fast8 12 12 perfect 256 12
+fast8 12x12 mode=Perfect mod=256 residue=0 threads=12 kc=10 secs=0.31
+# 2026-12-14T23:43:01+09:00 started pid=6568: fast8 12 12 perfect 255 12
+fast8 12x12 mode=Perfect mod=255 residue=130 threads=12 kc=10 secs=0.57
+# 2026-12-14T23:43:01+09:00 started pid=28136: fast8 12 12 perfect 253 12
+fast8 12x12 mode=Perfect mod=253 residue=64 threads=12 kc=10 secs=0.46
+# 2026-12-14T23:43:02+09:00 started pid=4804: fast8 12 12 perfect 251 12
+fast8 12x12 mode=Perfect mod=251 residue=53 threads=12 kc=10 secs=0.36
+# 2026-12-14T23:43:02+09:00 started pid=39328: fast8 12 12 perfect 247 12
+fast8 12x12 mode=Perfect mod=247 residue=223 threads=12 kc=10 secs=0.71
+# 2026-12-14T23:43:03+09:00 started pid=50684: fast8 12 12 perfect 241 12
+fast8 12x12 mode=Perfect mod=241 residue=57 threads=12 kc=10 secs=0.74
+# 2026-12-14T23:43:04+09:00 started pid=30380: fast8 12 12 perfect 239 12
+fast8 12x12 mode=Perfect mod=239 residue=128 threads=12 kc=10 secs=0.57
+# 2026-12-14T23:43:04+09:00 started pid=24356: fast8 12 12 perfect 233 12
+fast8 12x12 mode=Perfect mod=233 residue=197 threads=12 kc=10 secs=0.55
+# 2026-12-14T23:43:06+09:00 started pid=37852: fast8 12 12 perfect 229 12
+fast8 12x12 mode=Perfect mod=229 residue=106 threads=12 kc=10 secs=0.74
+# 2026-12-14T23:43:06+09:00 started pid=30632: fast8 12 12 perfect 227 12
+fast8 12x12 mode=Perfect mod=227 residue=15 threads=12 kc=10 secs=0.21
+# 2026-12-14T23:43:06+09:00 started pid=42180: fast8 12 12 perfect 223 12
+fast8 12x12 mode=Perfect mod=223 residue=118 threads=12 kc=10 secs=0.47
+# 2026-12-14T23:43:07+09:00 started pid=13640: fast8 12 12 perfect 217 12
+fast8 12x12 mode=Perfect mod=217 residue=77 threads=12 kc=10 secs=0.66
+# 2026-12-14T23:43:08+09:00 started pid=42248: fast8 12 12 perfect 211 12
+fast8 12x12 mode=Perfect mod=211 residue=129 threads=12 kc=10 secs=0.67
+VALUE perfect 12x12 value=110398330187352570951589120 value_bits=87 product_bits=103 moduli=13 unchanged_for_last=2 finished=2026-12-14T23:43:08+09:00
+# 2026-12-14T23:43:08+09:00 started pid=6228: fast8 13 11 all2 256 12
+fast8 13x11 mode=All2 mod=256 residue=220 threads=12 kc=10 secs=0.30
+# 2026-12-14T23:43:09+09:00 started pid=53968: fast8 13 11 all2 255 12
+fast8 13x11 mode=All2 mod=255 residue=142 threads=12 kc=10 secs=0.22
+# 2026-12-14T23:43:09+09:00 started pid=13956: fast8 13 11 all2 253 12
+fast8 13x11 mode=All2 mod=253 residue=183 threads=12 kc=10 secs=0.38
+# 2026-12-14T23:43:09+09:00 started pid=50324: fast8 13 11 all2 251 12
+fast8 13x11 mode=All2 mod=251 residue=43 threads=12 kc=10 secs=0.29
+# 2026-12-14T23:43:10+09:00 started pid=14468: fast8 13 11 all2 247 12
+fast8 13x11 mode=All2 mod=247 residue=87 threads=12 kc=10 secs=0.37
+# 2026-12-14T23:43:10+09:00 started pid=3388: fast8 13 11 all2 241 12
+fast8 13x11 mode=All2 mod=241 residue=213 threads=12 kc=10 secs=0.55
+# 2026-12-14T23:43:11+09:00 started pid=20636: fast8 13 11 all2 239 12
+fast8 13x11 mode=All2 mod=239 residue=134 threads=12 kc=10 secs=0.23
+# 2026-12-14T23:43:11+09:00 started pid=51212: fast8 13 11 all2 233 12
+fast8 13x11 mode=All2 mod=233 residue=179 threads=12 kc=10 secs=0.26
+# 2026-12-14T23:43:12+09:00 started pid=46264: fast8 13 11 all2 229 12
+fast8 13x11 mode=All2 mod=229 residue=209 threads=12 kc=10 secs=0.58
+# 2026-12-14T23:43:13+09:00 started pid=21960: fast8 13 11 all2 227 12
+fast8 13x11 mode=All2 mod=227 residue=17 threads=12 kc=10 secs=0.43
+# 2026-12-14T23:43:14+09:00 started pid=36800: fast8 13 11 all2 223 12
+fast8 13x11 mode=All2 mod=223 residue=102 threads=12 kc=10 secs=0.51
+# 2026-12-14T23:43:14+09:00 started pid=45516: fast8 13 11 all2 217 12
+fast8 13x11 mode=All2 mod=217 residue=17 threads=12 kc=10 secs=0.41
+# 2026-12-14T23:43:15+09:00 started pid=51896: fast8 13 11 all2 211 12
+fast8 13x11 mode=All2 mod=211 residue=74 threads=12 kc=10 secs=0.22
+# 2026-12-14T23:43:15+09:00 started pid=16740: fast8 13 11 all2 199 12
+fast8 13x11 mode=All2 mod=199 residue=181 threads=12 kc=10 secs=0.21
+# 2026-12-14T23:43:15+09:00 started pid=40444: fast8 13 11 all2 197 12
+fast8 13x11 mode=All2 mod=197 residue=114 threads=12 kc=10 secs=0.29
+# 2026-12-14T23:43:16+09:00 started pid=28136: fast8 13 11 all2 193 12
+fast8 13x11 mode=All2 mod=193 residue=14 threads=12 kc=10 secs=0.35
+# 2026-12-14T23:43:16+09:00 started pid=12952: fast8 13 11 all2 191 12
+fast8 13x11 mode=All2 mod=191 residue=43 threads=12 kc=10 secs=0.31
+# 2026-12-14T23:43:16+09:00 started pid=37552: fast8 13 11 all2 181 12
+fast8 13x11 mode=All2 mod=181 residue=105 threads=12 kc=10 secs=0.25
+# 2026-12-14T23:43:17+09:00 started pid=53272: fast8 13 11 all2 179 12
+fast8 13x11 mode=All2 mod=179 residue=169 threads=12 kc=10 secs=0.22
+# 2026-12-14T23:43:17+09:00 started pid=35908: fast8 13 11 all2 173 12
+fast8 13x11 mode=All2 mod=173 residue=132 threads=12 kc=10 secs=0.21
+# 2026-12-14T23:43:17+09:00 started pid=30680: fast8 13 11 all2 167 12
+fast8 13x11 mode=All2 mod=167 residue=21 threads=12 kc=10 secs=0.22
+# 2026-12-14T23:43:17+09:00 started pid=13904: fast8 13 11 all2 163 12
+fast8 13x11 mode=All2 mod=163 residue=57 threads=12 kc=10 secs=0.28
+# 2026-12-14T23:43:18+09:00 started pid=17632: fast8 13 11 all2 157 12
+fast8 13x11 mode=All2 mod=157 residue=13 threads=12 kc=10 secs=0.28
+VALUE all2 13x11 value=441377007681692275315353517567511313452602609372 value_bits=159 product_bits=178 moduli=23 unchanged_for_last=2 finished=2026-12-14T23:43:18+09:00
+# 2026-12-14T23:43:18+09:00 started pid=40956: fast8 11 13 all2 251 12
+fast8 11x13 mode=All2 mod=251 residue=43 threads=12 kc=10 secs=2.15
+CHECK transpose all2 11x13 mod 251 against exact 13x11: 43 OK
+# 2026-12-14T23:43:20+09:00 started pid=33636: fast8 11 13 all2 256 12
+fast8 11x13 mode=All2 mod=256 residue=220 threads=12 kc=10 secs=2.36
+CHECK transpose all2 11x13 mod 256 against exact 13x11: 220 OK
+# 2026-12-14T23:43:23+09:00 started pid=22028: fast8 13 11 near 256 12
+fast8 13x11 mode=Near mod=256 residue=128 threads=12 kc=10 secs=0.41
+# 2026-12-14T23:43:23+09:00 started pid=43716: fast8 13 11 near 255 12
+fast8 13x11 mode=Near mod=255 residue=212 threads=12 kc=10 secs=0.49
+# 2026-12-14T23:43:24+09:00 started pid=23760: fast8 13 11 near 253 12
+fast8 13x11 mode=Near mod=253 residue=168 threads=12 kc=10 secs=0.38
+# 2026-12-14T23:43:24+09:00 started pid=33148: fast8 13 11 near 251 12
+fast8 13x11 mode=Near mod=251 residue=135 threads=12 kc=10 secs=0.39
+# 2026-12-14T23:43:24+09:00 started pid=44432: fast8 13 11 near 247 12
+fast8 13x11 mode=Near mod=247 residue=177 threads=12 kc=10 secs=0.32
+# 2026-12-14T23:43:25+09:00 started pid=52700: fast8 13 11 near 241 12
+fast8 13x11 mode=Near mod=241 residue=130 threads=12 kc=10 secs=0.37
+# 2026-12-14T23:43:25+09:00 started pid=31836: fast8 13 11 near 239 12
+fast8 13x11 mode=Near mod=239 residue=164 threads=12 kc=10 secs=0.37
+# 2026-12-14T23:43:26+09:00 started pid=52388: fast8 13 11 near 233 12
+fast8 13x11 mode=Near mod=233 residue=86 threads=12 kc=10 secs=0.26
+# 2026-12-14T23:43:26+09:00 started pid=12812: fast8 13 11 near 229 12
+fast8 13x11 mode=Near mod=229 residue=155 threads=12 kc=10 secs=0.29
+# 2026-12-14T23:43:26+09:00 started pid=35940: fast8 13 11 near 227 12
+fast8 13x11 mode=Near mod=227 residue=35 threads=12 kc=10 secs=0.56
+# 2026-12-14T23:43:27+09:00 started pid=33208: fast8 13 11 near 223 12
+fast8 13x11 mode=Near mod=223 residue=159 threads=12 kc=10 secs=0.45
+# 2026-12-14T23:43:27+09:00 started pid=18820: fast8 13 11 near 217 12
+fast8 13x11 mode=Near mod=217 residue=67 threads=12 kc=10 secs=0.55
+# 2026-12-14T23:43:28+09:00 started pid=34260: fast8 13 11 near 211 12
+fast8 13x11 mode=Near mod=211 residue=54 threads=12 kc=10 secs=0.44
+# 2026-12-14T23:43:29+09:00 started pid=44720: fast8 13 11 near 199 12
+fast8 13x11 mode=Near mod=199 residue=61 threads=12 kc=10 secs=0.42
+VALUE near 13x11 value=1958336235949560880847733632 value_bits=91 product_bits=111 moduli=14 unchanged_for_last=2 finished=2026-12-14T23:43:29+09:00
+# 2026-12-14T23:43:29+09:00 started pid=35884: fast8 11 13 near 251 12
+fast8 11x13 mode=Near mod=251 residue=135 threads=12 kc=10 secs=3.76
+CHECK transpose near 11x13 mod 251 against exact 13x11: 135 OK
+# 2026-12-14T23:43:33+09:00 started pid=34400: fast8 11 13 near 256 12
+fast8 11x13 mode=Near mod=256 residue=128 threads=12 kc=10 secs=4.02
+CHECK transpose near 11x13 mod 256 against exact 13x11: 128 OK
+# 2026-12-14T23:43:37+09:00 started pid=27092: fast8 13 13 all2 256 12
+fast8 13x13 mode=All2 mod=256 residue=128 threads=12 kc=10 secs=2.95
+# 2026-12-14T23:43:40+09:00 started pid=15656: fast8 13 13 all2 255 12
+fast8 13x13 mode=All2 mod=255 residue=124 threads=12 kc=10 secs=2.05
+# 2026-12-14T23:43:42+09:00 started pid=32084: fast8 13 13 all2 253 12
+fast8 13x13 mode=All2 mod=253 residue=152 threads=12 kc=10 secs=3.19
+# 2026-12-14T23:43:45+09:00 started pid=6960: fast8 13 13 all2 251 12
+fast8 13x13 mode=All2 mod=251 residue=159 threads=12 kc=10 secs=2.98
+# 2026-12-14T23:43:48+09:00 started pid=36024: fast8 13 13 all2 247 12
+fast8 13x13 mode=All2 mod=247 residue=206 threads=12 kc=10 secs=2.63
+# 2026-12-14T23:43:52+09:00 started pid=23108: fast8 13 13 all2 241 12
+fast8 13x13 mode=All2 mod=241 residue=135 threads=12 kc=10 secs=2.54
+# 2026-12-14T23:43:54+09:00 started pid=38044: fast8 13 13 all2 239 12
+fast8 13x13 mode=All2 mod=239 residue=79 threads=12 kc=10 secs=2.51
+# 2026-12-14T23:43:57+09:00 started pid=40436: fast8 13 13 all2 233 12
+fast8 13x13 mode=All2 mod=233 residue=200 threads=12 kc=10 secs=2.58
+# 2026-12-14T23:43:59+09:00 started pid=53088: fast8 13 13 all2 229 12
+fast8 13x13 mode=All2 mod=229 residue=164 threads=12 kc=10 secs=2.72
+# 2026-12-14T23:44:02+09:00 started pid=28784: fast8 13 13 all2 227 12
+fast8 13x13 mode=All2 mod=227 residue=142 threads=12 kc=10 secs=2.49
+# 2026-12-14T23:44:05+09:00 started pid=4976: fast8 13 13 all2 223 12
+fast8 13x13 mode=All2 mod=223 residue=123 threads=12 kc=10 secs=2.42
+# 2026-12-14T23:44:07+09:00 started pid=28264: fast8 13 13 all2 217 12
+fast8 13x13 mode=All2 mod=217 residue=181 threads=12 kc=10 secs=2.37
+# 2026-12-14T23:44:09+09:00 started pid=43572: fast8 13 13 all2 211 12
+fast8 13x13 mode=All2 mod=211 residue=81 threads=12 kc=10 secs=2.65
+# 2026-12-14T23:44:12+09:00 started pid=16652: fast8 13 13 all2 199 12
+fast8 13x13 mode=All2 mod=199 residue=195 threads=12 kc=10 secs=2.51
+# 2026-12-14T23:44:15+09:00 started pid=29664: fast8 13 13 all2 197 12
+fast8 13x13 mode=All2 mod=197 residue=137 threads=12 kc=10 secs=2.59
+# 2026-12-14T23:44:17+09:00 started pid=37572: fast8 13 13 all2 193 12
+fast8 13x13 mode=All2 mod=193 residue=79 threads=12 kc=10 secs=2.14
+# 2026-12-14T23:44:20+09:00 started pid=3468: fast8 13 13 all2 191 12
+fast8 13x13 mode=All2 mod=191 residue=12 threads=12 kc=10 secs=2.86
+# 2026-12-14T23:44:23+09:00 started pid=28256: fast8 13 13 all2 181 12
+fast8 13x13 mode=All2 mod=181 residue=160 threads=12 kc=10 secs=2.75
+# 2026-12-14T23:44:26+09:00 started pid=38876: fast8 13 13 all2 179 12
+fast8 13x13 mode=All2 mod=179 residue=101 threads=12 kc=10 secs=2.70
+# 2026-12-14T23:44:28+09:00 started pid=43232: fast8 13 13 all2 173 12
+fast8 13x13 mode=All2 mod=173 residue=127 threads=12 kc=10 secs=3.14
+# 2026-12-14T23:44:32+09:00 started pid=18552: fast8 13 13 all2 167 12
+fast8 13x13 mode=All2 mod=167 residue=75 threads=12 kc=10 secs=3.17
+# 2026-12-14T23:44:35+09:00 started pid=43688: fast8 13 13 all2 163 12
+fast8 13x13 mode=All2 mod=163 residue=84 threads=12 kc=10 secs=3.40
+# 2026-12-14T23:44:38+09:00 started pid=21076: fast8 13 13 all2 157 12
+fast8 13x13 mode=All2 mod=157 residue=96 threads=12 kc=10 secs=2.73
+# 2026-12-14T23:44:42+09:00 started pid=40680: fast8 13 13 all2 151 12
+fast8 13x13 mode=All2 mod=151 residue=102 threads=12 kc=10 secs=2.56
+# 2026-12-14T23:44:44+09:00 started pid=52252: fast8 13 13 all2 149 12
+fast8 13x13 mode=All2 mod=149 residue=56 threads=12 kc=10 secs=2.25
+# 2026-12-14T23:44:47+09:00 started pid=28876: fast8 13 13 all2 139 12
+fast8 13x13 mode=All2 mod=139 residue=22 threads=12 kc=10 secs=2.88
+# 2026-12-14T23:44:50+09:00 started pid=52632: fast8 13 13 all2 137 12
+fast8 13x13 mode=All2 mod=137 residue=51 threads=12 kc=10 secs=2.41
+VALUE all2 13x13 value=985551712070804058411218159242791830989962084285336525184 value_bits=190 product_bits=207 moduli=27 unchanged_for_last=2 finished=2026-12-14T23:44:52+09:00
+# 2026-12-14T23:44:52+09:00 started pid=53336: fast8 13 13 near 256 12
+fast8 13x13 mode=Near mod=256 residue=64 threads=12 kc=10 secs=4.70
+# 2026-12-14T23:44:57+09:00 started pid=6244: fast8 13 13 near 255 12
+fast8 13x13 mode=Near mod=255 residue=175 threads=12 kc=10 secs=4.35
+# 2026-12-14T23:45:01+09:00 started pid=38792: fast8 13 13 near 253 12
+fast8 13x13 mode=Near mod=253 residue=23 threads=12 kc=10 secs=4.64
+# 2026-12-14T23:45:06+09:00 started pid=53508: fast8 13 13 near 251 12
+fast8 13x13 mode=Near mod=251 residue=188 threads=12 kc=10 secs=4.79
+# 2026-12-14T23:45:11+09:00 started pid=40388: fast8 13 13 near 247 12
+fast8 13x13 mode=Near mod=247 residue=109 threads=12 kc=10 secs=5.34
+# 2026-12-14T23:45:16+09:00 started pid=18828: fast8 13 13 near 241 12
+fast8 13x13 mode=Near mod=241 residue=28 threads=12 kc=10 secs=5.29
+# 2026-12-14T23:45:22+09:00 started pid=32868: fast8 13 13 near 239 12
+fast8 13x13 mode=Near mod=239 residue=22 threads=12 kc=10 secs=5.01
+# 2026-12-14T23:45:27+09:00 started pid=38784: fast8 13 13 near 233 12
+fast8 13x13 mode=Near mod=233 residue=76 threads=12 kc=10 secs=4.98
+# 2026-12-14T23:45:32+09:00 started pid=38704: fast8 13 13 near 229 12
+fast8 13x13 mode=Near mod=229 residue=100 threads=12 kc=10 secs=4.72
+# 2026-12-14T23:45:37+09:00 started pid=8748: fast8 13 13 near 227 12
+fast8 13x13 mode=Near mod=227 residue=182 threads=12 kc=10 secs=4.76
+# 2026-12-14T23:45:42+09:00 started pid=37532: fast8 13 13 near 223 12
+fast8 13x13 mode=Near mod=223 residue=169 threads=12 kc=10 secs=5.33
+# 2026-12-14T23:45:47+09:00 started pid=38608: fast8 13 13 near 217 12
+fast8 13x13 mode=Near mod=217 residue=172 threads=12 kc=10 secs=5.73
+# 2026-12-14T23:45:53+09:00 started pid=52648: fast8 13 13 near 211 12
+fast8 13x13 mode=Near mod=211 residue=40 threads=12 kc=10 secs=5.89
+# 2026-12-14T23:45:59+09:00 started pid=17880: fast8 13 13 near 199 12
+fast8 13x13 mode=Near mod=199 residue=128 threads=12 kc=10 secs=5.94
+# 2026-12-14T23:46:05+09:00 started pid=16852: fast8 13 13 near 197 12
+fast8 13x13 mode=Near mod=197 residue=39 threads=12 kc=10 secs=6.12
+# 2026-12-14T23:46:11+09:00 started pid=48864: fast8 13 13 near 193 12
+fast8 13x13 mode=Near mod=193 residue=31 threads=12 kc=10 secs=5.67
+VALUE near 13x13 value=978701703679153013743261536381760 value_bits=110 product_bits=126 moduli=16 unchanged_for_last=2 finished=2026-12-14T23:46:17+09:00
+# 2026-12-14T23:46:17+09:00 started pid=27320: fast8 14 11 all2 256 12
+fast8 14x11 mode=All2 mod=256 residue=66 threads=12 kc=10 secs=0.28
+# 2026-12-14T23:46:17+09:00 started pid=51660: fast8 14 11 all2 255 12
+fast8 14x11 mode=All2 mod=255 residue=99 threads=12 kc=10 secs=0.53
+# 2026-12-14T23:46:18+09:00 started pid=43016: fast8 14 11 all2 253 12
+fast8 14x11 mode=All2 mod=253 residue=76 threads=12 kc=10 secs=0.42
+# 2026-12-14T23:46:18+09:00 started pid=33360: fast8 14 11 all2 251 12
+fast8 14x11 mode=All2 mod=251 residue=185 threads=12 kc=10 secs=0.44
+# 2026-12-14T23:46:19+09:00 started pid=38580: fast8 14 11 all2 247 12
+fast8 14x11 mode=All2 mod=247 residue=139 threads=12 kc=10 secs=0.28
+# 2026-12-14T23:46:19+09:00 started pid=12860: fast8 14 11 all2 241 12
+fast8 14x11 mode=All2 mod=241 residue=10 threads=12 kc=10 secs=0.30
+# 2026-12-14T23:46:19+09:00 started pid=39296: fast8 14 11 all2 239 12
+fast8 14x11 mode=All2 mod=239 residue=61 threads=12 kc=10 secs=0.21
+# 2026-12-14T23:46:19+09:00 started pid=34432: fast8 14 11 all2 233 12
+fast8 14x11 mode=All2 mod=233 residue=200 threads=12 kc=10 secs=0.36
+# 2026-12-14T23:46:20+09:00 started pid=30860: fast8 14 11 all2 229 12
+fast8 14x11 mode=All2 mod=229 residue=35 threads=12 kc=10 secs=0.35
+# 2026-12-14T23:46:20+09:00 started pid=28720: fast8 14 11 all2 227 12
+fast8 14x11 mode=All2 mod=227 residue=24 threads=12 kc=10 secs=0.48
+# 2026-12-14T23:46:21+09:00 started pid=39204: fast8 14 11 all2 223 12
+fast8 14x11 mode=All2 mod=223 residue=117 threads=12 kc=10 secs=0.50
+# 2026-12-14T23:46:21+09:00 started pid=34480: fast8 14 11 all2 217 12
+fast8 14x11 mode=All2 mod=217 residue=28 threads=12 kc=10 secs=0.55
+# 2026-12-14T23:46:22+09:00 started pid=36340: fast8 14 11 all2 211 12
+fast8 14x11 mode=All2 mod=211 residue=94 threads=12 kc=10 secs=0.47
+# 2026-12-14T23:46:22+09:00 started pid=47344: fast8 14 11 all2 199 12
+fast8 14x11 mode=All2 mod=199 residue=64 threads=12 kc=10 secs=0.62
+# 2026-12-14T23:46:23+09:00 started pid=51700: fast8 14 11 all2 197 12
+fast8 14x11 mode=All2 mod=197 residue=173 threads=12 kc=10 secs=0.44
+# 2026-12-14T23:46:24+09:00 started pid=52912: fast8 14 11 all2 193 12
+fast8 14x11 mode=All2 mod=193 residue=64 threads=12 kc=10 secs=0.40
+# 2026-12-14T23:46:25+09:00 started pid=53180: fast8 14 11 all2 191 12
+fast8 14x11 mode=All2 mod=191 residue=121 threads=12 kc=10 secs=0.60
+# 2026-12-14T23:46:25+09:00 started pid=12292: fast8 14 11 all2 181 12
+fast8 14x11 mode=All2 mod=181 residue=124 threads=12 kc=10 secs=0.81
+# 2026-12-14T23:46:26+09:00 started pid=41112: fast8 14 11 all2 179 12
+fast8 14x11 mode=All2 mod=179 residue=129 threads=12 kc=10 secs=1.09
+# 2026-12-14T23:46:27+09:00 started pid=46192: fast8 14 11 all2 173 12
+fast8 14x11 mode=All2 mod=173 residue=4 threads=12 kc=10 secs=0.75
+# 2026-12-14T23:46:28+09:00 started pid=42296: fast8 14 11 all2 167 12
+fast8 14x11 mode=All2 mod=167 residue=138 threads=12 kc=10 secs=0.54
+# 2026-12-14T23:46:29+09:00 started pid=23388: fast8 14 11 all2 163 12
+fast8 14x11 mode=All2 mod=163 residue=68 threads=12 kc=10 secs=0.60
+# 2026-12-14T23:46:29+09:00 started pid=13652: fast8 14 11 all2 157 12
+fast8 14x11 mode=All2 mod=157 residue=18 threads=12 kc=10 secs=0.67
+# 2026-12-14T23:46:30+09:00 started pid=22964: fast8 14 11 all2 151 12
+fast8 14x11 mode=All2 mod=151 residue=77 threads=12 kc=10 secs=1.04
+# 2026-12-14T23:46:31+09:00 started pid=51032: fast8 14 11 all2 149 12
+fast8 14x11 mode=All2 mod=149 residue=24 threads=12 kc=10 secs=0.91
+VALUE all2 14x11 value=3586653473681583662997996189175865822246420613470274 value_bits=172 product_bits=192 moduli=25 unchanged_for_last=2 finished=2026-12-14T23:46:32+09:00
+# 2026-12-14T23:46:32+09:00 started pid=12676: fast8 11 14 all2 251 12
+fast8 11x14 mode=All2 mod=251 residue=185 threads=12 kc=10 secs=9.03
+CHECK transpose all2 11x14 mod 251 against exact 14x11: 185 OK
+# 2026-12-14T23:46:41+09:00 started pid=5932: fast8 11 14 all2 256 12
+fast8 11x14 mode=All2 mod=256 residue=66 threads=12 kc=10 secs=9.35
+CHECK transpose all2 11x14 mod 256 against exact 14x11: 66 OK
+# 2026-12-14T23:46:52+09:00 started pid=40748: fast8 14 11 perfect 256 12
+fast8 14x11 mode=Perfect mod=256 residue=0 threads=12 kc=10 secs=1.18
+# 2026-12-14T23:46:54+09:00 started pid=10656: fast8 14 11 perfect 255 12
+fast8 14x11 mode=Perfect mod=255 residue=90 threads=12 kc=10 secs=0.63
+# 2026-12-14T23:46:56+09:00 started pid=20240: fast8 14 11 perfect 253 12
+fast8 14x11 mode=Perfect mod=253 residue=98 threads=12 kc=10 secs=0.93
+# 2026-12-14T23:46:57+09:00 started pid=45816: fast8 14 11 perfect 251 12
+fast8 14x11 mode=Perfect mod=251 residue=107 threads=12 kc=10 secs=1.32
+# 2026-12-14T23:46:59+09:00 started pid=2764: fast8 14 11 perfect 247 12
+fast8 14x11 mode=Perfect mod=247 residue=110 threads=12 kc=10 secs=0.81
+# 2026-12-14T23:46:59+09:00 started pid=34088: fast8 14 11 perfect 241 12
+fast8 14x11 mode=Perfect mod=241 residue=231 threads=12 kc=10 secs=0.83
+# 2026-12-14T23:47:00+09:00 started pid=45844: fast8 14 11 perfect 239 12
+fast8 14x11 mode=Perfect mod=239 residue=231 threads=12 kc=10 secs=0.43
+# 2026-12-14T23:47:01+09:00 started pid=12676: fast8 14 11 perfect 233 12
+fast8 14x11 mode=Perfect mod=233 residue=112 threads=12 kc=10 secs=0.78
+# 2026-12-14T23:47:02+09:00 started pid=30352: fast8 14 11 perfect 229 12
+fast8 14x11 mode=Perfect mod=229 residue=91 threads=12 kc=10 secs=0.17
+# 2026-12-14T23:47:02+09:00 started pid=22416: fast8 14 11 perfect 227 12
+fast8 14x11 mode=Perfect mod=227 residue=127 threads=12 kc=10 secs=0.85
+# 2026-12-14T23:47:03+09:00 started pid=50580: fast8 14 11 perfect 223 12
+fast8 14x11 mode=Perfect mod=223 residue=195 threads=12 kc=10 secs=0.50
+# 2026-12-14T23:47:04+09:00 started pid=3528: fast8 14 11 perfect 217 12
+fast8 14x11 mode=Perfect mod=217 residue=16 threads=12 kc=10 secs=0.48
+# 2026-12-14T23:47:04+09:00 started pid=12120: fast8 14 11 perfect 211 12
+fast8 14x11 mode=Perfect mod=211 residue=172 threads=12 kc=10 secs=0.27
+# 2026-12-14T23:47:05+09:00 started pid=41020: fast8 14 11 perfect 199 12
+fast8 14x11 mode=Perfect mod=199 residue=5 threads=12 kc=10 secs=0.44
+VALUE perfect 14x11 value=13328143652345597273450288640 value_bits=94 product_bits=111 moduli=14 unchanged_for_last=2 finished=2026-12-14T23:47:05+09:00
+# 2026-12-14T23:47:05+09:00 started pid=4976: fast8 11 14 perfect 251 12
+fast8 11x14 mode=Perfect mod=251 residue=107 threads=12 kc=10 secs=6.87
+CHECK transpose perfect 11x14 mod 251 against exact 14x11: 107 OK
+# 2026-12-14T23:47:12+09:00 started pid=45668: fast8 11 14 perfect 256 12
+fast8 11x14 mode=Perfect mod=256 residue=0 threads=12 kc=10 secs=8.24
+CHECK transpose perfect 11x14 mod 256 against exact 14x11: 0 OK
+# 2026-12-14T23:47:20+09:00 started pid=51680: fast8 14 14 all2 256 12
+fast8 14x14 mode=All2 mod=256 residue=180 threads=12 kc=10 secs=13.13
+# 2026-12-14T23:47:34+09:00 started pid=39652: fast8 14 14 all2 255 12
+fast8 14x14 mode=All2 mod=255 residue=100 threads=12 kc=10 secs=11.58
+# 2026-12-14T23:47:45+09:00 started pid=52496: fast8 14 14 all2 253 12
+fast8 14x14 mode=All2 mod=253 residue=62 threads=12 kc=10 secs=10.99
+# 2026-12-14T23:47:56+09:00 started pid=34448: fast8 14 14 all2 251 12
+fast8 14x14 mode=All2 mod=251 residue=133 threads=12 kc=10 secs=9.64
+# 2026-12-14T23:48:06+09:00 started pid=4804: fast8 14 14 all2 247 12
+fast8 14x14 mode=All2 mod=247 residue=208 threads=12 kc=10 secs=12.38
+# 2026-12-14T23:48:18+09:00 started pid=46072: fast8 14 14 all2 241 12
+fast8 14x14 mode=All2 mod=241 residue=86 threads=12 kc=10 secs=10.30
+# 2026-12-14T23:48:29+09:00 started pid=28600: fast8 14 14 all2 239 12
+fast8 14x14 mode=All2 mod=239 residue=227 threads=12 kc=10 secs=11.91
+# 2026-12-14T23:48:41+09:00 started pid=21392: fast8 14 14 all2 233 12
+fast8 14x14 mode=All2 mod=233 residue=101 threads=12 kc=10 secs=13.69
+# 2026-12-14T23:48:56+09:00 started pid=1160: fast8 14 14 all2 229 12
+fast8 14x14 mode=All2 mod=229 residue=54 threads=12 kc=10 secs=23.76
+# 2026-12-14T23:49:20+09:00 started pid=31652: fast8 14 14 all2 227 12
+fast8 14x14 mode=All2 mod=227 residue=110 threads=12 kc=10 secs=12.56
+# 2026-12-14T23:49:32+09:00 started pid=18320: fast8 14 14 all2 223 12
+fast8 14x14 mode=All2 mod=223 residue=122 threads=12 kc=10 secs=11.32
+# 2026-12-14T23:49:44+09:00 started pid=37884: fast8 14 14 all2 217 12
+fast8 14x14 mode=All2 mod=217 residue=35 threads=12 kc=10 secs=15.81
+# 2026-12-14T23:50:00+09:00 started pid=51036: fast8 14 14 all2 211 12
+fast8 14x14 mode=All2 mod=211 residue=54 threads=12 kc=10 secs=10.22
+# 2026-12-14T23:50:10+09:00 started pid=53140: fast8 14 14 all2 199 12
+fast8 14x14 mode=All2 mod=199 residue=166 threads=12 kc=10 secs=11.07
+# 2026-12-14T23:50:21+09:00 started pid=35040: fast8 14 14 all2 197 12
+fast8 14x14 mode=All2 mod=197 residue=133 threads=12 kc=10 secs=19.61
+# 2026-12-14T23:50:41+09:00 started pid=33316: fast8 14 14 all2 193 12
+fast8 14x14 mode=All2 mod=193 residue=25 threads=12 kc=10 secs=24.50
+# 2026-12-14T23:51:06+09:00 started pid=7436: fast8 14 14 all2 191 12
+fast8 14x14 mode=All2 mod=191 residue=167 threads=12 kc=10 secs=19.46
+# 2026-12-14T23:51:25+09:00 started pid=27192: fast8 14 14 all2 181 12
+fast8 14x14 mode=All2 mod=181 residue=38 threads=12 kc=10 secs=21.60
+# 2026-12-14T23:51:47+09:00 started pid=15196: fast8 14 14 all2 179 12
+fast8 14x14 mode=All2 mod=179 residue=47 threads=12 kc=10 secs=16.30
+# 2026-12-14T23:52:04+09:00 started pid=7100: fast8 14 14 all2 173 12
+fast8 14x14 mode=All2 mod=173 residue=55 threads=12 kc=10 secs=11.00
+# 2026-12-14T23:52:15+09:00 started pid=51044: fast8 14 14 all2 167 12
+fast8 14x14 mode=All2 mod=167 residue=151 threads=12 kc=10 secs=15.32
+# 2026-12-14T23:52:30+09:00 started pid=2576: fast8 14 14 all2 163 12
+fast8 14x14 mode=All2 mod=163 residue=0 threads=12 kc=10 secs=14.49
+# 2026-12-14T23:52:45+09:00 started pid=32660: fast8 14 14 all2 157 12
+fast8 14x14 mode=All2 mod=157 residue=92 threads=12 kc=10 secs=15.27
+# 2026-12-14T23:53:01+09:00 started pid=8472: fast8 14 14 all2 151 12
+fast8 14x14 mode=All2 mod=151 residue=4 threads=12 kc=10 secs=14.20
+# 2026-12-14T23:53:16+09:00 started pid=26140: fast8 14 14 all2 149 12
+fast8 14x14 mode=All2 mod=149 residue=89 threads=12 kc=10 secs=16.28
+# 2026-12-14T23:53:32+09:00 started pid=34464: fast8 14 14 all2 139 12
+fast8 14x14 mode=All2 mod=139 residue=65 threads=12 kc=10 secs=21.44
+# 2026-12-14T23:53:54+09:00 started pid=53736: fast8 14 14 all2 137 12
+fast8 14x14 mode=All2 mod=137 residue=9 threads=12 kc=10 secs=13.45
+# 2026-12-14T23:54:07+09:00 started pid=41796: fast8 14 14 all2 131 12
+fast8 14x14 mode=All2 mod=131 residue=110 threads=12 kc=10 secs=10.02
+# 2026-12-14T23:54:17+09:00 started pid=50000: fast8 14 14 all2 127 12
+fast8 14x14 mode=All2 mod=127 residue=104 threads=12 kc=10 secs=11.34
+# 2026-12-14T23:54:29+09:00 started pid=28724: fast8 14 14 all2 113 12
+fast8 14x14 mode=All2 mod=113 residue=64 threads=12 kc=10 secs=11.25
+# 2026-12-14T23:54:40+09:00 started pid=31904: fast8 14 14 all2 109 12
+fast8 14x14 mode=All2 mod=109 residue=7 threads=12 kc=10 secs=11.25
+# 2026-12-14T23:54:52+09:00 started pid=8340: fast8 14 14 all2 107 12
+fast8 14x14 mode=All2 mod=107 residue=33 threads=12 kc=10 secs=11.28
+VALUE all2 14x14 value=5321440664774957636000821247368681937742475133587936438219049904820 value_bits=222 product_bits=241 moduli=32 unchanged_for_last=2 finished=2026-12-14T23:55:03+09:00
+# 2026-12-14T23:55:03+09:00 started pid=32388: fast8 14 14 perfect 256 12
+fast8 14x14 mode=Perfect mod=256 residue=0 threads=12 kc=10 secs=8.77
+# 2026-12-14T23:55:12+09:00 started pid=40080: fast8 14 14 perfect 255 12
+fast8 14x14 mode=Perfect mod=255 residue=126 threads=12 kc=10 secs=9.78
+# 2026-12-14T23:55:22+09:00 started pid=50736: fast8 14 14 perfect 253 12
+fast8 14x14 mode=Perfect mod=253 residue=56 threads=12 kc=10 secs=11.04
+# 2026-12-14T23:55:33+09:00 started pid=18932: fast8 14 14 perfect 251 12
+fast8 14x14 mode=Perfect mod=251 residue=196 threads=12 kc=10 secs=9.48
+# 2026-12-14T23:55:42+09:00 started pid=15196: fast8 14 14 perfect 247 12
+fast8 14x14 mode=Perfect mod=247 residue=145 threads=12 kc=10 secs=9.17
+# 2026-12-14T23:55:52+09:00 started pid=51100: fast8 14 14 perfect 241 12
+fast8 14x14 mode=Perfect mod=241 residue=118 threads=12 kc=10 secs=8.85
+# 2026-12-14T23:56:01+09:00 started pid=53920: fast8 14 14 perfect 239 12
+fast8 14x14 mode=Perfect mod=239 residue=221 threads=12 kc=10 secs=9.26
+# 2026-12-14T23:56:10+09:00 started pid=32656: fast8 14 14 perfect 233 12
+fast8 14x14 mode=Perfect mod=233 residue=127 threads=12 kc=10 secs=10.48
+# 2026-12-14T23:56:20+09:00 started pid=42776: fast8 14 14 perfect 229 12
+fast8 14x14 mode=Perfect mod=229 residue=1 threads=12 kc=10 secs=10.68
+# 2026-12-14T23:56:31+09:00 started pid=43372: fast8 14 14 perfect 227 12
+fast8 14x14 mode=Perfect mod=227 residue=102 threads=12 kc=10 secs=9.57
+# 2026-12-14T23:56:41+09:00 started pid=46252: fast8 14 14 perfect 223 12
+fast8 14x14 mode=Perfect mod=223 residue=131 threads=12 kc=10 secs=10.06
+# 2026-12-14T23:56:51+09:00 started pid=20372: fast8 14 14 perfect 217 12
+fast8 14x14 mode=Perfect mod=217 residue=182 threads=12 kc=10 secs=11.59
+# 2026-12-14T23:57:03+09:00 started pid=53124: fast8 14 14 perfect 211 12
+fast8 14x14 mode=Perfect mod=211 residue=57 threads=12 kc=10 secs=13.78
+# 2026-12-14T23:57:16+09:00 started pid=48964: fast8 14 14 perfect 199 12
+fast8 14x14 mode=Perfect mod=199 residue=94 threads=12 kc=10 secs=12.26
+# 2026-12-14T23:57:29+09:00 started pid=40712: fast8 14 14 perfect 197 12
+fast8 14x14 mode=Perfect mod=197 residue=130 threads=12 kc=10 secs=11.92
+# 2026-12-14T23:57:41+09:00 started pid=35680: fast8 14 14 perfect 193 12
+fast8 14x14 mode=Perfect mod=193 residue=55 threads=12 kc=10 secs=10.11
+# 2026-12-14T23:57:51+09:00 started pid=16272: fast8 14 14 perfect 191 12
+fast8 14x14 mode=Perfect mod=191 residue=143 threads=12 kc=10 secs=10.43
+# 2026-12-14T23:58:02+09:00 started pid=7164: fast8 14 14 perfect 181 12
+fast8 14x14 mode=Perfect mod=181 residue=114 threads=12 kc=10 secs=9.56
+VALUE perfect 14x14 value=22955481585504112054668992845410625536 value_bits=125 product_bits=141 moduli=18 unchanged_for_last=2 finished=2026-12-14T23:58:11+09:00
+MILESTONE 2026-12-14T23:58:11+09:00 n<=14 finished
+# 2026-12-14T23:58:11+09:00 started pid=50024: fast8 15 11 all2 256 12
+fast8 15x11 mode=All2 mod=256 residue=85 threads=12 kc=10 secs=0.50
+# 2026-12-14T23:58:12+09:00 started pid=15932: fast8 15 11 all2 255 12
+fast8 15x11 mode=All2 mod=255 residue=33 threads=12 kc=10 secs=0.47
+# 2026-12-14T23:58:12+09:00 started pid=16640: fast8 15 11 all2 253 12
+fast8 15x11 mode=All2 mod=253 residue=27 threads=12 kc=10 secs=2.67
+# 2026-12-14T23:58:15+09:00 started pid=28348: fast8 15 11 all2 251 12
+fast8 15x11 mode=All2 mod=251 residue=26 threads=12 kc=10 secs=1.10
+# 2026-12-14T23:58:16+09:00 started pid=39072: fast8 15 11 all2 247 12
+fast8 15x11 mode=All2 mod=247 residue=222 threads=12 kc=10 secs=1.09
+# 2026-12-14T23:58:18+09:00 started pid=5004: fast8 15 11 all2 241 12
+fast8 15x11 mode=All2 mod=241 residue=73 threads=12 kc=10 secs=1.23
+# 2026-12-14T23:58:19+09:00 started pid=50652: fast8 15 11 all2 239 12
+fast8 15x11 mode=All2 mod=239 residue=77 threads=12 kc=10 secs=0.69
+# 2026-12-14T23:58:20+09:00 started pid=48220: fast8 15 11 all2 233 12
+fast8 15x11 mode=All2 mod=233 residue=80 threads=12 kc=10 secs=0.59
+# 2026-12-14T23:58:20+09:00 started pid=30776: fast8 15 11 all2 229 12
+fast8 15x11 mode=All2 mod=229 residue=87 threads=12 kc=10 secs=1.04
+# 2026-12-14T23:58:21+09:00 started pid=12256: fast8 15 11 all2 227 12
+fast8 15x11 mode=All2 mod=227 residue=4 threads=12 kc=10 secs=0.98
+# 2026-12-14T23:58:22+09:00 started pid=28568: fast8 15 11 all2 223 12
+fast8 15x11 mode=All2 mod=223 residue=190 threads=12 kc=10 secs=1.17
+# 2026-12-14T23:58:24+09:00 started pid=4564: fast8 15 11 all2 217 12
+fast8 15x11 mode=All2 mod=217 residue=168 threads=12 kc=10 secs=0.59
+# 2026-12-14T23:58:25+09:00 started pid=6112: fast8 15 11 all2 211 12
+fast8 15x11 mode=All2 mod=211 residue=197 threads=12 kc=10 secs=0.53
+# 2026-12-14T23:58:25+09:00 started pid=41276: fast8 15 11 all2 199 12
+fast8 15x11 mode=All2 mod=199 residue=33 threads=12 kc=10 secs=0.65
+# 2026-12-14T23:58:26+09:00 started pid=48512: fast8 15 11 all2 197 12
+fast8 15x11 mode=All2 mod=197 residue=117 threads=12 kc=10 secs=0.90
+# 2026-12-14T23:58:27+09:00 started pid=46252: fast8 15 11 all2 193 12
+fast8 15x11 mode=All2 mod=193 residue=94 threads=12 kc=10 secs=1.27
+# 2026-12-14T23:58:28+09:00 started pid=1604: fast8 15 11 all2 191 12
+fast8 15x11 mode=All2 mod=191 residue=134 threads=12 kc=10 secs=1.15
+# 2026-12-14T23:58:29+09:00 started pid=11664: fast8 15 11 all2 181 12
+fast8 15x11 mode=All2 mod=181 residue=116 threads=12 kc=10 secs=1.10
+# 2026-12-14T23:58:31+09:00 started pid=17728: fast8 15 11 all2 179 12
+fast8 15x11 mode=All2 mod=179 residue=73 threads=12 kc=10 secs=1.40
+# 2026-12-14T23:58:33+09:00 started pid=54060: fast8 15 11 all2 173 12
+fast8 15x11 mode=All2 mod=173 residue=67 threads=12 kc=10 secs=1.21
+# 2026-12-14T23:58:34+09:00 started pid=31524: fast8 15 11 all2 167 12
+fast8 15x11 mode=All2 mod=167 residue=166 threads=12 kc=10 secs=1.05
+# 2026-12-14T23:58:35+09:00 started pid=45072: fast8 15 11 all2 163 12
+fast8 15x11 mode=All2 mod=163 residue=51 threads=12 kc=10 secs=0.65
+# 2026-12-14T23:58:36+09:00 started pid=33460: fast8 15 11 all2 157 12
+fast8 15x11 mode=All2 mod=157 residue=90 threads=12 kc=10 secs=0.79
+# 2026-12-14T23:58:37+09:00 started pid=35920: fast8 15 11 all2 151 12
+fast8 15x11 mode=All2 mod=151 residue=42 threads=12 kc=10 secs=1.12
+# 2026-12-14T23:58:38+09:00 started pid=48508: fast8 15 11 all2 149 12
+fast8 15x11 mode=All2 mod=149 residue=142 threads=12 kc=10 secs=1.08
+# 2026-12-14T23:58:39+09:00 started pid=27072: fast8 15 11 all2 139 12
+fast8 15x11 mode=All2 mod=139 residue=17 threads=12 kc=10 secs=0.73
+# 2026-12-14T23:58:40+09:00 started pid=45204: fast8 15 11 all2 137 12
+fast8 15x11 mode=All2 mod=137 residue=14 threads=12 kc=10 secs=0.94
+VALUE all2 15x11 value=29136228979796040284140312661149883390580242611298371413 value_bits=185 product_bits=207 moduli=27 unchanged_for_last=3 finished=2026-12-14T23:58:41+09:00
+# 2026-12-14T23:58:41+09:00 started pid=28688: fast8 11 15 all2 251 12
+fast8 11x15 mode=All2 mod=251 residue=26 threads=12 kc=10 secs=20.52
+CHECK transpose all2 11x15 mod 251 against exact 15x11: 26 OK
+# 2026-12-14T23:59:02+09:00 started pid=46480: fast8 11 15 all2 256 12
+fast8 11x15 mode=All2 mod=256 residue=85 threads=12 kc=10 secs=17.76
+CHECK transpose all2 11x15 mod 256 against exact 15x11: 85 OK
+# 2026-12-14T23:59:19+09:00 started pid=15656: fast8 15 11 near 256 12
+fast8 15x11 mode=Near mod=256 residue=0 threads=12 kc=10 secs=0.18
+# 2026-12-14T23:59:20+09:00 started pid=41376: fast8 15 11 near 255 12
+fast8 15x11 mode=Near mod=255 residue=44 threads=12 kc=10 secs=0.19
+# 2026-12-14T23:59:20+09:00 started pid=53952: fast8 15 11 near 253 12
+fast8 15x11 mode=Near mod=253 residue=234 threads=12 kc=10 secs=0.19
+# 2026-12-14T23:59:20+09:00 started pid=40920: fast8 15 11 near 251 12
+fast8 15x11 mode=Near mod=251 residue=57 threads=12 kc=10 secs=0.23
+# 2026-12-14T23:59:20+09:00 started pid=49648: fast8 15 11 near 247 12
+fast8 15x11 mode=Near mod=247 residue=86 threads=12 kc=10 secs=0.20
+# 2026-12-14T23:59:21+09:00 started pid=46480: fast8 15 11 near 241 12
+fast8 15x11 mode=Near mod=241 residue=12 threads=12 kc=10 secs=0.20
+# 2026-12-14T23:59:21+09:00 started pid=9080: fast8 15 11 near 239 12
+fast8 15x11 mode=Near mod=239 residue=75 threads=12 kc=10 secs=0.19
+# 2026-12-14T23:59:21+09:00 started pid=35740: fast8 15 11 near 233 12
+fast8 15x11 mode=Near mod=233 residue=213 threads=12 kc=10 secs=0.20
+# 2026-12-14T23:59:21+09:00 started pid=33516: fast8 15 11 near 229 12
+fast8 15x11 mode=Near mod=229 residue=160 threads=12 kc=10 secs=0.21
+# 2026-12-14T23:59:22+09:00 started pid=36456: fast8 15 11 near 227 12
+fast8 15x11 mode=Near mod=227 residue=78 threads=12 kc=10 secs=0.23
+# 2026-12-14T23:59:22+09:00 started pid=21288: fast8 15 11 near 223 12
+fast8 15x11 mode=Near mod=223 residue=55 threads=12 kc=10 secs=0.31
+# 2026-12-14T23:59:22+09:00 started pid=50960: fast8 15 11 near 217 12
+fast8 15x11 mode=Near mod=217 residue=4 threads=12 kc=10 secs=0.27
+# 2026-12-14T23:59:22+09:00 started pid=11588: fast8 15 11 near 211 12
+fast8 15x11 mode=Near mod=211 residue=87 threads=12 kc=10 secs=0.27
+# 2026-12-14T23:59:23+09:00 started pid=20888: fast8 15 11 near 199 12
+fast8 15x11 mode=Near mod=199 residue=139 threads=12 kc=10 secs=0.19
+# 2026-12-14T23:59:23+09:00 started pid=2260: fast8 15 11 near 197 12
+fast8 15x11 mode=Near mod=197 residue=196 threads=12 kc=10 secs=0.19
+# 2026-12-14T23:59:23+09:00 started pid=26636: fast8 15 11 near 193 12
+fast8 15x11 mode=Near mod=193 residue=103 threads=12 kc=10 secs=0.21
+VALUE near 15x11 value=98882770004686921639736958539264 value_bits=107 product_bits=126 moduli=16 unchanged_for_last=2 finished=2026-12-14T23:59:23+09:00
+# 2026-12-14T23:59:23+09:00 started pid=45300: fast8 11 15 near 251 12
+fast8 11x15 mode=Near mod=251 residue=57 threads=12 kc=10 secs=46.05
+CHECK transpose near 11x15 mod 251 against exact 15x11: 57 OK
+# 2026-12-15T00:00:10+09:00 started pid=8972: fast8 11 15 near 256 12
+fast8 11x15 mode=Near mod=256 residue=0 threads=12 kc=10 secs=52.49
+CHECK transpose near 11x15 mod 256 against exact 15x11: 0 OK
+# 2026-12-15T00:01:02+09:00 started pid=44664: fast8 15 15 all2 256 12
+fast8 15x15 mode=All2 mod=256 residue=248 threads=12 kc=10 secs=40.31
+# 2026-12-15T00:01:42+09:00 started pid=49732: fast8 15 15 all2 255 12
+fast8 15x15 mode=All2 mod=255 residue=21 threads=12 kc=10 secs=33.50
+# 2026-12-15T00:02:16+09:00 started pid=38796: fast8 15 15 all2 253 12
+fast8 15x15 mode=All2 mod=253 residue=153 threads=12 kc=10 secs=35.56
+# 2026-12-15T00:02:52+09:00 started pid=20568: fast8 15 15 all2 251 12
+fast8 15x15 mode=All2 mod=251 residue=133 threads=12 kc=10 secs=34.77
+# 2026-12-15T00:03:27+09:00 started pid=47512: fast8 15 15 all2 247 12
+fast8 15x15 mode=All2 mod=247 residue=218 threads=12 kc=10 secs=32.85
+# 2026-12-15T00:04:00+09:00 started pid=16884: fast8 15 15 all2 241 12
+fast8 15x15 mode=All2 mod=241 residue=237 threads=12 kc=10 secs=29.81
+# 2026-12-15T00:04:31+09:00 started pid=46640: fast8 15 15 all2 239 12
+fast8 15x15 mode=All2 mod=239 residue=11 threads=12 kc=10 secs=32.14
+# 2026-12-15T00:05:03+09:00 started pid=30048: fast8 15 15 all2 233 12
+fast8 15x15 mode=All2 mod=233 residue=162 threads=12 kc=10 secs=38.12
+# 2026-12-15T00:05:41+09:00 started pid=6148: fast8 15 15 all2 229 12
+fast8 15x15 mode=All2 mod=229 residue=63 threads=12 kc=10 secs=48.03
+# 2026-12-15T00:06:29+09:00 started pid=53908: fast8 15 15 all2 227 12
+fast8 15x15 mode=All2 mod=227 residue=51 threads=12 kc=10 secs=42.29
+# 2026-12-15T00:07:12+09:00 started pid=49056: fast8 15 15 all2 223 12
+fast8 15x15 mode=All2 mod=223 residue=23 threads=12 kc=10 secs=34.76
+# 2026-12-15T00:07:47+09:00 started pid=28260: fast8 15 15 all2 217 12
+fast8 15x15 mode=All2 mod=217 residue=80 threads=12 kc=10 secs=34.01
+# 2026-12-15T00:08:21+09:00 started pid=35900: fast8 15 15 all2 211 12
+fast8 15x15 mode=All2 mod=211 residue=153 threads=12 kc=10 secs=31.08
+# 2026-12-15T00:08:52+09:00 started pid=33452: fast8 15 15 all2 199 12
+fast8 15x15 mode=All2 mod=199 residue=99 threads=12 kc=10 secs=26.18
+# 2026-12-15T00:09:19+09:00 started pid=19148: fast8 15 15 all2 197 12
+fast8 15x15 mode=All2 mod=197 residue=81 threads=12 kc=10 secs=22.47
+# 2026-12-15T00:09:41+09:00 started pid=11292: fast8 15 15 all2 193 12
+fast8 15x15 mode=All2 mod=193 residue=139 threads=12 kc=10 secs=21.04
+# 2026-12-15T00:10:02+09:00 started pid=33892: fast8 15 15 all2 191 12
+fast8 15x15 mode=All2 mod=191 residue=170 threads=12 kc=10 secs=21.47
+# 2026-12-15T00:10:24+09:00 started pid=39656: fast8 15 15 all2 181 12
+fast8 15x15 mode=All2 mod=181 residue=104 threads=12 kc=10 secs=24.21
+# 2026-12-15T00:10:48+09:00 started pid=53160: fast8 15 15 all2 179 12
+fast8 15x15 mode=All2 mod=179 residue=41 threads=12 kc=10 secs=45.48
+# 2026-12-15T00:11:34+09:00 started pid=6292: fast8 15 15 all2 173 12
+fast8 15x15 mode=All2 mod=173 residue=72 threads=12 kc=10 secs=27.27
+# 2026-12-15T00:12:01+09:00 started pid=54520: fast8 15 15 all2 167 12
+fast8 15x15 mode=All2 mod=167 residue=13 threads=12 kc=10 secs=22.01
+# 2026-12-15T00:12:23+09:00 started pid=34508: fast8 15 15 all2 163 12
+fast8 15x15 mode=All2 mod=163 residue=124 threads=12 kc=10 secs=23.12
+# 2026-12-15T00:12:46+09:00 started pid=30916: fast8 15 15 all2 157 12
+fast8 15x15 mode=All2 mod=157 residue=27 threads=12 kc=10 secs=20.66
+# 2026-12-15T00:13:07+09:00 started pid=46480: fast8 15 15 all2 151 12
+fast8 15x15 mode=All2 mod=151 residue=127 threads=12 kc=10 secs=21.04
+# 2026-12-15T00:13:28+09:00 started pid=35248: fast8 15 15 all2 149 12
+fast8 15x15 mode=All2 mod=149 residue=131 threads=12 kc=10 secs=20.53
+# 2026-12-15T00:13:49+09:00 started pid=36624: fast8 15 15 all2 139 12
+fast8 15x15 mode=All2 mod=139 residue=73 threads=12 kc=10 secs=20.29
+# 2026-12-15T00:14:09+09:00 started pid=44432: fast8 15 15 all2 137 12
+fast8 15x15 mode=All2 mod=137 residue=28 threads=12 kc=10 secs=20.90
+# 2026-12-15T00:14:30+09:00 started pid=4308: fast8 15 15 all2 131 12
+fast8 15x15 mode=All2 mod=131 residue=68 threads=12 kc=10 secs=29.28
+# 2026-12-15T00:15:00+09:00 started pid=54552: fast8 15 15 all2 127 12
+fast8 15x15 mode=All2 mod=127 residue=124 threads=12 kc=10 secs=24.37
+# 2026-12-15T00:15:25+09:00 started pid=1608: fast8 15 15 all2 113 12
+fast8 15x15 mode=All2 mod=113 residue=39 threads=12 kc=10 secs=26.14
+# 2026-12-15T00:15:51+09:00 started pid=54736: fast8 15 15 all2 109 12
+fast8 15x15 mode=All2 mod=109 residue=5 threads=12 kc=10 secs=25.48
+# 2026-12-15T00:16:16+09:00 started pid=47280: fast8 15 15 all2 107 12
+fast8 15x15 mode=All2 mod=107 residue=36 threads=12 kc=10 secs=25.06
+# 2026-12-15T00:16:42+09:00 started pid=50756: fast8 15 15 all2 103 12
+fast8 15x15 mode=All2 mod=103 residue=37 threads=12 kc=10 secs=25.82
+# 2026-12-15T00:17:07+09:00 started pid=3596: fast8 15 15 all2 101 12
+fast8 15x15 mode=All2 mod=101 residue=25 threads=12 kc=10 secs=25.67
+# 2026-12-15T00:17:33+09:00 started pid=33564: fast8 15 15 all2 97 12
+fast8 15x15 mode=All2 mod=97 residue=75 threads=12 kc=10 secs=39.83
+# 2026-12-15T00:18:13+09:00 started pid=19440: fast8 15 15 all2 89 12
+fast8 15x15 mode=All2 mod=89 residue=70 threads=12 kc=10 secs=26.82
+# 2026-12-15T00:18:40+09:00 started pid=37980: fast8 15 15 all2 83 12
+fast8 15x15 mode=All2 mod=83 residue=71 threads=12 kc=10 secs=27.36
+VALUE all2 15x15 value=167153445154680527256200380908367409237398223944818047989484539840923446653176 value_bits=257 product_bits=274 moduli=37 unchanged_for_last=2 finished=2026-12-15T00:19:07+09:00
+# 2026-12-15T00:19:07+09:00 started pid=53072: fast8 15 15 near 256 12
+fast8 15x15 mode=Near mod=256 residue=128 threads=12 kc=10 secs=55.66
+# 2026-12-15T00:20:03+09:00 started pid=54960: fast8 15 15 near 255 12
+fast8 15x15 mode=Near mod=255 residue=231 threads=12 kc=10 secs=51.12
+# 2026-12-15T00:20:54+09:00 started pid=37800: fast8 15 15 near 253 12
+fast8 15x15 mode=Near mod=253 residue=92 threads=12 kc=10 secs=54.26
+# 2026-12-15T00:21:48+09:00 started pid=10656: fast8 15 15 near 251 12
+fast8 15x15 mode=Near mod=251 residue=67 threads=12 kc=10 secs=43.78
+# 2026-12-15T00:22:32+09:00 started pid=52152: fast8 15 15 near 247 12
+fast8 15x15 mode=Near mod=247 residue=14 threads=12 kc=10 secs=43.54
+# 2026-12-15T00:23:16+09:00 started pid=41812: fast8 15 15 near 241 12
+fast8 15x15 mode=Near mod=241 residue=240 threads=12 kc=10 secs=50.56
+# 2026-12-15T00:24:07+09:00 started pid=32836: fast8 15 15 near 239 12
+fast8 15x15 mode=Near mod=239 residue=158 threads=12 kc=10 secs=44.45
+# 2026-12-15T00:24:51+09:00 started pid=53184: fast8 15 15 near 233 12
+fast8 15x15 mode=Near mod=233 residue=54 threads=12 kc=10 secs=43.92
+# 2026-12-15T00:25:35+09:00 started pid=14896: fast8 15 15 near 229 12
+fast8 15x15 mode=Near mod=229 residue=69 threads=12 kc=10 secs=56.70
+# 2026-12-15T00:26:32+09:00 started pid=5908: fast8 15 15 near 227 12
+fast8 15x15 mode=Near mod=227 residue=225 threads=12 kc=10 secs=73.92
+# 2026-12-15T00:27:46+09:00 started pid=13652: fast8 15 15 near 223 12
+fast8 15x15 mode=Near mod=223 residue=61 threads=12 kc=10 secs=63.86
+# 2026-12-15T00:28:50+09:00 started pid=51008: fast8 15 15 near 217 12
+fast8 15x15 mode=Near mod=217 residue=31 threads=12 kc=10 secs=70.64
+# 2026-12-15T00:30:00+09:00 started pid=8312: fast8 15 15 near 211 12
+fast8 15x15 mode=Near mod=211 residue=105 threads=12 kc=10 secs=73.50
+# 2026-12-15T00:31:14+09:00 started pid=3556: fast8 15 15 near 199 12
+fast8 15x15 mode=Near mod=199 residue=126 threads=12 kc=10 secs=71.16
+# 2026-12-15T00:32:25+09:00 started pid=32260: fast8 15 15 near 197 12
+fast8 15x15 mode=Near mod=197 residue=11 threads=12 kc=10 secs=64.12
+# 2026-12-15T00:33:29+09:00 started pid=43572: fast8 15 15 near 193 12
+fast8 15x15 mode=Near mod=193 residue=32 threads=12 kc=10 secs=78.30
+# 2026-12-15T00:34:48+09:00 started pid=36604: fast8 15 15 near 191 12
+fast8 15x15 mode=Near mod=191 residue=140 threads=12 kc=10 secs=79.33
+# 2026-12-15T00:36:07+09:00 started pid=50268: fast8 15 15 near 181 12
+fast8 15x15 mode=Near mod=181 residue=35 threads=12 kc=10 secs=83.47
+# 2026-12-15T00:37:31+09:00 started pid=50816: fast8 15 15 near 179 12
+fast8 15x15 mode=Near mod=179 residue=12 threads=12 kc=10 secs=75.56
+# 2026-12-15T00:38:47+09:00 started pid=37964: fast8 15 15 near 173 12
+fast8 15x15 mode=Near mod=173 residue=2 threads=12 kc=10 secs=61.19
+# 2026-12-15T00:39:48+09:00 started pid=43028: fast8 15 15 near 167 12
+fast8 15x15 mode=Near mod=167 residue=38 threads=12 kc=10 secs=53.12
+# 2026-12-15T00:40:41+09:00 started pid=38216: fast8 15 15 near 163 12
+fast8 15x15 mode=Near mod=163 residue=7 threads=12 kc=10 secs=51.81
+VALUE near 15x15 value=2604182420189498182846630609133889254417924736 value_bits=151 product_bits=171 moduli=22 unchanged_for_last=2 finished=2026-12-15T00:41:33+09:00
+MILESTONE 2026-12-15T00:41:33+09:00 n=15 finished
+# 2026-12-15T00:41:33+09:00 started pid=12220: fast8 16 11 all2 256 12
+fast8 16x11 mode=All2 mod=256 residue=235 threads=12 kc=10 secs=0.53
+# 2026-12-15T00:41:34+09:00 started pid=28424: fast8 16 11 all2 255 12
+fast8 16x11 mode=All2 mod=255 residue=42 threads=12 kc=10 secs=0.40
+# 2026-12-15T00:41:34+09:00 started pid=46064: fast8 16 11 all2 253 12
+fast8 16x11 mode=All2 mod=253 residue=129 threads=12 kc=10 secs=0.31
+# 2026-12-15T00:41:35+09:00 started pid=35944: fast8 16 11 all2 251 12
+fast8 16x11 mode=All2 mod=251 residue=171 threads=12 kc=10 secs=0.28
+# 2026-12-15T00:41:35+09:00 started pid=20888: fast8 16 11 all2 247 12
+fast8 16x11 mode=All2 mod=247 residue=118 threads=12 kc=10 secs=0.35
+# 2026-12-15T00:41:35+09:00 started pid=29396: fast8 16 11 all2 241 12
+fast8 16x11 mode=All2 mod=241 residue=79 threads=12 kc=10 secs=0.21
+# 2026-12-15T00:41:35+09:00 started pid=44584: fast8 16 11 all2 239 12
+fast8 16x11 mode=All2 mod=239 residue=27 threads=12 kc=10 secs=0.23
+# 2026-12-15T00:41:36+09:00 started pid=29908: fast8 16 11 all2 233 12
+fast8 16x11 mode=All2 mod=233 residue=14 threads=12 kc=10 secs=0.26
+# 2026-12-15T00:41:36+09:00 started pid=46684: fast8 16 11 all2 229 12
+fast8 16x11 mode=All2 mod=229 residue=23 threads=12 kc=10 secs=0.43
+# 2026-12-15T00:41:36+09:00 started pid=16608: fast8 16 11 all2 227 12
+fast8 16x11 mode=All2 mod=227 residue=118 threads=12 kc=10 secs=0.49
+# 2026-12-15T00:41:37+09:00 started pid=34236: fast8 16 11 all2 223 12
+fast8 16x11 mode=All2 mod=223 residue=106 threads=12 kc=10 secs=0.41
+# 2026-12-15T00:41:37+09:00 started pid=17652: fast8 16 11 all2 217 12
+fast8 16x11 mode=All2 mod=217 residue=136 threads=12 kc=10 secs=0.26
+# 2026-12-15T00:41:38+09:00 started pid=26636: fast8 16 11 all2 211 12
+fast8 16x11 mode=All2 mod=211 residue=174 threads=12 kc=10 secs=0.34
+# 2026-12-15T00:41:38+09:00 started pid=38236: fast8 16 11 all2 199 12
+fast8 16x11 mode=All2 mod=199 residue=146 threads=12 kc=10 secs=0.28
+# 2026-12-15T00:41:39+09:00 started pid=31680: fast8 16 11 all2 197 12
+fast8 16x11 mode=All2 mod=197 residue=136 threads=12 kc=10 secs=0.20
+# 2026-12-15T00:41:39+09:00 started pid=37872: fast8 16 11 all2 193 12
+fast8 16x11 mode=All2 mod=193 residue=64 threads=12 kc=10 secs=0.23
+# 2026-12-15T00:41:39+09:00 started pid=35348: fast8 16 11 all2 191 12
+fast8 16x11 mode=All2 mod=191 residue=95 threads=12 kc=10 secs=0.22
+# 2026-12-15T00:41:40+09:00 started pid=48896: fast8 16 11 all2 181 12
+fast8 16x11 mode=All2 mod=181 residue=177 threads=12 kc=10 secs=0.23
+# 2026-12-15T00:41:40+09:00 started pid=38952: fast8 16 11 all2 179 12
+fast8 16x11 mode=All2 mod=179 residue=43 threads=12 kc=10 secs=0.36
+# 2026-12-15T00:41:40+09:00 started pid=54744: fast8 16 11 all2 173 12
+fast8 16x11 mode=All2 mod=173 residue=97 threads=12 kc=10 secs=0.24
+# 2026-12-15T00:41:40+09:00 started pid=43284: fast8 16 11 all2 167 12
+fast8 16x11 mode=All2 mod=167 residue=20 threads=12 kc=10 secs=0.22
+# 2026-12-15T00:41:41+09:00 started pid=53496: fast8 16 11 all2 163 12
+fast8 16x11 mode=All2 mod=163 residue=78 threads=12 kc=10 secs=0.30
+# 2026-12-15T00:41:41+09:00 started pid=9336: fast8 16 11 all2 157 12
+fast8 16x11 mode=All2 mod=157 residue=149 threads=12 kc=10 secs=0.26
+# 2026-12-15T00:41:41+09:00 started pid=14212: fast8 16 11 all2 151 12
+fast8 16x11 mode=All2 mod=151 residue=74 threads=12 kc=10 secs=0.41
+# 2026-12-15T00:41:42+09:00 started pid=13404: fast8 16 11 all2 149 12
+fast8 16x11 mode=All2 mod=149 residue=72 threads=12 kc=10 secs=0.41
+# 2026-12-15T00:41:43+09:00 started pid=25104: fast8 16 11 all2 139 12
+fast8 16x11 mode=All2 mod=139 residue=101 threads=12 kc=10 secs=0.34
+# 2026-12-15T00:41:43+09:00 started pid=36904: fast8 16 11 all2 137 12
+fast8 16x11 mode=All2 mod=137 residue=91 threads=12 kc=10 secs=0.21
+# 2026-12-15T00:41:43+09:00 started pid=13436: fast8 16 11 all2 131 12
+fast8 16x11 mode=All2 mod=131 residue=20 threads=12 kc=10 secs=0.20
+VALUE all2 16x11 value=236682130156199212226422417505792224526025975426066504642027 value_bits=198 product_bits=214 moduli=28 unchanged_for_last=2 finished=2026-12-15T00:41:43+09:00
+# 2026-12-15T00:41:43+09:00 started pid=38088: fast8 11 16 all2 251 12
+fast8 11x16 mode=All2 mod=251 residue=171 threads=12 kc=10 secs=91.55
+CHECK transpose all2 11x16 mod 251 against exact 16x11: 171 OK
+# 2026-12-15T00:43:15+09:00 started pid=53200: fast8 11 16 all2 256 12
+fast8 11x16 mode=All2 mod=256 residue=235 threads=12 kc=10 secs=113.44
+CHECK transpose all2 11x16 mod 256 against exact 16x11: 235 OK
+STOPPED 2026-12-15T00:45:09+09:00 stop file found

@@ -1,0 +1,1 @@
+dense_b vs brute: OK 32 BAD 0 (boards with deficiency>1 skipped: 19 )

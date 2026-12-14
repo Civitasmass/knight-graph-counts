@@ -1,0 +1,1 @@
+S R=11 C=11 D=255 uncovered=1 maxsize=60 b=39590349016156548270368 maxstates=8253504 secs=233.9

@@ -1,0 +1,8 @@
+B 12x12 p=20 reach=24428448 maxreach=24428448 elapsed 5.3s
+B 12x12 p=40 reach=25165824 maxreach=33030144 elapsed 10.4s
+B 12x12 p=60 reach=33030144 maxreach=33030144 elapsed 15.7s
+B 12x12 p=80 reach=31457280 maxreach=33030144 elapsed 22.0s
+B 12x12 p=100 reach=25165824 maxreach=33030144 elapsed 28.0s
+B 12x12 p=120 reach=33030144 maxreach=33030144 elapsed 34.2s
+B 12x12 p=140 reach=32 maxreach=33030144 elapsed 36.6s
+B 12x12 p=144 reach=2 maxreach=33030144 elapsed 37.1s

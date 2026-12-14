@@ -1,0 +1,210 @@
+\documentclass[11pt,letterpaper]{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black]{hyperref}
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\K}[1]{K_{#1}}
+\newcommand{\Mm}{M}
+\newcommand{\seq}[1]{\href{https://oeis.org/#1}{#1}}
+
+% numbers and tables generated from the result files by runs/make_tables.py
+\input{numbers.tex}
+
+\title{\textbf{Counting on knight graphs:\\ the longest cycles of the $7\times 7$ board\\ and new values for matchings and dominating sets}}
+
+\author{Jing Qian\thanks{\raggedright Programs, raw logs, exactness certificates and the independent recomputations: \url{\repourl}\archivenote. This note was produced by an AI system; see Section~\ref{sec:ai}.}}
+
+\date{December 15, 2026}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+The $n\times n$ knight graph has the cells of an $n\times n$ chessboard as vertices, two cells being adjacent when a knight can move between them.
+We determine the number of longest cycles of the $7\times 7$ knight graph: there are exactly $\numLongestSeven$ cycles through $48$ of the $49$ cells, and none through all of them.
+We also extend four counting sequences of the OEIS for these graphs: the number of maximal matchings for $n = 7,\dots,10$, the number of dominating sets for $n = 10$, the number of matchings for $n = 12,\dots,15$, and the number of maximum matchings for $n = 11,\dots,15$.
+The cycle count is obtained by two programs that share no code (a frontier dynamic programme and a direct enumeration).
+The other values come from a dense transfer computation carried out in place on a table of $3^{2n+1}$ or $2^{2n+1}$ one-byte residues; exactness of the reconstructed integers is proved by elementary upper bounds, and seven of the fourteen new values were recomputed independently.
+All computations ran on one desktop computer. The work, including the choice of problem, was carried out by an AI system; the circumstances are described in Section~\ref{sec:ai}.
+\end{abstract}
+
+\section{Introduction}
+
+For positive integers $h, w$ let $\K{h\times w}$ be the \emph{knight graph} of the board with $h$ rows and $w$ columns: its vertices are the $hw$ cells $(r,c)$, and $(r,c)$, $(r',c')$ are adjacent when $\{|r-r'|,|c-c'|\}=\{1,2\}$. We write $\K{n}=\K{n\times n}$. The graph is bipartite (colour a cell by the parity of $r+c$), and for odd $n$ the two colour classes of $\K n$ have $(n^2+1)/2$ and $(n^2-1)/2$ cells.
+
+The On-Line Encyclopedia of Integer Sequences \cite{OEIS} records many counting sequences for $\K n$, most of them contributed by E.~W.~Weisstein in connection with \cite{MathWorld}. This note concerns five of them. For a graph $G$, a \emph{matching} is a set of pairwise disjoint edges (the empty set included); it is \emph{maximal} if no edge of $G$ can be added to it, and \emph{maximum} if no matching has more edges. A \emph{dominating set} is a set $S$ of vertices such that every vertex outside $S$ has a neighbour in $S$.
+\begin{center}
+\small
+\begin{tabular}{@{}llll@{}}
+\toprule
+sequence & $a(n)$, for the graph $\K n$ & in the OEIS on 14 Dec 2026 & later terms by\\
+\midrule
+\seq{A301649} & number of longest cycles & $n\le 6$, and $a(8)$ in a comment & see below\\
+\seq{A289200} & number of maximal matchings & $n\le 6$ & E.~W.~Weisstein\\
+\seq{A287071} & number of dominating sets & $n\le 9$ & A.~Howroyd\\
+\seq{A287225} & number of matchings & $n\le 11$ & A.~Howroyd\\
+\seq{A289202} & number of maximum matchings & $n\le 10$ & A.~Howroyd\\
+\bottomrule
+\end{tabular}
+\end{center}
+For even $n\ge 6$ the longest cycles are the closed knight's tours, so $a(2k)$ of \seq{A301649} is the number of undirected closed tours of the $2k\times 2k$ board, sequence \seq{A001230}: $9862$ for $6\times 6$, and $13\,267\,364\,410\,532$ for $8\times 8$, a value with a well-known history \cite{LW96,McKay97}. (The OEIS also lists a value for $10\times 10$, contributed by L.~Li in December 2026.) For odd $n$ there is no closed tour \cite{Schwenk91}, and the entry stopped at $n=6$ because $a(7)$ was missing.
+
+\begin{theorem}\label{thm:cycles}
+The longest cycles of the $7\times 7$ knight graph have $48$ cells, and there are exactly $\numLongestSeven$ of them. Each avoids one cell of the colour of the corners; the number of $48$-cell cycles avoiding a given cell is listed in Table~\ref{tab:cells}.
+\end{theorem}
+
+\begin{theorem}\label{thm:values}
+The numbers of matchings, maximum matchings, maximal matchings and dominating sets of $\K n$ have the values in Tables~\ref{tab:values} and~\ref{tab:values2}; the entries marked ``new'' extend the data listed in the OEIS on 14 December 2026.
+\end{theorem}
+
+Both theorems are computer-assisted. Section~\ref{sec:cycles} gives the argument and the two programs behind Theorem~\ref{thm:cycles}. Section~\ref{sec:dense} describes the method behind Theorem~\ref{thm:values}, Section~\ref{sec:exact} proves that the integers reconstructed from residues are exact, and Section~\ref{sec:checks} lists the checks, including which values were recomputed independently and which were not.
+
+We make no claim that these computations are difficult. The cycle count takes about a minute per removed cell on a desktop computer, and the largest of the other computations about half an hour. The terms appear to have been missing because nobody had run the computation; the purpose of this note is to record them together with enough independent evidence that they can be relied on.
+
+\section{Longest cycles of the \texorpdfstring{$7\times7$}{7x7} board}\label{sec:cycles}
+
+\begin{lemma}\label{lem:parity}
+Let $n$ be odd. A cycle of $\K n$ has at most $n^2-1$ cells, and a cycle with $n^2-1$ cells avoids exactly one cell, which has the colour of the corners. Consequently, if such a cycle exists, the number of longest cycles of $\K n$ is $\sum_{c} H(\K n - c)$, where $c$ runs over the $(n^2+1)/2$ cells of the colour of the corners and $H(G)$ denotes the number of Hamiltonian cycles of $G$.
+\end{lemma}
+\begin{proof}
+A cycle in a bipartite graph alternates between the colour classes, so it uses equally many cells of each. The smaller class has $(n^2-1)/2$ cells, which gives the bound; a cycle attaining it uses all cells of the smaller class and all but one of the larger class, which contains the corners.
+\end{proof}
+
+For $n=7$ the $25$ cells of the larger class fall into six classes under the symmetries of the square. Table~\ref{tab:cells} gives $H(\K 7 - c)$ for each; the sum over all $25$ cells is $\numLongestSeven$, which is positive, and this proves Theorem~\ref{thm:cycles}. The value for a removed corner agrees with the term $a(24)=682189688$ of Knuth's sequence \seq{A383663} \cite{Knuth8a}, which counts closed tours on the first $48$ cells of a $7\times 7$ board. For $n=5$ the same computation gives $30$ for each corner (Knuth's \seq{A383661}$(12)$) and $0$ for the other nine cells, hence the known $a(5)=120$.
+
+\input{tab_cells.tex}
+
+\paragraph{Program A: frontier dynamic programming (\texttt{src/hc.rs}).}
+The cells of an $h\times w$ board with some cells removed are numbered $p=rw+c$ and processed in this order. In a Hamiltonian cycle every cell has exactly two cycle edges. When cell $p$ is processed we choose the set of at most two earlier neighbours to which it is joined; its remaining edges must come from later neighbours. Only the cells $p-2w,\dots,p$ can still have unprocessed neighbours, and the state records for each of them whether it needs no further edge, has no edge yet (and needs two), or is an end of a path fragment (and needs one), together with the pairing of the fragment ends. A state is discarded as soon as some cell needs more edges than it has unprocessed neighbours, and the two ends of one fragment may be joined only by the last cell of the board, so the only cycle ever closed is a Hamiltonian one. Each Hamiltonian cycle corresponds to exactly one sequence of choices. States are held in a hash table (four bits per cell, fragment labels renamed in order of first appearance) with $128$-bit counts and overflow checks. For $7\times 7$ with one cell removed the largest layer has between $2.5$ and $17.0$ million states, depending on the cell.
+
+We ran program A separately for all $25$ cells rather than for one representative of each class: the eight images of a cell under the symmetries of the square lead to different computations (the removed cell lies in different rows), and they returned equal counts in every class.
+
+\paragraph{Program B: direct enumeration (\texttt{src/enumhc.rs}).}
+Choose a cell $s$ of smallest degree. For each pair $\{a,b\}$ of neighbours of $s$, list the paths that start at $a$, visit every cell other than $s$, and end at $b$, by depth-first search; every Hamiltonian cycle is found exactly once. A partial path with current end $x$ is abandoned if some unvisited cell other than $b$ has fewer than two neighbours among the unvisited cells and $x$; if two unvisited neighbours of $x$ each have exactly two such neighbours (both would have to be visited next); if $b$ has no unvisited neighbour while other cells remain; or if the unvisited cells are not all reachable from $x$ through unvisited cells. No table of states is kept. Program B was run for one cell of each of the six classes and returned the six numbers of Table~\ref{tab:cells}.
+
+\paragraph{Checks of both programs.}
+Both programs reproduce the published numbers of closed tours on the $5\times 6$, $6\times 6$, $5\times 8$ and $6\times 7$ boards ($8$, $9862$, $44202$, $1067638$; sequences \seq{A175855}, \seq{A001230}, \seq{A175881}); program A also those of the $6\times 8$ and $7\times 8$ boards ($55488142$ and $34524432316$; \seq{A175881}, \seq{A193054}) and the terms $a(22)=2213327$, $a(23)=50139185$ of \seq{A383663}, which have several cells removed. Program A agrees with a plain backtracking count on $3000$ random boards of at most $6\times 6$ cells with up to four cells removed. Finally, counting all cycles of $\K n$ by length straight from the definition gives $1$, $16$, $120$ longest cycles for $n=3,4,5$, the published terms.
+
+\begin{remark}
+The next unknown term of \seq{A301649} is $a(9)$: the number of $80$-cell cycles of $\K 9$, a sum over $41$ cells. We did not attempt it; the size of the state table of program A for $w=9$ was not measured.
+\end{remark}
+
+\section{A dense transfer computation in place}\label{sec:dense}
+
+The remaining four quantities are counted by one program (\texttt{src/km.rs}) that scans the cells of $\K{h\times w}$ in row-major order, $p=rw+c$, and keeps one digit per cell for the last $L=2w+1$ cells. Transfer computations that advance one vertex at a time, with large counts handled through residues and the Chinese remainder theorem, are standard; a recent example close to ours is Mertens' computation of domination polynomials of grid and king graphs \cite{Mertens24}. In those graphs a cell has neighbours in adjacent rows only. In the knight graph they reach two rows away, the frontier has $2w+1$ cells, and we store the table of all digit words densely.
+
+\begin{lemma}\label{lem:slot}
+The neighbours of cell $p$ with smaller index are among $p-(2w+1)$, $p-(2w-1)$, $p-(w+2)$, $p-(w-2)$, and every neighbour of a cell $q$ has index at most $q+2w+1$. Hence, once cell $p$ has been processed, cell $p-L$ has no unprocessed neighbour.
+\end{lemma}
+\begin{proof}
+The earlier neighbours of $(r,c)$ are $(r-2,c\mp1)$ and $(r-1,c\mp2)$, with indices $p-2w\mp1$ and $p-w\mp2$. The later neighbours of $q$ are $q+w\mp2$ and $q+2w\mp1$.
+\end{proof}
+
+The digit of cell $q$ is stored at position $q \bmod L$ of a word of $L$ digits in base $b\in\{2,3\}$, and a table holds one counter for each of the $b^L$ words. By Lemma~\ref{lem:slot}, when cell $p$ is processed the position $p \bmod L$ either holds the digit of the neighbour $p-L$, which is finished by this step, or is no longer in use; so the new digit of $p$ can overwrite it. Processing $p$ changes at most four positions (its own and those of its other earlier neighbours), so the table splits into disjoint blocks of at most $b^4$ counters, each block is mapped to itself by a fixed $0$--$1$ matrix, and the whole step is carried out \emph{in place} and in parallel. After the last cell the count is read from the entry of the all-zero word (in the one case below that uses an extra digit, blocks have $2^5$ counters and the count is in the entry whose only non-zero digit is the extra one). Digit $0$ always means ``nothing more is required of this cell''. The other digits and the rules are as follows; a word is discarded when a cell whose last neighbour has just been processed still carries a ``waiting'' digit, and a digit that no longer matters is reset to $0$.
+
+\begin{description}[leftmargin=1.5em,itemsep=2pt]
+\item[Matchings ($b=2$).] Digit $1$: the cell is matched to a later cell not yet chosen (waiting). Cell $p$ either stays unmatched (digit $0$), or waits (digit $1$, if it has a later neighbour), or is matched to an earlier neighbour that is waiting, whose digit becomes $0$.
+\item[Perfect matchings; matchings missing exactly one cell ($b=2$).] As before, but $p$ may not stay unmatched, respectively may do so only once; the latter needs one extra binary digit shared by all steps.
+\item[Maximal matchings ($b=3$).] Digit $1$: the cell is unmatched; digit $2$: waiting. Cell $p$ may stay unmatched only if none of its earlier neighbours has digit $1$. A matching is maximal exactly when no edge joins two unmatched cells, and each such edge is seen when its later end is processed.
+\item[Dominating sets ($b=3$).] Digit $1$: the cell is in the set; digit $2$: it is not, and has no neighbour in the set so far (waiting). If $p$ is put in the set, its waiting earlier neighbours become $0$. If not, $p$ gets digit $0$ when an earlier neighbour has digit $1$, and digit $2$ otherwise.
+\end{description}
+In each case the objects counted correspond one-to-one to the accepted sequences of choices, so the final counter is the number of objects.
+
+\paragraph{Maximum matchings.} A knight's path through all cells of the $n\times n$ board exists for every $n\ge 5$ \cite{CHMW94}; taking every second edge of it gives a matching with $\lfloor n^2/2\rfloor$ edges. Hence for $n\ge5$ a maximum matching of $\K n$ is a perfect matching when $n$ is even and a matching missing exactly one cell when $n$ is odd. For $n=4$ the number of perfect matchings is $16>0$.
+
+\paragraph{Arithmetic.} The counters are residues. Only additions occur, so one pass with counters modulo $m$ returns the count modulo $m$. For small boards we use two passes with $64$-bit counters, modulo $2^{64}$ and modulo $2^{64}-1$ (addition with end-around carry). For the large tables we use one byte per counter and a modulus $m\le 256$: the table for maximal matchings or dominating sets of $\K{10}$ has $3^{21}\approx1.05\cdot10^{10}$ counters, the table for matchings of $\K{15}$ has $2^{31}$. The moduli are taken in order from the pairwise coprime list $256, 255, 253, 251, 247, 241, 239, 233, 229, 227, 223, 217, 211, 199, 197, 193, 191, 181, \dots$ ($49$ moduli, product about $2^{342}$), and the value is rebuilt by the Chinese remainder theorem.
+
+\paragraph{Speed.} Handling the blocks one at a time costs about eight minutes per pass for $\K{10}$ in base $3$ on a twelve-thread run. The program instead treats the table in contiguous chunks covering the lowest six (base $3$) or ten (base $2$) digits: for each assignment of the other digits not involved in the step, the chunks belonging to the combinations of the higher digits involved are copied out, the transitions are applied as additions of whole chunks into $16$-bit accumulators (a digit involved in the step and lying inside the chunk becomes a mask on the source positions and a shift of the destination), and the reduced sums are written back. This takes $40$ to $55$ seconds per pass for $\K{10}$ in base $3$ and $25$ to $45$ seconds for $\K{15}$ in base $2$. Both evaluations are in the program, and they were compared with each other and with brute force (Section~\ref{sec:checks}).
+
+\section{Exactness}\label{sec:exact}
+
+A count $X\ge0$ known modulo pairwise coprime $m_1,\dots,m_k$ is determined modulo $P=m_1\cdots m_k$, and equals the least non-negative residue as soon as $X<P$. We therefore need proven upper bounds. Write $\Mm(G)$ for the number of matchings of $G$.
+
+\begin{lemma}\label{lem:bounds}
+Let $G$ be a graph on $N$ vertices.
+\begin{enumerate}[label=\textup{(\alph*)},itemsep=1pt]
+\item If the vertices are ordered and $d^+(v)$ is the number of neighbours of $v$ later in the order, then $\Mm(G)\le\prod_v(1+d^+(v))$.
+\item If the vertex set is split into $V_1$, $V_2$ and $C$ is the graph formed by the edges between them, then $\Mm(G)\le \Mm(G[V_1])\,\Mm(G[V_2])\,\Mm(C)$. In particular, for $2\le a\le n-2$,
+\[\Mm(\K{n})\le \Mm(\K{a\times n})\,\Mm(\K{(n-a)\times n})\,\Mm(\K{4\times n}).\]
+\item The number of maximal matchings of $G$ is at most $\Mm(G)$, and the number of dominating sets is at most $2^N$.
+\item \textup{(Br\`egman \cite{Bregman73,Schrijver78})} If $G$ is bipartite with classes $A$, $B$ of equal size, then the number of perfect matchings is at most $\prod_{v\in A}(d(v)!)^{1/d(v)}$, where a factor with $d(v)=0$ is read as $0$.
+\item If $G$ is bipartite with classes $A$, $B$ and $|B|=|A|+1$, then the number of matchings missing exactly one vertex is at most $|B|\prod_{v\in A}(d(v)!)^{1/d(v)}$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(a) A matching is determined by the map sending each vertex to its partner if the partner is later in the order, and to a null symbol otherwise.
+(b) A matching is determined by its edges inside $V_1$, inside $V_2$, and between them, and each of the three parts is a matching of the corresponding graph. For the knight graph with $V_1$ the first $a$ rows, the edges between $V_1$ and $V_2$ lie in rows $a-1,\dots,a+2$ (numbered from $1$), so $C$ is a subgraph of a copy of $\K{4\times n}$, and deleting edges does not increase the number of matchings.
+(c) is clear.
+(d) is Br\`egman's theorem applied to the biadjacency matrix.
+(e) The missed vertex $u$ lies in $B$, and the matchings missing exactly $u$ are the perfect matchings of $G-u$. Apply (d) to $G-u$ with the class $A$: the degrees do not exceed those in $G$, and $x\mapsto (x!)^{1/x}$ is non-decreasing on the positive integers. Sum over $u\in B$.
+\end{proof}
+
+The script \texttt{runs/certify.py} evaluates these bounds in exact integer arithmetic and, for every value in Tables~\ref{tab:values} and~\ref{tab:values2}, requires the product of the moduli used to exceed the bound, running further passes where the residues at hand did not suffice. For matchings it uses (a) (with the row-major order of either orientation) when the bound is below the product of all $49$ moduli, which is the case up to $n=13$ and for the rectangles needed below, and otherwise (b) with $a=\lfloor n/2\rfloor$; the three factors are themselves certified by (a). For maximal matchings it uses (c) with the certified value of $\Mm(\K n)$; for dominating sets $2^{n^2}$; for perfect matchings (d) with the better of the two colour classes; and for odd $n$ (e) with $A$ the smaller class. In (d) and (e) the comparison $P>\prod(d!)^{1/d}$ is made between $840$-th powers; $840$ is a common multiple of all possible degrees $1,\dots,8$, so both sides are integers. Table~\ref{tab:cert} lists, for each new value, the number of moduli, the size of their product and the bound. Residues for further moduli that were available (from the runs made before the bounds were in place) were all checked against the certified values.
+
+\input{tab_cert.tex}
+
+\section{Results and checks}\label{sec:checks}
+
+\input{tab_values.tex}
+
+\paragraph{Published terms.} The program reproduces every term that was in the OEIS: matchings for $n\le 11$, maximum matchings for $n\le10$, maximal matchings for $n\le 6$ and dominating sets for $n\le 9$.
+
+\paragraph{Brute force.} On every board with at most $30$ cells (at most $24$ for dominating sets) the six modes of the program agree with direct enumeration, for the two $64$-bit passes, for the block-by-block one-byte pass, and for the chunked pass with eight combinations of chunk size and modulus: $2530$ comparisons, no mismatch.
+
+\paragraph{Transposed boards.} The boards $h\times w$ and $w\times h$ have the same counts but lead to different computations (the table has $b^{2w+1}$ entries). For maximal matchings the pairs $9\times8$ and $8\times9$, $9\times 7$ and $7\times 9$, $8\times 7$ and $7\times 8$ agree exactly, and for each window width $w$ that was new to the computation ($w=10$ in base $3$; $w=12,\dots,15$ in base $2$) the residues, for two moduli, of a board with $9$ or $11$ rows and $w$ columns agree with those of the transposed board, which needs only a window of width $9$ or $11$.
+
+\paragraph{Two formulations.} Matchings can also be counted in base $3$ by the rules for maximal matchings without the restriction on unmatched cells. The base-$3$ and base-$2$ computations agree exactly for $n\le 9$ and, for $n=10$, in the two residues that were computed in base $3$.
+
+\paragraph{Independent recomputation.} Two further AI agents (instances of a smaller model than the one that did the work), each given only the definitions and the published terms and forbidden to read the programs or results described here, wrote programs of their own. The first obtained the numbers of maximal matchings for $n=7$ and $n=8$ by two differently formulated dynamic programmes (in Rust and in C++). The second obtained the numbers of matchings for $n=12,13$ and of maximum matchings for $n=11,12,13$, determining the size of a maximum matching itself (by a bipartite matching algorithm for $n\le30$). All seven values coincide with those in Tables~\ref{tab:values} and~\ref{tab:values2}. Their programs, logs and reports are in the repository under \texttt{indep/}.
+
+\paragraph{What was not recomputed independently.} The numbers of maximal matchings for $n=9,10$, of dominating sets for $n=10$, of matchings for $n=14,15$ and of maximum matchings for $n=14,15$ come from the single program \texttt{src/km.rs} (for the base-$3$ passes at $n=10$, from its base-$3$ predecessor \texttt{src/mm.rs}, whose residues \texttt{km.rs} reproduces). They rest on the checks above and on the certificates of Section~\ref{sec:exact}, not on a second implementation.
+
+\section{Reproducibility}\label{sec:repro}
+
+The repository \url{\repourl} contains the four programs (Rust, standard library only), the scripts that drove the runs, every raw log, the certified values in machine-readable form (\texttt{results/values.json}), the tables of this note as generated from that file, and the material of the independent recomputations. The command \texttt{bash verify.sh} rebuilds the programs and repeats the self-tests, the comparisons with published values, both computations behind Theorem~\ref{thm:cycles} and several of the new values, in under half an hour on four cores; it also runs as an automated check on each change of the repository. The large runs were made on a Ryzen~7 9700X with $64$~GB of memory under Windows~11; the largest table ($3^{21}$ bytes) needs $10.5$~GB.
+
+\section{How this note came about; AI disclosure}\label{sec:ai}
+
+The author opened a session with an AI system (Claude, developed by Anthropic; model ``Mythos~5.2'', running in the Claude Code environment on the author's computer) without a task in mind and asked whether there was anything it would like to do. The system proposed to look in the OEIS for sequences marked as needing more terms for which a better algorithm would supply some, searched the OEIS, chose the sequences treated here, wrote all the programs, designed and ran the checks of Sections~\ref{sec:cycles}--\ref{sec:checks}, commissioned the two independent recomputations (carried out by separate instances of a smaller Claude model, which were instructed not to look at its programs or results), and wrote this text. The author supplied the computer, decided that the results should be published and where, and takes responsibility for this publication. The rules of the repository in which this note is deposited do not allow an AI system to be listed as a contributor, and the author wishes to record here that the work is the system's.
+
+The values were deliberately not submitted to the OEIS by the author: its current policy on AI-assisted contributions\footnote{\url{https://oeis.org/wiki/Use_of_AI_for_OEIS_Submissions}, version approved on 2 December 2026.} asks for more direct human authorship than this work has. Anyone who has verified the values independently is welcome to add them there.
+
+\begin{thebibliography}{99}
+
+\bibitem{Bregman73} L.~M.~Br\`egman, Some properties of nonnegative matrices and their permanents, \emph{Soviet Math.\ Dokl.}\ \textbf{14} (1973), 945--949. [\emph{Dokl.\ Akad.\ Nauk SSSR} \textbf{211} (1973), 27--30.]
+
+\bibitem{CHMW94} A.~Conrad, T.~Hindrichs, H.~Morsy and I.~Wegener, Solution of the knight's Hamiltonian path problem on chessboards, \emph{Discrete Appl.\ Math.}\ \textbf{50} (1994), 125--134.
+
+\bibitem{Knuth8a} D.~E.~Knuth, \emph{Hamiltonian paths and cycles}, prefascicle 8a of \emph{The Art of Computer Programming}, work in progress, 2025. \url{https://www-cs-faculty.stanford.edu/~knuth/fasc8a.pdf}
+
+\bibitem{LW96} M.~L\"obbing and I.~Wegener, The number of knight's tours equals 33,439,123,484,294 --- counting with binary decision diagrams, \emph{Electron.\ J.\ Combin.}\ \textbf{3}(1) (1996), \#R5, with comments by the authors (1996) and by B.~D.~McKay (1997) attached to the article.
+
+\bibitem{McKay97} B.~D.~McKay, Knight's tours of an $8\times 8$ chessboard, Technical Report TR-CS-97-03, Department of Computer Science, Australian National University, 1997.
+
+\bibitem{Mertens24} S.~Mertens, Domination polynomials of the grid, the cylinder, the torus, and the king graph, \emph{J.\ Integer Seq.}\ \textbf{27} (2024), Article 24.7.6.
+
+\bibitem{OEIS} OEIS Foundation Inc., \emph{The On-Line Encyclopedia of Integer Sequences}, \url{https://oeis.org}. Entries A001230, A175855, A175881, A193054, A287071, A287225, A289200, A289202, A301649, A383661, A383663 as of 14 December 2026.
+
+\bibitem{Schrijver78} A.~Schrijver, A short proof of Minc's conjecture, \emph{J.\ Combin.\ Theory Ser.~A} \textbf{25} (1978), 80--83.
+
+\bibitem{Schwenk91} A.~J.~Schwenk, Which rectangular chessboards have a knight's tour?, \emph{Math.\ Mag.}\ \textbf{64} (1991), 325--332.
+
+\bibitem{MathWorld} E.~W.~Weisstein, Knight Graph, from \emph{MathWorld---A Wolfram Web Resource}, \url{https://mathworld.wolfram.com/KnightGraph.html}.
+
+\end{thebibliography}
+
+\end{document}

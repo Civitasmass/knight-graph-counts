@@ -1,0 +1,5 @@
+board=7x7 dpB a=167292764792 peak_states=2493443 time=5.48s
+
+real	0m5.530s
+user	0m0.015s
+sys	0m0.030s

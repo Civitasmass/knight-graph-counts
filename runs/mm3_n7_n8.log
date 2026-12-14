@@ -1,0 +1,2 @@
+count 7x7 mode=Maximal value=167292764792 res_mod_2^64=167292764792 res_mod_2^64-1=167292764792 threads=4 secs=2.84
+count 8x8 mode=Maximal value=2817200655710536 res_mod_2^64=2817200655710536 res_mod_2^64-1=2817200655710536 threads=4 secs=19.93

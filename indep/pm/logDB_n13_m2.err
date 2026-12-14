@@ -1,0 +1,9 @@
+DB 13x13 D=1 p=20 elapsed 20.7s
+DB 13x13 D=1 p=40 elapsed 40.9s
+DB 13x13 D=1 p=60 elapsed 54.3s
+DB 13x13 D=1 p=80 elapsed 69.7s
+DB 13x13 D=1 p=100 elapsed 88.5s
+DB 13x13 D=1 p=120 elapsed 108.3s
+DB 13x13 D=1 p=140 elapsed 124.6s
+DB 13x13 D=1 p=160 elapsed 137.7s
+DB 13x13 D=1 p=169 elapsed 142.6s

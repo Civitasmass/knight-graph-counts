@@ -1,0 +1,97 @@
+# 2026-12-14T23:09:06+09:00 run_n10 start exe=F:\git\bussiness-test\build\mm3.exe threads=12
+# 2026-12-14T23:09:06+09:00 started pid=12152: count 9 9 dom 12
+count 9x9 mode=Dom value=449972212664372225366189 res_mod_2^64=784474375132797101 res_mod_2^64-1=784474375132821494 threads=12 secs=60.80
+CHECK A dominating sets 9x9 against A287071(9): 449972212664372225366189 OK
+# 2026-12-14T23:10:07+09:00 started pid=8204: count 10 9 maximal 12
+count 10x9 mode=Maximal value=66755934403455798720776 res_mod_2^64=15614344774640974088 res_mod_2^64-1=15614344774640977706 threads=12 secs=77.60
+# 2026-12-14T23:11:24+09:00 started pid=44940: count 10 9 dom 12
+count 10x9 mode=Dom value=213757570645203952327226353 res_mod_2^64=2286246862210757617 res_mod_2^64-1=2286246862222345438 threads=12 secs=64.89
+# 2026-12-14T23:12:29+09:00 started pid=41148: pass8 10 10 all 251 12
+pass8 10x10 mode=All mod=251 residue=63 threads=12 secs=542.19
+CHECK F all matchings 10x10 mod 251 against A287225(10): 63 OK
+# 2026-12-14T23:21:32+09:00 started pid=8548: pass8 10 10 all 256 12
+pass8 10x10 mode=All mod=256 residue=41 threads=12 secs=473.83
+CHECK F all matchings 10x10 mod 256 against A287225(10): 41 OK
+# 2026-12-14T23:29:26+09:00 started pid=8936: pass8 9 10 maximal 251 12
+FAIL 2026-12-14T23:31:48+09:00 rc=4294967295 args=['pass8', 9, 10, 'maximal', 251, 12] stderr=''
+# 2026-12-14T23:32:05+09:00 note: the FAIL line above is my own kill of pid 8936 (slow pass) in order to switch to the chunked pass in mm5.exe
+# 2026-12-14T23:32:06+09:00 run_n10 start exe=F:\git\bussiness-test\build\mm5.exe threads=12
+CHECK A dominating sets 9x9 against A287071(9): 449972212664372225366189 OK
+CHECK F all matchings 10x10 mod 251 against A287225(10): 63 OK
+CHECK F all matchings 10x10 mod 256 against A287225(10): 41 OK
+# 2026-12-14T23:32:06+09:00 started pid=23568: fast8 10 10 all 251 12 6
+fast8 10x10 mode=All mod=251 residue=63 threads=12 kc=6 secs=54.30
+CHECK F2 fast pass, all matchings 10x10 mod 251 against A287225(10): 63 OK
+# 2026-12-14T23:33:00+09:00 started pid=51908: fast8 9 10 maximal 251 12 6
+fast8 9x10 mode=Maximal mod=251 residue=143 threads=12 kc=6 secs=34.29
+CHECK C maximal 9x10 mod 251 against exact 10x9: 143 OK
+# 2026-12-14T23:33:35+09:00 started pid=43232: fast8 9 10 maximal 256 12 6
+fast8 9x10 mode=Maximal mod=256 residue=8 threads=12 kc=6 secs=35.41
+CHECK C maximal 9x10 mod 256 against exact 10x9: 8 OK
+# 2026-12-14T23:34:10+09:00 started pid=17816: fast8 10 10 maximal 256 12 6
+fast8 10x10 mode=Maximal mod=256 residue=84 threads=12 kc=6 secs=37.15
+# 2026-12-14T23:34:47+09:00 started pid=45620: fast8 10 10 maximal 255 12 6
+fast8 10x10 mode=Maximal mod=255 residue=139 threads=12 kc=6 secs=36.50
+# 2026-12-14T23:35:24+09:00 started pid=52132: fast8 10 10 maximal 253 12 6
+fast8 10x10 mode=Maximal mod=253 residue=105 threads=12 kc=6 secs=36.54
+# 2026-12-14T23:36:00+09:00 started pid=36032: fast8 10 10 maximal 251 12 6
+fast8 10x10 mode=Maximal mod=251 residue=130 threads=12 kc=6 secs=44.28
+# 2026-12-14T23:36:45+09:00 started pid=40548: fast8 10 10 maximal 247 12 6
+fast8 10x10 mode=Maximal mod=247 residue=223 threads=12 kc=6 secs=44.62
+# 2026-12-14T23:37:30+09:00 started pid=52448: fast8 10 10 maximal 241 12 6
+fast8 10x10 mode=Maximal mod=241 residue=213 threads=12 kc=6 secs=41.85
+# 2026-12-14T23:38:12+09:00 started pid=53616: fast8 10 10 maximal 239 12 6
+fast8 10x10 mode=Maximal mod=239 residue=39 threads=12 kc=6 secs=45.50
+# 2026-12-14T23:38:57+09:00 started pid=22796: fast8 10 10 maximal 233 12 6
+fast8 10x10 mode=Maximal mod=233 residue=157 threads=12 kc=6 secs=44.56
+# 2026-12-14T23:39:42+09:00 started pid=13432: fast8 10 10 maximal 229 12 6
+fast8 10x10 mode=Maximal mod=229 residue=213 threads=12 kc=6 secs=44.42
+# 2026-12-14T23:40:26+09:00 started pid=50388: fast8 10 10 maximal 227 12 6
+fast8 10x10 mode=Maximal mod=227 residue=213 threads=12 kc=6 secs=38.31
+# 2026-12-14T23:41:05+09:00 started pid=52620: fast8 10 10 maximal 223 12 6
+fast8 10x10 mode=Maximal mod=223 residue=159 threads=12 kc=6 secs=39.93
+# 2026-12-14T23:41:44+09:00 started pid=51372: fast8 10 10 maximal 217 12 6
+fast8 10x10 mode=Maximal mod=217 residue=173 threads=12 kc=6 secs=37.74
+# 2026-12-14T23:42:22+09:00 started pid=15908: fast8 10 10 maximal 211 12 6
+fast8 10x10 mode=Maximal mod=211 residue=88 threads=12 kc=6 secs=44.28
+CHECK maximal_matchings 10x10 check modulus 211: 88 OK
+RESULT maximal_matchings 10x10 value=49109604884740910311686484 moduli=[256, 255, 253, 251, 247, 241, 239, 233, 229, 227, 223, 217] product_bits=95 value_bits=86 check_mod=211 finished=2026-12-14T23:43:07+09:00
+# 2026-12-14T23:43:07+09:00 started pid=42076: fast8 9 10 dom 253 12 6
+fast8 9x10 mode=Dom mod=253 residue=208 threads=12 kc=6 secs=34.18
+CHECK C dom 9x10 mod 253 against exact 10x9: 208 OK
+# 2026-12-14T23:43:41+09:00 started pid=49620: fast8 9 10 dom 255 12 6
+fast8 9x10 mode=Dom mod=255 residue=223 threads=12 kc=6 secs=37.61
+CHECK C dom 9x10 mod 255 against exact 10x9: 223 OK
+# 2026-12-14T23:44:18+09:00 started pid=36204: fast8 10 10 dom 256 12 6
+fast8 10x10 mode=Dom mod=256 residue=3 threads=12 kc=6 secs=42.79
+# 2026-12-14T23:45:01+09:00 started pid=46248: fast8 10 10 dom 255 12 6
+fast8 10x10 mode=Dom mod=255 residue=187 threads=12 kc=6 secs=46.03
+# 2026-12-14T23:45:47+09:00 started pid=14988: fast8 10 10 dom 253 12 6
+fast8 10x10 mode=Dom mod=253 residue=33 threads=12 kc=6 secs=47.26
+# 2026-12-14T23:46:35+09:00 started pid=32912: fast8 10 10 dom 251 12 6
+fast8 10x10 mode=Dom mod=251 residue=166 threads=12 kc=6 secs=49.15
+# 2026-12-14T23:47:24+09:00 started pid=51272: fast8 10 10 dom 247 12 6
+fast8 10x10 mode=Dom mod=247 residue=104 threads=12 kc=6 secs=56.82
+# 2026-12-14T23:48:21+09:00 started pid=30012: fast8 10 10 dom 241 12 6
+fast8 10x10 mode=Dom mod=241 residue=165 threads=12 kc=6 secs=71.14
+# 2026-12-14T23:49:32+09:00 started pid=20080: fast8 10 10 dom 239 12 6
+fast8 10x10 mode=Dom mod=239 residue=234 threads=12 kc=6 secs=62.02
+# 2026-12-14T23:50:34+09:00 started pid=53840: fast8 10 10 dom 233 12 6
+fast8 10x10 mode=Dom mod=233 residue=167 threads=12 kc=6 secs=85.87
+# 2026-12-14T23:52:00+09:00 started pid=30860: fast8 10 10 dom 229 12 6
+fast8 10x10 mode=Dom mod=229 residue=170 threads=12 kc=6 secs=63.15
+# 2026-12-14T23:53:04+09:00 started pid=52372: fast8 10 10 dom 227 12 6
+fast8 10x10 mode=Dom mod=227 residue=51 threads=12 kc=6 secs=70.34
+# 2026-12-14T23:54:15+09:00 started pid=16088: fast8 10 10 dom 223 12 6
+fast8 10x10 mode=Dom mod=223 residue=131 threads=12 kc=6 secs=52.08
+# 2026-12-14T23:55:07+09:00 started pid=4960: fast8 10 10 dom 217 12 6
+fast8 10x10 mode=Dom mod=217 residue=3 threads=12 kc=6 secs=50.57
+# 2026-12-14T23:55:58+09:00 started pid=25244: fast8 10 10 dom 211 12 6
+fast8 10x10 mode=Dom mod=211 residue=80 threads=12 kc=6 secs=50.49
+# 2026-12-14T23:56:48+09:00 started pid=47348: fast8 10 10 dom 199 12 6
+fast8 10x10 mode=Dom mod=199 residue=59 threads=12 kc=6 secs=60.63
+# 2026-12-14T23:57:49+09:00 started pid=32892: fast8 10 10 dom 197 12 6
+fast8 10x10 mode=Dom mod=197 residue=87 threads=12 kc=6 secs=57.48
+CHECK dominating_sets 10x10 check modulus 197: 87 OK
+RESULT dominating_sets 10x10 value=202752342144738857809669295107 moduli=[256, 255, 253, 251, 247, 241, 239, 233, 229, 227, 223, 217, 211, 199] product_bits=111 value_bits=98 check_mod=197 finished=2026-12-14T23:58:47+09:00
+ALLDONE 2026-12-14T23:58:47+09:00

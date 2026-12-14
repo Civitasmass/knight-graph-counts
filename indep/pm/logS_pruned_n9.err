@@ -1,0 +1,5 @@
+S 9x9 D=1 p=20 states=143574 elapsed 0.4s
+S 9x9 D=1 p=40 states=235987 elapsed 1.4s
+S 9x9 D=1 p=60 states=250797 elapsed 2.6s
+S 9x9 D=1 p=80 states=2 elapsed 2.9s
+S 9x9 D=1 p=81 states=1 elapsed 2.9s

@@ -1,0 +1,9 @@
+BM 13x13 p=20 elapsed 5.7s
+BM 13x13 p=40 elapsed 17.9s
+BM 13x13 p=60 elapsed 29.5s
+BM 13x13 p=80 elapsed 40.9s
+BM 13x13 p=100 elapsed 53.2s
+BM 13x13 p=120 elapsed 65.2s
+BM 13x13 p=140 elapsed 77.7s
+BM 13x13 p=160 elapsed 83.4s
+BM 13x13 p=169 elapsed 85.5s

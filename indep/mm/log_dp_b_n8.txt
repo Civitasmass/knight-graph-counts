@@ -1,0 +1,1 @@
+board=8x8 dpB a=2817200655710536 peak_states=21001664 time=96.97s

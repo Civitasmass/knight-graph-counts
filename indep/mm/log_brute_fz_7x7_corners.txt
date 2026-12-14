@@ -1,0 +1,1 @@
+board=7x7 brute a=6132871664 verify=false threads=5 time=702.05s

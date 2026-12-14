@@ -1,0 +1,57 @@
+# validate start 2026-12-14T23:33:02+09:00
+d19ae22686db5ebe45504d71bbe2cf182ef0dac730f318e9efa868f1a0518117 *src/hc.rs
+3f5e62b4922204de89a5d751deacb2f4c70e3b3bd6b5d570cd58586a36fe120c *src/enumhc.rs
+a37c8faa97e2d0582186f9275bd7a06e124c025a9fabf663f5a860c08cfdbe9f *src/mm.rs
+1084e703c6d4e27b74b731b03462c11873c5d662260ba40f709608498e9bf837 *build/hc.exe
+a21f03fbc652777dd51ee86992142f18a3662cc4541503f2d94a8a0ca39469ad *build/enumhc.exe
+d77e220d471e23dbe6c854e7a7c22c551fec55839d37272ae61dd8feedd320d1 *build/mm5.exe
+## hc: random small boards against brute force; longest cycles straight from the definition
+selftest rounds=3000 nonzero=191 mismatches=0 secs=35.15
+lc 3x3 longest_len=8 count=1 secs=0.00
+lc 4x4 longest_len=14 count=16 secs=0.00
+lc 5x5 longest_len=24 count=120 secs=0.04
+## hc: published closed-tour counts
+dp 5x5 removed=[(0, 0)] count=30 peak_states=1655 secs=0.00
+dp 5x6 removed=[] count=8 peak_states=12150 secs=0.01
+dp 6x5 removed=[] count=8 peak_states=3654 secs=0.00
+dp 6x6 removed=[] count=9862 peak_states=147050 secs=0.24
+dp 8x5 removed=[] count=44202 peak_states=28545 secs=0.07
+dp 5x8 removed=[] count=44202 peak_states=4290714 secs=11.23
+dp 7x6 removed=[] count=1067638 peak_states=564657 secs=2.06
+dp 6x7 removed=[] count=1067638 peak_states=4341663 secs=13.66
+dp 8x6 removed=[] count=55488142 peak_states=938849 secs=6.15
+dp 7x7 removed=[(6, 6)] count=682189688 peak_states=11915696 secs=98.52
+dp 7x7 removed=[(6, 4), (6, 5), (6, 6)] count=50139185 peak_states=7918325 secs=46.19
+dp 7x7 removed=[(6, 2), (6, 3), (6, 4), (6, 5), (6, 6)] count=2213327 peak_states=7918325 secs=27.54
+## enumhc: the same published counts by enumeration
+enum 5x5 removed=[(0, 0)] cells=24 count=30 tasks=50 threads=2 secs=0.00
+enum 5x6 removed=[] cells=30 count=8 tasks=263 threads=2 secs=0.02
+enum 6x6 removed=[] cells=36 count=9862 tasks=2512 threads=2 secs=0.03
+enum 5x8 removed=[] cells=40 count=44202 tasks=6978 threads=2 secs=0.14
+enum 6x7 removed=[] cells=42 count=1067638 tasks=15059 threads=2 secs=1.68
+enum 7x6 removed=[] cells=42 count=1067638 tasks=9685 threads=2 secs=1.28
+## mm5: self-test (dp and fast pass against brute force), then published values
+selftest cases=992 mismatches=0 secs=65.96
+count 1x1 mode=Maximal value=1 res_mod_2^64=1 res_mod_2^64-1=1 threads=2 secs=0.00
+count 2x2 mode=Maximal value=1 res_mod_2^64=1 res_mod_2^64-1=1 threads=2 secs=0.00
+count 3x3 mode=Maximal value=10 res_mod_2^64=10 res_mod_2^64-1=10 threads=2 secs=0.00
+count 4x4 mode=Maximal value=538 res_mod_2^64=538 res_mod_2^64-1=538 threads=2 secs=0.02
+count 5x5 mode=Maximal value=94868 res_mod_2^64=94868 res_mod_2^64-1=94868 threads=2 secs=0.03
+count 6x6 mode=Maximal value=59059198 res_mod_2^64=59059198 res_mod_2^64-1=59059198 threads=2 secs=0.44
+count 7x7 mode=Maximal value=167292764792 res_mod_2^64=167292764792 res_mod_2^64-1=167292764792 threads=2 secs=4.06
+count 8x8 mode=Maximal value=2817200655710536 res_mod_2^64=2817200655710536 res_mod_2^64-1=2817200655710536 threads=2 secs=37.46
+count 3x3 mode=All value=47 res_mod_2^64=47 res_mod_2^64-1=47 threads=2 secs=0.00
+count 4x4 mode=All value=8617 res_mod_2^64=8617 res_mod_2^64-1=8617 threads=2 secs=0.01
+count 5x5 mode=All value=4437215 res_mod_2^64=4437215 res_mod_2^64-1=4437215 threads=2 secs=0.01
+count 6x6 mode=All value=18283403428 res_mod_2^64=18283403428 res_mod_2^64-1=18283403428 threads=2 secs=0.39
+count 7x7 mode=All value=478131755555352 res_mod_2^64=478131755555352 res_mod_2^64-1=478131755555352 threads=2 secs=4.29
+count 8x8 mode=All value=65146261730656227552 res_mod_2^64=9806029509527572704 res_mod_2^64-1=9806029509527572707 threads=2 secs=44.88
+count 1x1 mode=Dom value=1 res_mod_2^64=1 res_mod_2^64-1=1 threads=2 secs=0.00
+count 2x2 mode=Dom value=1 res_mod_2^64=1 res_mod_2^64-1=1 threads=2 secs=0.01
+count 3x3 mode=Dom value=131 res_mod_2^64=131 res_mod_2^64-1=131 threads=2 secs=0.00
+count 4x4 mode=Dom value=29797 res_mod_2^64=29797 res_mod_2^64-1=29797 threads=2 secs=0.04
+count 5x5 mode=Dom value=13193525 res_mod_2^64=13193525 res_mod_2^64-1=13193525 threads=2 secs=0.02
+count 6x6 mode=Dom value=20887111133 res_mod_2^64=20887111133 res_mod_2^64-1=20887111133 threads=2 secs=0.61
+count 7x7 mode=Dom value=140629309631387 res_mod_2^64=140629309631387 res_mod_2^64-1=140629309631387 threads=2 secs=3.88
+count 8x8 mode=Dom value=3967227644736410265 res_mod_2^64=3967227644736410265 res_mod_2^64-1=3967227644736410265 threads=2 secs=30.70
+# validate end 2026-12-14T23:40:23+09:00

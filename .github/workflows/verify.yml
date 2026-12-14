@@ -1,0 +1,23 @@
+name: Verify knight-graph counts
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Show toolchain
+        run: rustc --version
+      - name: Build, self-test, published values, new values
+        run: THREADS=4 bash verify.sh
+      - name: Keep the raw output
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: verify-log
+          path: verify.log

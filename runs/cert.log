@@ -1,0 +1,426 @@
+# 2026-12-15T00:16:49+09:00 certify start max_n=14 exe=F:\git\bussiness-test\build\km.exe residue sets=31 64-bit results=33
+fast8 3x3 mode=All2 mod=256 residue=47 threads=8 kc=10 secs=0.01
+CERT matchings 3x3 value=47 moduli=1 product_bits=9 bound=forward bound_bits=7 further_consistent_moduli=0 pair=yes
+fast8 4x4 mode=All2 mod=256 residue=169 threads=8 kc=10 secs=0.02
+fast8 4x4 mode=All2 mod=255 residue=202 threads=8 kc=10 secs=0.01
+fast8 4x4 mode=All2 mod=253 residue=15 threads=8 kc=10 secs=0.12
+CERT matchings 4x4 value=8617 moduli=3 product_bits=24 bound=forward bound_bits=19 further_consistent_moduli=0 pair=yes
+fast8 5x5 mode=All2 mod=256 residue=223 threads=8 kc=10 secs=0.01
+fast8 5x5 mode=All2 mod=255 residue=215 threads=8 kc=10 secs=0.06
+fast8 5x5 mode=All2 mod=253 residue=101 threads=8 kc=10 secs=0.06
+fast8 5x5 mode=All2 mod=251 residue=37 threads=8 kc=10 secs=0.01
+fast8 5x5 mode=All2 mod=247 residue=107 threads=8 kc=10 secs=0.12
+CERT matchings 5x5 value=4437215 moduli=5 product_bits=40 bound=forward bound_bits=35 further_consistent_moduli=0 pair=yes
+fast8 6x6 mode=All2 mod=256 residue=164 threads=8 kc=10 secs=0.10
+fast8 6x6 mode=All2 mod=255 residue=73 threads=8 kc=10 secs=0.11
+fast8 6x6 mode=All2 mod=253 residue=180 threads=8 kc=10 secs=0.11
+fast8 6x6 mode=All2 mod=251 residue=184 threads=8 kc=10 secs=0.05
+fast8 6x6 mode=All2 mod=247 residue=56 threads=8 kc=10 secs=0.07
+fast8 6x6 mode=All2 mod=241 residue=124 threads=8 kc=10 secs=0.12
+fast8 6x6 mode=All2 mod=239 residue=223 threads=8 kc=10 secs=0.09
+CERT matchings 6x6 value=18283403428 moduli=7 product_bits=56 bound=forward bound_bits=55 further_consistent_moduli=0 pair=yes
+fast8 7x7 mode=All2 mod=256 residue=24 threads=8 kc=10 secs=0.15
+fast8 7x7 mode=All2 mod=255 residue=237 threads=8 kc=10 secs=0.11
+fast8 7x7 mode=All2 mod=253 residue=41 threads=8 kc=10 secs=0.09
+fast8 7x7 mode=All2 mod=251 residue=202 threads=8 kc=10 secs=0.13
+fast8 7x7 mode=All2 mod=247 residue=197 threads=8 kc=10 secs=0.11
+fast8 7x7 mode=All2 mod=241 residue=177 threads=8 kc=10 secs=0.16
+fast8 7x7 mode=All2 mod=239 residue=66 threads=8 kc=10 secs=0.07
+fast8 7x7 mode=All2 mod=233 residue=55 threads=8 kc=10 secs=0.15
+fast8 7x7 mode=All2 mod=229 residue=133 threads=8 kc=10 secs=0.25
+fast8 7x7 mode=All2 mod=227 residue=87 threads=8 kc=10 secs=0.11
+fast8 7x7 mode=All2 mod=223 residue=70 threads=8 kc=10 secs=0.16
+CERT matchings 7x7 value=478131755555352 moduli=11 product_bits=88 bound=forward bound_bits=80 further_consistent_moduli=0 pair=yes
+fast8 8x8 mode=All2 mod=256 residue=224 threads=8 kc=10 secs=0.18
+fast8 8x8 mode=All2 mod=255 residue=192 threads=8 kc=10 secs=0.10
+fast8 8x8 mode=All2 mod=253 residue=211 threads=8 kc=10 secs=0.07
+fast8 8x8 mode=All2 mod=251 residue=137 threads=8 kc=10 secs=0.13
+fast8 8x8 mode=All2 mod=247 residue=54 threads=8 kc=10 secs=0.19
+fast8 8x8 mode=All2 mod=241 residue=231 threads=8 kc=10 secs=0.13
+fast8 8x8 mode=All2 mod=239 residue=50 threads=8 kc=10 secs=0.17
+fast8 8x8 mode=All2 mod=233 residue=121 threads=8 kc=10 secs=0.18
+fast8 8x8 mode=All2 mod=229 residue=132 threads=8 kc=10 secs=0.14
+fast8 8x8 mode=All2 mod=227 residue=210 threads=8 kc=10 secs=0.17
+fast8 8x8 mode=All2 mod=223 residue=16 threads=8 kc=10 secs=0.14
+fast8 8x8 mode=All2 mod=217 residue=144 threads=8 kc=10 secs=0.20
+fast8 8x8 mode=All2 mod=211 residue=168 threads=8 kc=10 secs=0.05
+fast8 8x8 mode=All2 mod=199 residue=102 threads=8 kc=10 secs=0.09
+CERT matchings 8x8 value=65146261730656227552 moduli=14 product_bits=111 bound=forward bound_bits=110 further_consistent_moduli=0 pair=yes
+fast8 9x9 mode=All2 mod=256 residue=84 threads=8 kc=10 secs=0.17
+fast8 9x9 mode=All2 mod=255 residue=86 threads=8 kc=10 secs=0.26
+fast8 9x9 mode=All2 mod=253 residue=40 threads=8 kc=10 secs=0.20
+fast8 9x9 mode=All2 mod=251 residue=51 threads=8 kc=10 secs=0.28
+fast8 9x9 mode=All2 mod=247 residue=82 threads=8 kc=10 secs=0.26
+fast8 9x9 mode=All2 mod=241 residue=77 threads=8 kc=10 secs=0.27
+fast8 9x9 mode=All2 mod=239 residue=139 threads=8 kc=10 secs=0.18
+fast8 9x9 mode=All2 mod=233 residue=220 threads=8 kc=10 secs=0.13
+fast8 9x9 mode=All2 mod=229 residue=120 threads=8 kc=10 secs=0.19
+fast8 9x9 mode=All2 mod=227 residue=155 threads=8 kc=10 secs=0.25
+fast8 9x9 mode=All2 mod=223 residue=71 threads=8 kc=10 secs=0.24
+fast8 9x9 mode=All2 mod=217 residue=215 threads=8 kc=10 secs=0.21
+fast8 9x9 mode=All2 mod=211 residue=33 threads=8 kc=10 secs=0.25
+fast8 9x9 mode=All2 mod=199 residue=28 threads=8 kc=10 secs=0.21
+fast8 9x9 mode=All2 mod=197 residue=6 threads=8 kc=10 secs=0.16
+fast8 9x9 mode=All2 mod=193 residue=167 threads=8 kc=10 secs=0.15
+fast8 9x9 mode=All2 mod=191 residue=111 threads=8 kc=10 secs=0.10
+fast8 9x9 mode=All2 mod=181 residue=67 threads=8 kc=10 secs=0.24
+fast8 9x9 mode=All2 mod=179 residue=95 threads=8 kc=10 secs=0.20
+CERT matchings 9x9 value=51516890628947512147926356 moduli=19 product_bits=148 bound=forward bound_bits=144 further_consistent_moduli=0 pair=yes
+fast8 10x10 mode=All2 mod=255 residue=163 threads=8 kc=10 secs=0.16
+fast8 10x10 mode=All2 mod=253 residue=4 threads=8 kc=10 secs=0.24
+fast8 10x10 mode=All2 mod=247 residue=105 threads=8 kc=10 secs=0.22
+fast8 10x10 mode=All2 mod=241 residue=63 threads=8 kc=10 secs=0.32
+fast8 10x10 mode=All2 mod=239 residue=218 threads=8 kc=10 secs=0.29
+fast8 10x10 mode=All2 mod=233 residue=106 threads=8 kc=10 secs=0.25
+fast8 10x10 mode=All2 mod=229 residue=79 threads=8 kc=10 secs=0.23
+fast8 10x10 mode=All2 mod=227 residue=214 threads=8 kc=10 secs=0.11
+fast8 10x10 mode=All2 mod=223 residue=170 threads=8 kc=10 secs=0.06
+fast8 10x10 mode=All2 mod=217 residue=213 threads=8 kc=10 secs=0.19
+fast8 10x10 mode=All2 mod=211 residue=170 threads=8 kc=10 secs=0.28
+fast8 10x10 mode=All2 mod=199 residue=64 threads=8 kc=10 secs=0.21
+fast8 10x10 mode=All2 mod=197 residue=132 threads=8 kc=10 secs=0.27
+fast8 10x10 mode=All2 mod=193 residue=165 threads=8 kc=10 secs=0.37
+fast8 10x10 mode=All2 mod=191 residue=181 threads=8 kc=10 secs=0.29
+fast8 10x10 mode=All2 mod=181 residue=47 threads=8 kc=10 secs=0.29
+fast8 10x10 mode=All2 mod=179 residue=136 threads=8 kc=10 secs=0.22
+fast8 10x10 mode=All2 mod=173 residue=142 threads=8 kc=10 secs=0.18
+fast8 10x10 mode=All2 mod=167 residue=105 threads=8 kc=10 secs=0.21
+fast8 10x10 mode=All2 mod=163 residue=128 threads=8 kc=10 secs=0.19
+fast8 10x10 mode=All2 mod=157 residue=109 threads=8 kc=10 secs=0.14
+fast8 10x10 mode=All2 mod=151 residue=87 threads=8 kc=10 secs=0.14
+CERT matchings 10x10 value=244151636345172523021724077440553 moduli=24 product_bits=185 bound=forward bound_bits=183 further_consistent_moduli=0 pair=no
+fast8 11x11 mode=All2 mod=167 residue=46 threads=8 kc=10 secs=0.42
+fast8 11x11 mode=All2 mod=163 residue=84 threads=8 kc=10 secs=0.44
+fast8 11x11 mode=All2 mod=157 residue=9 threads=8 kc=10 secs=0.33
+fast8 11x11 mode=All2 mod=151 residue=95 threads=8 kc=10 secs=0.60
+fast8 11x11 mode=All2 mod=149 residue=31 threads=8 kc=10 secs=0.58
+fast8 11x11 mode=All2 mod=139 residue=30 threads=8 kc=10 secs=0.60
+fast8 11x11 mode=All2 mod=137 residue=126 threads=8 kc=10 secs=0.41
+fast8 11x11 mode=All2 mod=131 residue=6 threads=8 kc=10 secs=0.49
+fast8 11x11 mode=All2 mod=127 residue=121 threads=8 kc=10 secs=0.54
+fast8 11x11 mode=All2 mod=113 residue=52 threads=8 kc=10 secs=0.59
+CERT matchings 11x11 value=6697138334086551576618194527162685383161 moduli=30 product_bits=227 bound=forward bound_bits=226 further_consistent_moduli=0 pair=no
+fast8 12x12 mode=All2 mod=151 residue=59 threads=8 kc=10 secs=1.39
+fast8 12x12 mode=All2 mod=149 residue=6 threads=8 kc=10 secs=0.99
+fast8 12x12 mode=All2 mod=139 residue=10 threads=8 kc=10 secs=1.50
+fast8 12x12 mode=All2 mod=137 residue=26 threads=8 kc=10 secs=1.10
+fast8 12x12 mode=All2 mod=131 residue=37 threads=8 kc=10 secs=1.09
+fast8 12x12 mode=All2 mod=127 residue=21 threads=8 kc=10 secs=1.19
+fast8 12x12 mode=All2 mod=113 residue=17 threads=8 kc=10 secs=1.00
+fast8 12x12 mode=All2 mod=109 residue=16 threads=8 kc=10 secs=1.04
+fast8 12x12 mode=All2 mod=107 residue=9 threads=8 kc=10 secs=1.09
+fast8 12x12 mode=All2 mod=103 residue=19 threads=8 kc=10 secs=0.88
+fast8 12x12 mode=All2 mod=101 residue=32 threads=8 kc=10 secs=1.16
+fast8 12x12 mode=All2 mod=97 residue=67 threads=8 kc=10 secs=0.93
+fast8 12x12 mode=All2 mod=89 residue=6 threads=8 kc=10 secs=0.95
+fast8 12x12 mode=All2 mod=83 residue=18 threads=8 kc=10 secs=1.20
+fast8 12x12 mode=All2 mod=79 residue=8 threads=8 kc=10 secs=0.96
+CERT matchings 12x12 value=1063728448589768645046659074865171480315387206064 moduli=38 product_bits=280 bound=forward bound_bits=275 further_consistent_moduli=0 pair=no
+fast8 13x13 mode=All2 mod=131 residue=34 threads=8 kc=10 secs=3.16
+fast8 13x13 mode=All2 mod=127 residue=105 threads=8 kc=10 secs=3.36
+fast8 13x13 mode=All2 mod=113 residue=10 threads=8 kc=10 secs=3.36
+fast8 13x13 mode=All2 mod=109 residue=11 threads=8 kc=10 secs=3.44
+fast8 13x13 mode=All2 mod=107 residue=78 threads=8 kc=10 secs=11.98
+fast8 13x13 mode=All2 mod=103 residue=20 threads=8 kc=10 secs=10.30
+fast8 13x13 mode=All2 mod=101 residue=63 threads=8 kc=10 secs=3.18
+fast8 13x13 mode=All2 mod=97 residue=74 threads=8 kc=10 secs=3.59
+fast8 13x13 mode=All2 mod=89 residue=53 threads=8 kc=10 secs=3.38
+fast8 13x13 mode=All2 mod=83 residue=1 threads=8 kc=10 secs=3.24
+fast8 13x13 mode=All2 mod=79 residue=26 threads=8 kc=10 secs=4.33
+fast8 13x13 mode=All2 mod=73 residue=66 threads=8 kc=10 secs=3.57
+fast8 13x13 mode=All2 mod=71 residue=49 threads=8 kc=10 secs=3.65
+fast8 13x13 mode=All2 mod=67 residue=20 threads=8 kc=10 secs=3.41
+fast8 13x13 mode=All2 mod=61 residue=2 threads=8 kc=10 secs=4.40
+fast8 13x13 mode=All2 mod=59 residue=47 threads=8 kc=10 secs=3.64
+fast8 13x13 mode=All2 mod=53 residue=6 threads=8 kc=10 secs=3.51
+fast8 13x13 mode=All2 mod=47 residue=10 threads=8 kc=10 secs=3.59
+fast8 13x13 mode=All2 mod=43 residue=16 threads=8 kc=10 secs=3.84
+fast8 13x13 mode=All2 mod=41 residue=28 threads=8 kc=10 secs=3.89
+CERT matchings 13x13 value=985551712070804058411218159242791830989962084285336525184 moduli=47 product_bits=332 bound=forward bound_bits=328 further_consistent_moduli=0 pair=no
+fast8 14x7 mode=All2 mod=256 residue=71 threads=8 kc=10 secs=0.28
+fast8 14x7 mode=All2 mod=255 residue=230 threads=8 kc=10 secs=0.24
+fast8 14x7 mode=All2 mod=253 residue=222 threads=8 kc=10 secs=0.26
+fast8 14x7 mode=All2 mod=251 residue=58 threads=8 kc=10 secs=0.27
+fast8 14x7 mode=All2 mod=247 residue=71 threads=8 kc=10 secs=0.26
+fast8 14x7 mode=All2 mod=241 residue=194 threads=8 kc=10 secs=0.27
+fast8 14x7 mode=All2 mod=239 residue=74 threads=8 kc=10 secs=0.39
+fast8 14x7 mode=All2 mod=233 residue=215 threads=8 kc=10 secs=0.34
+fast8 14x7 mode=All2 mod=229 residue=191 threads=8 kc=10 secs=0.32
+fast8 14x7 mode=All2 mod=227 residue=3 threads=8 kc=10 secs=0.34
+fast8 14x7 mode=All2 mod=223 residue=76 threads=8 kc=10 secs=0.16
+fast8 14x7 mode=All2 mod=217 residue=44 threads=8 kc=10 secs=0.16
+fast8 14x7 mode=All2 mod=211 residue=161 threads=8 kc=10 secs=0.23
+fast8 14x7 mode=All2 mod=199 residue=15 threads=8 kc=10 secs=0.20
+fast8 14x7 mode=All2 mod=197 residue=178 threads=8 kc=10 secs=0.21
+fast8 14x7 mode=All2 mod=193 residue=174 threads=8 kc=10 secs=0.25
+fast8 14x7 mode=All2 mod=191 residue=47 threads=8 kc=10 secs=0.29
+fast8 14x7 mode=All2 mod=181 residue=104 threads=8 kc=10 secs=0.34
+fast8 14x7 mode=All2 mod=179 residue=8 threads=8 kc=10 secs=0.30
+fast8 14x7 mode=All2 mod=173 residue=26 threads=8 kc=10 secs=0.14
+fast8 14x7 mode=All2 mod=167 residue=89 threads=8 kc=10 secs=0.13
+fast8 14x7 mode=All2 mod=163 residue=120 threads=8 kc=10 secs=0.15
+fast8 14x7 mode=All2 mod=157 residue=152 threads=8 kc=10 secs=0.13
+CERT matchings 14x7 value=21762493574543413065681462115655 moduli=23 product_bits=178 bound=forward bound_bits=172 further_consistent_moduli=0 pair=no
+fast8 14x4 mode=All2 mod=256 residue=20 threads=8 kc=10 secs=0.02
+fast8 14x4 mode=All2 mod=255 residue=10 threads=8 kc=10 secs=0.02
+fast8 14x4 mode=All2 mod=253 residue=218 threads=8 kc=10 secs=0.01
+fast8 14x4 mode=All2 mod=251 residue=152 threads=8 kc=10 secs=0.02
+fast8 14x4 mode=All2 mod=247 residue=184 threads=8 kc=10 secs=0.04
+fast8 14x4 mode=All2 mod=241 residue=170 threads=8 kc=10 secs=0.03
+fast8 14x4 mode=All2 mod=239 residue=79 threads=8 kc=10 secs=0.03
+fast8 14x4 mode=All2 mod=233 residue=200 threads=8 kc=10 secs=0.13
+fast8 14x4 mode=All2 mod=229 residue=29 threads=8 kc=10 secs=0.02
+fast8 14x4 mode=All2 mod=227 residue=117 threads=8 kc=10 secs=0.01
+fast8 14x4 mode=All2 mod=223 residue=28 threads=8 kc=10 secs=0.04
+CERT matchings 14x4 value=19456587283274260 moduli=11 product_bits=88 bound=forward bound_bits=81 further_consistent_moduli=0 pair=no
+fast8 14x14 mode=All2 mod=103 residue=67 threads=8 kc=10 secs=12.59
+fast8 14x14 mode=All2 mod=101 residue=43 threads=8 kc=10 secs=13.67
+fast8 14x14 mode=All2 mod=97 residue=70 threads=8 kc=10 secs=15.64
+fast8 14x14 mode=All2 mod=89 residue=25 threads=8 kc=10 secs=13.68
+CERT matchings 14x14 value=5321440664774957636000821247368681937742475133587936438219049904820 moduli=36 product_bits=267 bound=block 7+7 rows bound_bits=263 further_consistent_moduli=0 pair=no
+CERT maximal 3x3 value=10 moduli=2^64,2^64-1 bound=matchings of the same board bound_bits=6 further_consistent_moduli=0
+CERT maximal 4x4 value=538 moduli=2^64,2^64-1 bound=matchings of the same board bound_bits=14 further_consistent_moduli=0
+CERT maximal 5x5 value=94868 moduli=2^64,2^64-1 bound=matchings of the same board bound_bits=23 further_consistent_moduli=0
+CERT maximal 6x6 value=59059198 moduli=2^64,2^64-1 bound=matchings of the same board bound_bits=35 further_consistent_moduli=0
+CERT maximal 7x7 value=167292764792 moduli=2^64,2^64-1 bound=matchings of the same board bound_bits=49 further_consistent_moduli=0
+CERT maximal 8x8 value=2817200655710536 moduli=2^64,2^64-1 bound=matchings of the same board bound_bits=66 further_consistent_moduli=0
+CERT maximal 9x9 value=188546271519433460868 moduli=2^64,2^64-1 bound=matchings of the same board bound_bits=86 further_consistent_moduli=10
+CERT maximal 10x10 value=49109604884740910311686484 moduli=14 product_bits=111 bound=matchings of the same board bound_bits=108 further_consistent_moduli=1 pair=no
+CERT dom 3x3 value=131 moduli=2^64,2^64-1 bound=2^cells bound_bits=10 further_consistent_moduli=0
+CERT dom 4x4 value=29797 moduli=2^64,2^64-1 bound=2^cells bound_bits=17 further_consistent_moduli=0
+CERT dom 5x5 value=13193525 moduli=2^64,2^64-1 bound=2^cells bound_bits=26 further_consistent_moduli=0
+CERT dom 6x6 value=20887111133 moduli=2^64,2^64-1 bound=2^cells bound_bits=37 further_consistent_moduli=0
+CERT dom 7x7 value=140629309631387 moduli=2^64,2^64-1 bound=2^cells bound_bits=50 further_consistent_moduli=0
+CERT dom 8x8 value=3967227644736410265 moduli=2^64,2^64-1 bound=2^cells bound_bits=65 further_consistent_moduli=0
+CERT dom 9x9 value=449972212664372225366189 moduli=2^64,2^64-1 bound=2^cells bound_bits=82 further_consistent_moduli=0
+CERT dom 10x10 value=202752342144738857809669295107 moduli=13 product_bits=103 bound=2^cells bound_bits=100 further_consistent_moduli=4 pair=no
+fast8 4x4 mode=Perfect mod=256 residue=16 threads=8 kc=10 secs=0.00
+CERT perfect 4x4 value=16 moduli=1 product_bits=9 bound=Bregman bound_bits=7 further_consistent_moduli=0 pair=no
+fast8 5x5 mode=Near mod=256 residue=132 threads=8 kc=10 secs=0.04
+fast8 5x5 mode=Near mod=255 residue=134 threads=8 kc=10 secs=0.05
+fast8 5x5 mode=Near mod=253 residue=138 threads=8 kc=10 secs=0.01
+CERT near 5x5 value=644 moduli=3 product_bits=24 bound=Bregman, one cell removed bound_bits=17 further_consistent_moduli=0 pair=no
+fast8 6x6 mode=Perfect mod=256 residue=64 threads=8 kc=10 secs=0.15
+fast8 6x6 mode=Perfect mod=255 residue=104 threads=8 kc=10 secs=0.03
+fast8 6x6 mode=Perfect mod=253 residue=184 threads=8 kc=10 secs=0.08
+CERT perfect 6x6 value=10304 moduli=3 product_bits=24 bound=Bregman bound_bits=22 further_consistent_moduli=0 pair=no
+fast8 7x7 mode=Near mod=256 residue=8 threads=8 kc=10 secs=0.03
+fast8 7x7 mode=Near mod=255 residue=123 threads=8 kc=10 secs=0.17
+fast8 7x7 mode=Near mod=253 residue=10 threads=8 kc=10 secs=0.14
+fast8 7x7 mode=Near mod=251 residue=192 threads=8 kc=10 secs=0.17
+fast8 7x7 mode=Near mod=247 residue=209 threads=8 kc=10 secs=0.19
+CERT near 7x7 value=65113608 moduli=5 product_bits=40 bound=Bregman, one cell removed bound_bits=37 further_consistent_moduli=0 pair=no
+fast8 8x8 mode=Perfect mod=256 residue=192 threads=8 kc=10 secs=0.14
+fast8 8x8 mode=Perfect mod=255 residue=40 threads=8 kc=10 secs=0.06
+fast8 8x8 mode=Perfect mod=253 residue=64 threads=8 kc=10 secs=0.16
+fast8 8x8 mode=Perfect mod=251 residue=56 threads=8 kc=10 secs=0.17
+fast8 8x8 mode=Perfect mod=247 residue=144 threads=8 kc=10 secs=0.24
+fast8 8x8 mode=Perfect mod=241 residue=232 threads=8 kc=10 secs=0.21
+CERT perfect 8x8 value=2849759680 moduli=6 product_bits=48 bound=Bregman bound_bits=44 further_consistent_moduli=0 pair=no
+fast8 9x9 mode=Near mod=256 residue=16 threads=8 kc=10 secs=0.26
+fast8 9x9 mode=Near mod=255 residue=229 threads=8 kc=10 secs=0.13
+fast8 9x9 mode=Near mod=253 residue=204 threads=8 kc=10 secs=0.17
+fast8 9x9 mode=Near mod=251 residue=149 threads=8 kc=10 secs=0.18
+fast8 9x9 mode=Near mod=247 residue=90 threads=8 kc=10 secs=0.19
+fast8 9x9 mode=Near mod=241 residue=47 threads=8 kc=10 secs=0.17
+fast8 9x9 mode=Near mod=239 residue=59 threads=8 kc=10 secs=0.28
+fast8 9x9 mode=Near mod=233 residue=186 threads=8 kc=10 secs=0.26
+CERT near 9x9 value=118928612871184 moduli=8 product_bits=64 bound=Bregman, one cell removed bound_bits=64 further_consistent_moduli=0 pair=no
+fast8 10x10 mode=Perfect mod=256 residue=0 threads=8 kc=10 secs=0.25
+fast8 10x10 mode=Perfect mod=255 residue=7 threads=8 kc=10 secs=0.16
+fast8 10x10 mode=Perfect mod=253 residue=19 threads=8 kc=10 secs=0.06
+fast8 10x10 mode=Perfect mod=251 residue=158 threads=8 kc=10 secs=0.62
+fast8 10x10 mode=Perfect mod=247 residue=192 threads=8 kc=10 secs=0.39
+fast8 10x10 mode=Perfect mod=241 residue=171 threads=8 kc=10 secs=0.30
+fast8 10x10 mode=Perfect mod=239 residue=175 threads=8 kc=10 secs=0.21
+fast8 10x10 mode=Perfect mod=233 residue=67 threads=8 kc=10 secs=0.36
+fast8 10x10 mode=Perfect mod=229 residue=146 threads=8 kc=10 secs=0.33
+fast8 10x10 mode=Perfect mod=227 residue=13 threads=8 kc=10 secs=0.25
+CERT perfect 10x10 value=58888109421793792 moduli=10 product_bits=80 bound=Bregman bound_bits=74 further_consistent_moduli=0 pair=no
+fast8 11x11 mode=Near mod=211 residue=195 threads=8 kc=10 secs=0.49
+CERT near 11x11 value=39590349016156548270368 moduli=13 product_bits=103 bound=Bregman, one cell removed bound_bits=98 further_consistent_moduli=0 pair=no
+fast8 12x12 mode=Perfect mod=199 residue=34 threads=8 kc=10 secs=1.19
+fast8 12x12 mode=Perfect mod=197 residue=189 threads=8 kc=10 secs=1.29
+CERT perfect 12x12 value=110398330187352570951589120 moduli=15 product_bits=118 bound=Bregman bound_bits=112 further_consistent_moduli=0 pair=no
+fast8 13x13 mode=Near mod=191 residue=46 threads=8 kc=10 secs=7.41
+fast8 13x13 mode=Near mod=181 residue=154 threads=8 kc=10 secs=7.09
+CERT near 13x13 value=978701703679153013743261536381760 moduli=18 product_bits=141 bound=Bregman, one cell removed bound_bits=140 further_consistent_moduli=0 pair=no
+fast8 14x14 mode=Perfect mod=179 residue=84 threads=8 kc=10 secs=12.34
+fast8 14x14 mode=Perfect mod=173 residue=41 threads=8 kc=10 secs=13.25
+fast8 14x14 mode=Perfect mod=167 residue=61 threads=8 kc=10 secs=13.97
+CERT perfect 14x14 value=22955481585504112054668992845410625536 moduli=21 product_bits=163 bound=Bregman bound_bits=157 further_consistent_moduli=0 pair=no
+CERTDONE 2026-12-15T00:21:25+09:00 max_n=14 rows=39 new=12
+# 2026-12-15T00:32:34+09:00 partial run: matchings 15x15 only
+fast8 15x7 mode=All2 mod=256 residue=144 threads=8 kc=10 secs=0.90
+fast8 15x7 mode=All2 mod=255 residue=34 threads=8 kc=10 secs=0.33
+fast8 15x7 mode=All2 mod=253 residue=247 threads=8 kc=10 secs=0.49
+fast8 15x7 mode=All2 mod=251 residue=203 threads=8 kc=10 secs=0.82
+fast8 15x7 mode=All2 mod=247 residue=88 threads=8 kc=10 secs=0.10
+fast8 15x7 mode=All2 mod=241 residue=6 threads=8 kc=10 secs=0.38
+fast8 15x7 mode=All2 mod=239 residue=90 threads=8 kc=10 secs=0.64
+fast8 15x7 mode=All2 mod=233 residue=82 threads=8 kc=10 secs=0.13
+fast8 15x7 mode=All2 mod=229 residue=83 threads=8 kc=10 secs=1.13
+fast8 15x7 mode=All2 mod=227 residue=125 threads=8 kc=10 secs=1.16
+fast8 15x7 mode=All2 mod=223 residue=181 threads=8 kc=10 secs=0.11
+fast8 15x7 mode=All2 mod=217 residue=129 threads=8 kc=10 secs=0.48
+fast8 15x7 mode=All2 mod=211 residue=80 threads=8 kc=10 secs=0.50
+fast8 15x7 mode=All2 mod=199 residue=79 threads=8 kc=10 secs=0.66
+fast8 15x7 mode=All2 mod=197 residue=151 threads=8 kc=10 secs=0.69
+fast8 15x7 mode=All2 mod=193 residue=90 threads=8 kc=10 secs=0.84
+fast8 15x7 mode=All2 mod=191 residue=165 threads=8 kc=10 secs=0.97
+fast8 15x7 mode=All2 mod=181 residue=76 threads=8 kc=10 secs=0.76
+fast8 15x7 mode=All2 mod=179 residue=121 threads=8 kc=10 secs=0.13
+fast8 15x7 mode=All2 mod=173 residue=58 threads=8 kc=10 secs=0.83
+fast8 15x7 mode=All2 mod=167 residue=71 threads=8 kc=10 secs=1.20
+fast8 15x7 mode=All2 mod=163 residue=143 threads=8 kc=10 secs=0.50
+fast8 15x7 mode=All2 mod=157 residue=75 threads=8 kc=10 secs=0.32
+fast8 15x7 mode=All2 mod=151 residue=18 threads=8 kc=10 secs=0.51
+fast8 15x7 mode=All2 mod=149 residue=124 threads=8 kc=10 secs=1.72
+CERT matchings 15x7 value=5227334545220818004666012653123984 moduli=25 product_bits=192 bound=forward bound_bits=185 further_consistent_moduli=0 pair=no
+fast8 15x8 mode=All2 mod=256 residue=112 threads=8 kc=10 secs=0.36
+fast8 15x8 mode=All2 mod=255 residue=194 threads=8 kc=10 secs=1.65
+fast8 15x8 mode=All2 mod=253 residue=184 threads=8 kc=10 secs=0.63
+fast8 15x8 mode=All2 mod=251 residue=98 threads=8 kc=10 secs=1.69
+fast8 15x8 mode=All2 mod=247 residue=93 threads=8 kc=10 secs=0.94
+fast8 15x8 mode=All2 mod=241 residue=141 threads=8 kc=10 secs=0.26
+fast8 15x8 mode=All2 mod=239 residue=128 threads=8 kc=10 secs=0.75
+fast8 15x8 mode=All2 mod=233 residue=14 threads=8 kc=10 secs=1.10
+fast8 15x8 mode=All2 mod=229 residue=224 threads=8 kc=10 secs=1.29
+fast8 15x8 mode=All2 mod=227 residue=212 threads=8 kc=10 secs=1.58
+fast8 15x8 mode=All2 mod=223 residue=85 threads=8 kc=10 secs=0.87
+fast8 15x8 mode=All2 mod=217 residue=119 threads=8 kc=10 secs=0.92
+fast8 15x8 mode=All2 mod=211 residue=160 threads=8 kc=10 secs=0.83
+fast8 15x8 mode=All2 mod=199 residue=69 threads=8 kc=10 secs=1.07
+fast8 15x8 mode=All2 mod=197 residue=180 threads=8 kc=10 secs=1.58
+fast8 15x8 mode=All2 mod=193 residue=108 threads=8 kc=10 secs=0.28
+fast8 15x8 mode=All2 mod=191 residue=148 threads=8 kc=10 secs=0.89
+fast8 15x8 mode=All2 mod=181 residue=8 threads=8 kc=10 secs=0.89
+fast8 15x8 mode=All2 mod=179 residue=64 threads=8 kc=10 secs=0.62
+fast8 15x8 mode=All2 mod=173 residue=26 threads=8 kc=10 secs=0.78
+fast8 15x8 mode=All2 mod=167 residue=140 threads=8 kc=10 secs=0.43
+fast8 15x8 mode=All2 mod=163 residue=49 threads=8 kc=10 secs=0.08
+fast8 15x8 mode=All2 mod=157 residue=138 threads=8 kc=10 secs=0.46
+fast8 15x8 mode=All2 mod=151 residue=4 threads=8 kc=10 secs=1.44
+fast8 15x8 mode=All2 mod=149 residue=39 threads=8 kc=10 secs=0.74
+fast8 15x8 mode=All2 mod=139 residue=71 threads=8 kc=10 secs=0.83
+fast8 15x8 mode=All2 mod=137 residue=101 threads=8 kc=10 secs=1.10
+fast8 15x8 mode=All2 mod=131 residue=125 threads=8 kc=10 secs=1.11
+fast8 15x8 mode=All2 mod=127 residue=33 threads=8 kc=10 secs=0.49
+CERT matchings 15x8 value=1402011489812001558214389577669371043184 moduli=29 product_bits=221 bound=forward bound_bits=218 further_consistent_moduli=0 pair=no
+fast8 15x4 mode=All2 mod=256 residue=219 threads=8 kc=10 secs=0.24
+fast8 15x4 mode=All2 mod=255 residue=126 threads=8 kc=10 secs=0.23
+fast8 15x4 mode=All2 mod=253 residue=196 threads=8 kc=10 secs=0.17
+fast8 15x4 mode=All2 mod=251 residue=146 threads=8 kc=10 secs=0.37
+fast8 15x4 mode=All2 mod=247 residue=19 threads=8 kc=10 secs=0.22
+fast8 15x4 mode=All2 mod=241 residue=50 threads=8 kc=10 secs=0.21
+fast8 15x4 mode=All2 mod=239 residue=219 threads=8 kc=10 secs=0.16
+fast8 15x4 mode=All2 mod=233 residue=27 threads=8 kc=10 secs=0.01
+fast8 15x4 mode=All2 mod=229 residue=48 threads=8 kc=10 secs=0.08
+fast8 15x4 mode=All2 mod=227 residue=66 threads=8 kc=10 secs=0.16
+fast8 15x4 mode=All2 mod=223 residue=191 threads=8 kc=10 secs=0.01
+CERT matchings 15x4 value=337931340968758491 moduli=11 product_bits=88 bound=forward bound_bits=87 further_consistent_moduli=0 pair=no
+fast8 15x15 mode=All2 mod=79 residue=21 threads=8 kc=10 secs=69.22
+fast8 15x15 mode=All2 mod=73 residue=40 threads=8 kc=10 secs=65.92
+fast8 15x15 mode=All2 mod=71 residue=15 threads=8 kc=10 secs=65.38
+fast8 15x15 mode=All2 mod=67 residue=44 threads=8 kc=10 secs=63.09
+fast8 15x15 mode=All2 mod=61 residue=14 threads=8 kc=10 secs=61.87
+CERT matchings 15x15 value=167153445154680527256200380908367409237398223944818047989484539840923446653176 moduli=42 product_bits=304 bound=block 7+8 rows bound_bits=301 further_consistent_moduli=0 pair=no
+# 2026-12-15T00:44:15+09:00 certify start max_n=15 exe=F:\git\bussiness-test\build\km.exe residue sets=53 64-bit results=33
+CERT matchings 3x3 value=47 moduli=1 product_bits=9 bound=forward bound_bits=7 further_consistent_moduli=0 pair=yes
+CERT matchings 4x4 value=8617 moduli=3 product_bits=24 bound=forward bound_bits=19 further_consistent_moduli=0 pair=yes
+CERT matchings 5x5 value=4437215 moduli=5 product_bits=40 bound=forward bound_bits=35 further_consistent_moduli=0 pair=yes
+CERT matchings 6x6 value=18283403428 moduli=7 product_bits=56 bound=forward bound_bits=55 further_consistent_moduli=0 pair=yes
+CERT matchings 7x7 value=478131755555352 moduli=11 product_bits=88 bound=forward bound_bits=80 further_consistent_moduli=0 pair=yes
+CERT matchings 8x8 value=65146261730656227552 moduli=14 product_bits=111 bound=forward bound_bits=110 further_consistent_moduli=0 pair=yes
+CERT matchings 9x9 value=51516890628947512147926356 moduli=19 product_bits=148 bound=forward bound_bits=144 further_consistent_moduli=0 pair=yes
+CERT matchings 10x10 value=244151636345172523021724077440553 moduli=24 product_bits=185 bound=forward bound_bits=183 further_consistent_moduli=0 pair=no
+CERT matchings 11x11 value=6697138334086551576618194527162685383161 moduli=30 product_bits=227 bound=forward bound_bits=226 further_consistent_moduli=0 pair=no
+CERT matchings 12x12 value=1063728448589768645046659074865171480315387206064 moduli=38 product_bits=280 bound=forward bound_bits=275 further_consistent_moduli=0 pair=no
+CERT matchings 13x13 value=985551712070804058411218159242791830989962084285336525184 moduli=47 product_bits=332 bound=forward bound_bits=328 further_consistent_moduli=0 pair=no
+CERT matchings 14x7 value=21762493574543413065681462115655 moduli=23 product_bits=178 bound=forward bound_bits=172 further_consistent_moduli=0 pair=no
+CERT matchings 14x4 value=19456587283274260 moduli=11 product_bits=88 bound=forward bound_bits=81 further_consistent_moduli=0 pair=no
+CERT matchings 14x14 value=5321440664774957636000821247368681937742475133587936438219049904820 moduli=36 product_bits=267 bound=block 7+7 rows bound_bits=263 further_consistent_moduli=0 pair=no
+CERT matchings 15x7 value=5227334545220818004666012653123984 moduli=25 product_bits=192 bound=forward bound_bits=185 further_consistent_moduli=0 pair=no
+CERT matchings 15x8 value=1402011489812001558214389577669371043184 moduli=29 product_bits=221 bound=forward bound_bits=218 further_consistent_moduli=0 pair=no
+CERT matchings 15x4 value=337931340968758491 moduli=11 product_bits=88 bound=forward bound_bits=87 further_consistent_moduli=0 pair=no
+CERT matchings 15x15 value=167153445154680527256200380908367409237398223944818047989484539840923446653176 moduli=42 product_bits=304 bound=block 7+8 rows bound_bits=301 further_consistent_moduli=0 pair=no
+CERT maximal 3x3 value=10 moduli=2^64,2^64-1 bound=matchings of the same board bound_bits=6 further_consistent_moduli=0
+CERT maximal 4x4 value=538 moduli=2^64,2^64-1 bound=matchings of the same board bound_bits=14 further_consistent_moduli=0
+CERT maximal 5x5 value=94868 moduli=2^64,2^64-1 bound=matchings of the same board bound_bits=23 further_consistent_moduli=0
+CERT maximal 6x6 value=59059198 moduli=2^64,2^64-1 bound=matchings of the same board bound_bits=35 further_consistent_moduli=0
+CERT maximal 7x7 value=167292764792 moduli=2^64,2^64-1 bound=matchings of the same board bound_bits=49 further_consistent_moduli=0
+CERT maximal 8x8 value=2817200655710536 moduli=2^64,2^64-1 bound=matchings of the same board bound_bits=66 further_consistent_moduli=0
+CERT maximal 9x9 value=188546271519433460868 moduli=2^64,2^64-1 bound=matchings of the same board bound_bits=86 further_consistent_moduli=10
+CERT maximal 10x10 value=49109604884740910311686484 moduli=14 product_bits=111 bound=matchings of the same board bound_bits=108 further_consistent_moduli=1 pair=no
+CERT dom 3x3 value=131 moduli=2^64,2^64-1 bound=2^cells bound_bits=10 further_consistent_moduli=0
+CERT dom 4x4 value=29797 moduli=2^64,2^64-1 bound=2^cells bound_bits=17 further_consistent_moduli=0
+CERT dom 5x5 value=13193525 moduli=2^64,2^64-1 bound=2^cells bound_bits=26 further_consistent_moduli=0
+CERT dom 6x6 value=20887111133 moduli=2^64,2^64-1 bound=2^cells bound_bits=37 further_consistent_moduli=0
+CERT dom 7x7 value=140629309631387 moduli=2^64,2^64-1 bound=2^cells bound_bits=50 further_consistent_moduli=0
+CERT dom 8x8 value=3967227644736410265 moduli=2^64,2^64-1 bound=2^cells bound_bits=65 further_consistent_moduli=0
+CERT dom 9x9 value=449972212664372225366189 moduli=2^64,2^64-1 bound=2^cells bound_bits=82 further_consistent_moduli=0
+CERT dom 10x10 value=202752342144738857809669295107 moduli=13 product_bits=103 bound=2^cells bound_bits=100 further_consistent_moduli=4 pair=no
+CERT perfect 4x4 value=16 moduli=1 product_bits=9 bound=Bregman bound_bits=7 further_consistent_moduli=0 pair=no
+CERT near 5x5 value=644 moduli=3 product_bits=24 bound=Bregman, one cell removed bound_bits=17 further_consistent_moduli=0 pair=no
+CERT perfect 6x6 value=10304 moduli=3 product_bits=24 bound=Bregman bound_bits=22 further_consistent_moduli=0 pair=no
+CERT near 7x7 value=65113608 moduli=5 product_bits=40 bound=Bregman, one cell removed bound_bits=37 further_consistent_moduli=0 pair=no
+CERT perfect 8x8 value=2849759680 moduli=6 product_bits=48 bound=Bregman bound_bits=44 further_consistent_moduli=0 pair=no
+CERT near 9x9 value=118928612871184 moduli=8 product_bits=64 bound=Bregman, one cell removed bound_bits=64 further_consistent_moduli=0 pair=no
+CERT perfect 10x10 value=58888109421793792 moduli=10 product_bits=80 bound=Bregman bound_bits=74 further_consistent_moduli=0 pair=no
+CERT near 11x11 value=39590349016156548270368 moduli=13 product_bits=103 bound=Bregman, one cell removed bound_bits=98 further_consistent_moduli=0 pair=no
+CERT perfect 12x12 value=110398330187352570951589120 moduli=15 product_bits=118 bound=Bregman bound_bits=112 further_consistent_moduli=0 pair=no
+CERT near 13x13 value=978701703679153013743261536381760 moduli=18 product_bits=141 bound=Bregman, one cell removed bound_bits=140 further_consistent_moduli=0 pair=no
+CERT perfect 14x14 value=22955481585504112054668992845410625536 moduli=21 product_bits=163 bound=Bregman bound_bits=157 further_consistent_moduli=0 pair=no
+fast8 15x15 mode=Near mod=157 residue=54 threads=8 kc=10 secs=89.62
+fast8 15x15 mode=Near mod=151 residue=149 threads=8 kc=10 secs=64.90
+fast8 15x15 mode=Near mod=149 residue=129 threads=8 kc=10 secs=67.02
+CERT near 15x15 value=2604182420189498182846630609133889254417924736 moduli=25 product_bits=192 bound=Bregman, one cell removed bound_bits=190 further_consistent_moduli=0 pair=no
+CERTDONE 2026-12-15T00:47:58+09:00 max_n=15 rows=41 new=14
+# 2026-12-15T00:48:42+09:00 certify start max_n=15 exe=F:\git\bussiness-test\build\km.exe residue sets=53 64-bit results=33
+CERT matchings 3x3 value=47 moduli=1 product_bits=9 bound=forward bound_bits=7 further_consistent_moduli=0 pair=yes
+CERT matchings 4x4 value=8617 moduli=3 product_bits=24 bound=forward bound_bits=19 further_consistent_moduli=0 pair=yes
+CERT matchings 5x5 value=4437215 moduli=5 product_bits=40 bound=forward bound_bits=35 further_consistent_moduli=0 pair=yes
+CERT matchings 6x6 value=18283403428 moduli=7 product_bits=56 bound=forward bound_bits=55 further_consistent_moduli=0 pair=yes
+CERT matchings 7x7 value=478131755555352 moduli=11 product_bits=88 bound=forward bound_bits=80 further_consistent_moduli=0 pair=yes
+CERT matchings 8x8 value=65146261730656227552 moduli=14 product_bits=111 bound=forward bound_bits=110 further_consistent_moduli=0 pair=yes
+CERT matchings 9x9 value=51516890628947512147926356 moduli=19 product_bits=148 bound=forward bound_bits=144 further_consistent_moduli=0 pair=yes
+CERT matchings 10x10 value=244151636345172523021724077440553 moduli=24 product_bits=185 bound=forward bound_bits=183 further_consistent_moduli=0 pair=no
+CERT matchings 11x11 value=6697138334086551576618194527162685383161 moduli=30 product_bits=227 bound=forward bound_bits=226 further_consistent_moduli=0 pair=no
+CERT matchings 12x12 value=1063728448589768645046659074865171480315387206064 moduli=38 product_bits=280 bound=forward bound_bits=275 further_consistent_moduli=0 pair=no
+CERT matchings 13x13 value=985551712070804058411218159242791830989962084285336525184 moduli=47 product_bits=332 bound=forward bound_bits=328 further_consistent_moduli=0 pair=no
+CERT matchings 14x7 value=21762493574543413065681462115655 moduli=23 product_bits=178 bound=forward bound_bits=172 further_consistent_moduli=0 pair=no
+CERT matchings 14x4 value=19456587283274260 moduli=11 product_bits=88 bound=forward bound_bits=81 further_consistent_moduli=0 pair=no
+CERT matchings 14x14 value=5321440664774957636000821247368681937742475133587936438219049904820 moduli=36 product_bits=267 bound=block 7+7 rows bound_bits=263 further_consistent_moduli=0 pair=no
+CERT matchings 15x7 value=5227334545220818004666012653123984 moduli=25 product_bits=192 bound=forward bound_bits=185 further_consistent_moduli=0 pair=no
+CERT matchings 15x8 value=1402011489812001558214389577669371043184 moduli=29 product_bits=221 bound=forward bound_bits=218 further_consistent_moduli=0 pair=no
+CERT matchings 15x4 value=337931340968758491 moduli=11 product_bits=88 bound=forward bound_bits=87 further_consistent_moduli=0 pair=no
+CERT matchings 15x15 value=167153445154680527256200380908367409237398223944818047989484539840923446653176 moduli=42 product_bits=304 bound=block 7+8 rows bound_bits=301 further_consistent_moduli=0 pair=no
+CERT maximal 3x3 value=10 moduli=2^64,2^64-1 bound=matchings of the same board bound_bits=6 further_consistent_moduli=0
+CERT maximal 4x4 value=538 moduli=2^64,2^64-1 bound=matchings of the same board bound_bits=14 further_consistent_moduli=0
+CERT maximal 5x5 value=94868 moduli=2^64,2^64-1 bound=matchings of the same board bound_bits=23 further_consistent_moduli=0
+CERT maximal 6x6 value=59059198 moduli=2^64,2^64-1 bound=matchings of the same board bound_bits=35 further_consistent_moduli=0
+CERT maximal 7x7 value=167292764792 moduli=2^64,2^64-1 bound=matchings of the same board bound_bits=49 further_consistent_moduli=0
+CERT maximal 8x8 value=2817200655710536 moduli=2^64,2^64-1 bound=matchings of the same board bound_bits=66 further_consistent_moduli=0
+CERT maximal 9x9 value=188546271519433460868 moduli=2^64,2^64-1 bound=matchings of the same board bound_bits=86 further_consistent_moduli=10
+CERT maximal 10x10 value=49109604884740910311686484 moduli=14 product_bits=111 bound=matchings of the same board bound_bits=108 further_consistent_moduli=1 pair=no
+CERT dom 3x3 value=131 moduli=2^64,2^64-1 bound=2^cells bound_bits=10 further_consistent_moduli=0
+CERT dom 4x4 value=29797 moduli=2^64,2^64-1 bound=2^cells bound_bits=17 further_consistent_moduli=0
+CERT dom 5x5 value=13193525 moduli=2^64,2^64-1 bound=2^cells bound_bits=26 further_consistent_moduli=0
+CERT dom 6x6 value=20887111133 moduli=2^64,2^64-1 bound=2^cells bound_bits=37 further_consistent_moduli=0
+CERT dom 7x7 value=140629309631387 moduli=2^64,2^64-1 bound=2^cells bound_bits=50 further_consistent_moduli=0
+CERT dom 8x8 value=3967227644736410265 moduli=2^64,2^64-1 bound=2^cells bound_bits=65 further_consistent_moduli=0
+CERT dom 9x9 value=449972212664372225366189 moduli=2^64,2^64-1 bound=2^cells bound_bits=82 further_consistent_moduli=0
+CERT dom 10x10 value=202752342144738857809669295107 moduli=13 product_bits=103 bound=2^cells bound_bits=100 further_consistent_moduli=4 pair=no
+CERT perfect 4x4 value=16 moduli=1 product_bits=9 bound=Bregman bound_bits=7 further_consistent_moduli=0 pair=no
+CERT near 5x5 value=644 moduli=3 product_bits=24 bound=Bregman, one cell removed bound_bits=17 further_consistent_moduli=0 pair=no
+CERT perfect 6x6 value=10304 moduli=3 product_bits=24 bound=Bregman bound_bits=22 further_consistent_moduli=0 pair=no
+CERT near 7x7 value=65113608 moduli=5 product_bits=40 bound=Bregman, one cell removed bound_bits=37 further_consistent_moduli=0 pair=no
+CERT perfect 8x8 value=2849759680 moduli=6 product_bits=48 bound=Bregman bound_bits=44 further_consistent_moduli=0 pair=no
+CERT near 9x9 value=118928612871184 moduli=8 product_bits=64 bound=Bregman, one cell removed bound_bits=64 further_consistent_moduli=0 pair=no
+CERT perfect 10x10 value=58888109421793792 moduli=10 product_bits=80 bound=Bregman bound_bits=74 further_consistent_moduli=0 pair=no
+CERT near 11x11 value=39590349016156548270368 moduli=13 product_bits=103 bound=Bregman, one cell removed bound_bits=98 further_consistent_moduli=0 pair=no
+CERT perfect 12x12 value=110398330187352570951589120 moduli=15 product_bits=118 bound=Bregman bound_bits=112 further_consistent_moduli=0 pair=no
+CERT near 13x13 value=978701703679153013743261536381760 moduli=18 product_bits=141 bound=Bregman, one cell removed bound_bits=140 further_consistent_moduli=0 pair=no
+CERT perfect 14x14 value=22955481585504112054668992845410625536 moduli=21 product_bits=163 bound=Bregman bound_bits=157 further_consistent_moduli=0 pair=no
+CERT near 15x15 value=2604182420189498182846630609133889254417924736 moduli=25 product_bits=192 bound=Bregman, one cell removed bound_bits=190 further_consistent_moduli=0 pair=no
+CERTDONE 2026-12-15T00:48:42+09:00 max_n=15 rows=41 new=14

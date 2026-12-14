@@ -1,0 +1,6 @@
+n=1 a(n)=1 peak_states=1 time=0.00s
+n=2 a(n)=1 peak_states=1 time=0.00s
+n=3 a(n)=10 peak_states=32 time=0.00s
+n=4 a(n)=538 peak_states=1118 time=0.00s
+n=5 a(n)=94868 peak_states=23282 time=0.02s
+n=6 a(n)=59059198 peak_states=441719 time=0.91s

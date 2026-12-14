@@ -1,0 +1,4 @@
+dp_b_n7: exit=0 wall=4.5s peakWS=0.38GB
+dp_b_n8: exit=0 wall=72.2s peakWS=3.00GB
+dp_a_n7: exit=0 wall=13.3s peakWS=1.04GB
+dp_a_n8: exit=0 wall=242.0s peakWS=8.26GB
