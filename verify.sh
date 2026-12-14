@@ -2,8 +2,8 @@
 # Build the four programs and re-check them against brute force, against published values, and
 # against the new values reported in README.md.  Needs only rustc (no crates) and bash.
 #
-#   bash verify.sh          under half an hour on 4 cores, under 3 GB of memory
-#   bash verify.sh full     adds the 7x7 corner class by enumeration and the 9x9 boards (10 GB, 16 cores: ~15 min more)
+#   bash verify.sh          about a quarter of an hour on 4 cores, under 3 GB of memory
+#   bash verify.sh full     adds the 9x9 boards (10 GB of memory)
 #
 # Every line printed by the programs is kept in verify.log; the script stops at the first mismatch.
 set -u
@@ -43,7 +43,7 @@ selftest() {
 H="$B/hc.exe"; E="$B/enumhc.exe"; K="$B/km.exe"
 
 say "== cycle programs against brute force and published closed-tour counts"
-selftest $H selftest 2000 7
+selftest $H selftest 3000 7
 expect 1   $H lc 3
 expect 16  $H lc 4
 expect 120 $H lc 5
@@ -65,6 +65,7 @@ expect 31895664  $H dp 7 7 1,1
 expect 15509512  $H dp 7 7 1,3
 expect 11608996  $H dp 7 7 2,2
 expect 93075384  $H dp 7 7 3,3
+expect 682189688 $E 7 7 "$T" 0,0
 expect 51285696  $E 7 7 "$T" 0,2
 expect 31895664  $E 7 7 "$T" 1,1
 expect 15509512  $E 7 7 "$T" 1,3
@@ -97,8 +98,7 @@ say "== residues of larger new values (one-byte passes)"
 expect 103 $K fast8 12 12 all2 251 "$T"   # 1063728448589768645046659074865171480315387206064 mod 251
 
 if [ "$MODE" = "full" ]; then
-  say "== full: corner class by enumeration, 9x9 boards"
-  expect 682189688 $E 7 7 "$T" 0,0
+  say "== full: 9x9 boards"
   expect 188546271519433460868      $K count 9 9 maximal "$T"
   expect 449972212664372225366189   $K count 9 9 dom "$T"
   expect 51516890628947512147926356 $K count 9 9 all "$T"

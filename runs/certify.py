@@ -41,7 +41,8 @@ MODS = [256, 255, 253, 251, 247, 241, 239, 233, 229, 227, 223, 217, 211, 199, 19
         167, 163, 157, 151, 149, 139, 137, 131, 127, 113, 109, 107, 103, 101, 97, 89, 83, 79, 73, 71, 67, 61,
         59, 53, 47, 43, 41, 37, 29]
 assert all(gcd(a, b) == 1 for i, a in enumerate(MODS) for b in MODS[i + 1:])
-RESIDUE_LOGS = ["n10.log", "n10_extra.log", "base2.log", "u8_maximal_9x9.log", "final_km.log", "cert.log"]
+RESIDUE_LOGS = ["n10.log", "n10_extra.log", "base2.log", "u8_maximal_9x9.log", "final_km.log", "crosscheck_a.log",
+                "crosscheck_b.log", "cert.log"]
 COUNT_LOGS = ["validate.log", "mm_n8.log", "mm_n9.log", "mm3_n7_n8.log", "n10.log", "n10_extra.log",
               "mm_transpose.log", "final_km.log", "cert.log"]
 TAG2Q = {"All": "matchings", "All2": "matchings", "Maximal": "maximal", "Dom": "dom", "Perfect": "perfect",
@@ -313,20 +314,20 @@ def main():
         if n <= 9:
             v = certified_pair("dom", n, n, bound, "2^cells")
         else:
-            v = certified("dom", n, n, lambda p, b=bound: p > b, "2^cells", n * n)
+            v = certified("dom", n, n, lambda p, b=bound: p > b, "2^cells", bound.bit_length())
         record("dom", n, v, ("dom", n, n))
     # maximum matchings: perfect (n even) or one cell unmatched (n odd), n >= 4
     for n in range(4, max_n + 1):
         if n % 2 == 0:
             b = min(bregman_pow(n, n, 0), bregman_pow(n, n, 1))
-            v = certified("perfect", n, n, lambda p, b=b: p ** 840 > b, "Bregman", b.bit_length() // 840 + 1)
+            v = certified("perfect", n, n, lambda p, b=b: p ** 840 > b, "Bregman", (b.bit_length() - 1) // 840 + 1)
             record("maximum", n, v, ("perfect", n, n))
         else:
             minority = 1  # cells with (r+c) odd: (n*n-1)/2 of them
             m = (n * n - 1) // 2
             b = (m + 1) ** 840 * bregman_pow(n, n, minority)
             v = certified("near", n, n, lambda p, b=b: p ** 840 > b, "Bregman, one cell removed",
-                          b.bit_length() // 840 + 1)
+                          (b.bit_length() - 1) // 840 + 1)
             record("maximum", n, v, ("near", n, n))
     OUT.parent.mkdir(exist_ok=True)
     tmp = OUT.with_suffix(".tmp")

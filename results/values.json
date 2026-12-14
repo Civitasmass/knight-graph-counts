@@ -1,5 +1,5 @@
 {
- "written": "2026-12-15T00:48:42+09:00",
+ "written": "2026-12-15T01:39:14+09:00",
  "max_n": 15,
  "moduli_order": [
   256,
@@ -1277,7 +1277,7 @@
    "product_bits": 103,
    "value_bits": 98,
    "bound": "2^cells",
-   "bound_bits": 100,
+   "bound_bits": 101,
    "further_consistent_moduli": [
     199,
     197,
@@ -3187,7 +3187,7 @@
    "product_bits": 103,
    "value_bits": 98,
    "bound": "2^cells",
-   "bound_bits": 100,
+   "bound_bits": 101,
    "further_consistent_moduli": [
     199,
     197,

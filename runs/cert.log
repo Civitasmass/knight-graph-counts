@@ -424,3 +424,51 @@ CERT near 13x13 value=978701703679153013743261536381760 moduli=18 product_bits=1
 CERT perfect 14x14 value=22955481585504112054668992845410625536 moduli=21 product_bits=163 bound=Bregman bound_bits=157 further_consistent_moduli=0 pair=no
 CERT near 15x15 value=2604182420189498182846630609133889254417924736 moduli=25 product_bits=192 bound=Bregman, one cell removed bound_bits=190 further_consistent_moduli=0 pair=no
 CERTDONE 2026-12-15T00:48:42+09:00 max_n=15 rows=41 new=14
+# 2026-12-15T01:39:14+09:00 certify start max_n=15 exe=F:\git\bussiness-test\build\km.exe residue sets=53 64-bit results=33
+CERT matchings 3x3 value=47 moduli=1 product_bits=9 bound=forward bound_bits=7 further_consistent_moduli=0 pair=yes
+CERT matchings 4x4 value=8617 moduli=3 product_bits=24 bound=forward bound_bits=19 further_consistent_moduli=0 pair=yes
+CERT matchings 5x5 value=4437215 moduli=5 product_bits=40 bound=forward bound_bits=35 further_consistent_moduli=0 pair=yes
+CERT matchings 6x6 value=18283403428 moduli=7 product_bits=56 bound=forward bound_bits=55 further_consistent_moduli=0 pair=yes
+CERT matchings 7x7 value=478131755555352 moduli=11 product_bits=88 bound=forward bound_bits=80 further_consistent_moduli=0 pair=yes
+CERT matchings 8x8 value=65146261730656227552 moduli=14 product_bits=111 bound=forward bound_bits=110 further_consistent_moduli=0 pair=yes
+CERT matchings 9x9 value=51516890628947512147926356 moduli=19 product_bits=148 bound=forward bound_bits=144 further_consistent_moduli=0 pair=yes
+CERT matchings 10x10 value=244151636345172523021724077440553 moduli=24 product_bits=185 bound=forward bound_bits=183 further_consistent_moduli=0 pair=no
+CERT matchings 11x11 value=6697138334086551576618194527162685383161 moduli=30 product_bits=227 bound=forward bound_bits=226 further_consistent_moduli=0 pair=no
+CERT matchings 12x12 value=1063728448589768645046659074865171480315387206064 moduli=38 product_bits=280 bound=forward bound_bits=275 further_consistent_moduli=0 pair=no
+CERT matchings 13x13 value=985551712070804058411218159242791830989962084285336525184 moduli=47 product_bits=332 bound=forward bound_bits=328 further_consistent_moduli=0 pair=no
+CERT matchings 14x7 value=21762493574543413065681462115655 moduli=23 product_bits=178 bound=forward bound_bits=172 further_consistent_moduli=0 pair=no
+CERT matchings 14x4 value=19456587283274260 moduli=11 product_bits=88 bound=forward bound_bits=81 further_consistent_moduli=0 pair=no
+CERT matchings 14x14 value=5321440664774957636000821247368681937742475133587936438219049904820 moduli=36 product_bits=267 bound=block 7+7 rows bound_bits=263 further_consistent_moduli=0 pair=no
+CERT matchings 15x7 value=5227334545220818004666012653123984 moduli=25 product_bits=192 bound=forward bound_bits=185 further_consistent_moduli=0 pair=no
+CERT matchings 15x8 value=1402011489812001558214389577669371043184 moduli=29 product_bits=221 bound=forward bound_bits=218 further_consistent_moduli=0 pair=no
+CERT matchings 15x4 value=337931340968758491 moduli=11 product_bits=88 bound=forward bound_bits=87 further_consistent_moduli=0 pair=no
+CERT matchings 15x15 value=167153445154680527256200380908367409237398223944818047989484539840923446653176 moduli=42 product_bits=304 bound=block 7+8 rows bound_bits=301 further_consistent_moduli=0 pair=no
+CERT maximal 3x3 value=10 moduli=2^64,2^64-1 bound=matchings of the same board bound_bits=6 further_consistent_moduli=0
+CERT maximal 4x4 value=538 moduli=2^64,2^64-1 bound=matchings of the same board bound_bits=14 further_consistent_moduli=0
+CERT maximal 5x5 value=94868 moduli=2^64,2^64-1 bound=matchings of the same board bound_bits=23 further_consistent_moduli=0
+CERT maximal 6x6 value=59059198 moduli=2^64,2^64-1 bound=matchings of the same board bound_bits=35 further_consistent_moduli=0
+CERT maximal 7x7 value=167292764792 moduli=2^64,2^64-1 bound=matchings of the same board bound_bits=49 further_consistent_moduli=0
+CERT maximal 8x8 value=2817200655710536 moduli=2^64,2^64-1 bound=matchings of the same board bound_bits=66 further_consistent_moduli=0
+CERT maximal 9x9 value=188546271519433460868 moduli=2^64,2^64-1 bound=matchings of the same board bound_bits=86 further_consistent_moduli=10
+CERT maximal 10x10 value=49109604884740910311686484 moduli=14 product_bits=111 bound=matchings of the same board bound_bits=108 further_consistent_moduli=1 pair=no
+CERT dom 3x3 value=131 moduli=2^64,2^64-1 bound=2^cells bound_bits=10 further_consistent_moduli=0
+CERT dom 4x4 value=29797 moduli=2^64,2^64-1 bound=2^cells bound_bits=17 further_consistent_moduli=0
+CERT dom 5x5 value=13193525 moduli=2^64,2^64-1 bound=2^cells bound_bits=26 further_consistent_moduli=0
+CERT dom 6x6 value=20887111133 moduli=2^64,2^64-1 bound=2^cells bound_bits=37 further_consistent_moduli=0
+CERT dom 7x7 value=140629309631387 moduli=2^64,2^64-1 bound=2^cells bound_bits=50 further_consistent_moduli=0
+CERT dom 8x8 value=3967227644736410265 moduli=2^64,2^64-1 bound=2^cells bound_bits=65 further_consistent_moduli=0
+CERT dom 9x9 value=449972212664372225366189 moduli=2^64,2^64-1 bound=2^cells bound_bits=82 further_consistent_moduli=0
+CERT dom 10x10 value=202752342144738857809669295107 moduli=13 product_bits=103 bound=2^cells bound_bits=101 further_consistent_moduli=4 pair=no
+CERT perfect 4x4 value=16 moduli=1 product_bits=9 bound=Bregman bound_bits=7 further_consistent_moduli=0 pair=no
+CERT near 5x5 value=644 moduli=3 product_bits=24 bound=Bregman, one cell removed bound_bits=17 further_consistent_moduli=0 pair=no
+CERT perfect 6x6 value=10304 moduli=3 product_bits=24 bound=Bregman bound_bits=22 further_consistent_moduli=0 pair=no
+CERT near 7x7 value=65113608 moduli=5 product_bits=40 bound=Bregman, one cell removed bound_bits=37 further_consistent_moduli=0 pair=no
+CERT perfect 8x8 value=2849759680 moduli=6 product_bits=48 bound=Bregman bound_bits=44 further_consistent_moduli=0 pair=no
+CERT near 9x9 value=118928612871184 moduli=8 product_bits=64 bound=Bregman, one cell removed bound_bits=64 further_consistent_moduli=0 pair=no
+CERT perfect 10x10 value=58888109421793792 moduli=10 product_bits=80 bound=Bregman bound_bits=74 further_consistent_moduli=0 pair=no
+CERT near 11x11 value=39590349016156548270368 moduli=13 product_bits=103 bound=Bregman, one cell removed bound_bits=98 further_consistent_moduli=0 pair=no
+CERT perfect 12x12 value=110398330187352570951589120 moduli=15 product_bits=118 bound=Bregman bound_bits=112 further_consistent_moduli=0 pair=no
+CERT near 13x13 value=978701703679153013743261536381760 moduli=18 product_bits=141 bound=Bregman, one cell removed bound_bits=140 further_consistent_moduli=0 pair=no
+CERT perfect 14x14 value=22955481585504112054668992845410625536 moduli=21 product_bits=163 bound=Bregman bound_bits=157 further_consistent_moduli=0 pair=no
+CERT near 15x15 value=2604182420189498182846630609133889254417924736 moduli=25 product_bits=192 bound=Bregman, one cell removed bound_bits=190 further_consistent_moduli=0 pair=no
+CERTDONE 2026-12-15T01:39:14+09:00 max_n=15 rows=41 new=14

@@ -1,0 +1,40 @@
+# 2026-12-15T01:16:56+09:00 run_postaudit start
+A R=14 C=14 M=4611686018427387847 result=723543375869330322 other_nonzero=0 secs=231.9   [wall 232s]
+CHECK independent dense_mod.rs, matchings 14x14 mod 62-bit prime: 723543375869330322 OK
+DB R=14 C=14 D=0 M=4611686018427387847 res_f0=1623523476621439929 res_f1=0 other_nonzero=0 secs=91.0   [wall 91s]
+CHECK independent dense_b.rs, perfect matchings 14x14 mod 62-bit prime: 1623523476621439929 OK
+pass8 15x15 mode=Near mod=251 residue=67 threads=8 secs=220.94   [wall 221s]
+CHECK plain pass, matchings missing one cell 15x15 mod 251: 67 OK
+pass8 15x15 mode=All2 mod=251 residue=133 threads=8 secs=220.26   [wall 220s]
+CHECK plain pass, matchings 15x15 mod 251: 133 OK
+fast8 9x9 mode=Maximal mod=256 residue=132 threads=8 kc=6 secs=3.66   [wall 4s]
+CHECK km chunked pass, maximal matchings 9x9 mod 256: 132 OK
+fast8 9x9 mode=Maximal mod=255 residue=108 threads=8 kc=6 secs=3.58   [wall 4s]
+CHECK km chunked pass, maximal matchings 9x9 mod 255: 108 OK
+fast8 9x9 mode=Maximal mod=253 residue=125 threads=8 kc=6 secs=3.68   [wall 4s]
+CHECK km chunked pass, maximal matchings 9x9 mod 253: 125 OK
+fast8 9x9 mode=Maximal mod=251 residue=52 threads=8 kc=6 secs=3.65   [wall 4s]
+CHECK km chunked pass, maximal matchings 9x9 mod 251: 52 OK
+fast8 9x9 mode=Maximal mod=247 residue=118 threads=8 kc=6 secs=4.13   [wall 4s]
+CHECK km chunked pass, maximal matchings 9x9 mod 247: 118 OK
+fast8 9x9 mode=Maximal mod=241 residue=60 threads=8 kc=6 secs=4.35   [wall 4s]
+CHECK km chunked pass, maximal matchings 9x9 mod 241: 60 OK
+fast8 9x9 mode=Maximal mod=239 residue=7 threads=8 kc=6 secs=4.33   [wall 5s]
+CHECK km chunked pass, maximal matchings 9x9 mod 239: 7 OK
+fast8 9x9 mode=Maximal mod=233 residue=222 threads=8 kc=6 secs=4.29   [wall 4s]
+CHECK km chunked pass, maximal matchings 9x9 mod 233: 222 OK
+fast8 9x9 mode=Maximal mod=229 residue=187 threads=8 kc=6 secs=4.09   [wall 4s]
+CHECK km chunked pass, maximal matchings 9x9 mod 229: 187 OK
+fast8 9x9 mode=Maximal mod=227 residue=12 threads=8 kc=6 secs=3.68   [wall 4s]
+CHECK km chunked pass, maximal matchings 9x9 mod 227: 12 OK
+fast8 10x10 mode=All mod=256 residue=41 threads=8 kc=6 secs=57.41   [wall 57s]
+CHECK km chunked pass, all matchings (base 3) 10x10 mod 256: 41 OK
+fast8 10x10 mode=Maximal mod=251 residue=130 threads=8 kc=5 secs=50.27   [wall 50s]
+CHECK chunked pass with 5-digit chunks, maximal matchings 10x10 mod 251: 130 OK
+fast8 10x10 mode=Dom mod=251 residue=166 threads=8 kc=5 secs=36.98   [wall 37s]
+CHECK chunked pass with 5-digit chunks, dominating sets 10x10 mod 251: 166 OK
+pass8 10x10 mode=Maximal mod=251 residue=130 threads=8 secs=183.24   [wall 183s]
+CHECK plain pass, maximal matchings 10x10 mod 251: 130 OK
+pass8 10x10 mode=Dom mod=251 residue=166 threads=8 secs=130.57   [wall 131s]
+CHECK plain pass, dominating sets 10x10 mod 251: 166 OK
+POSTAUDIT_DONE 2026-12-15T01:38:00+09:00

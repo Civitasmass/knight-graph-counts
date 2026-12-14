@@ -47,7 +47,8 @@ have not been submitted to the OEIS (see below).
   [`src/enumhc.rs`](src/enumhc.rs) (lists the cycles one by one) for the six symmetry classes.
 - **Matchings, maximum and maximal matchings, dominating sets.** [`src/km.rs`](src/km.rs): cells in row-major
   order, one digit (base 2 or 3) per cell for the last $2n+1$ cells, and a table of $2^{2n+1}$ or $3^{2n+1}$
-  counters that is transformed **in place** (the slot of cell $p-(2n+1)$ is free exactly when cell $p$ needs it).
+  counters (one more binary digit when exactly one cell is left unmatched) that is transformed **in place**
+  (the slot of cell $p-(2n+1)$ is free exactly when cell $p$ needs it).
   Counters are residues: two 64-bit passes for small boards, one-byte passes modulo $m \le 256$ for the large
   tables (10.5 GB for $3^{21}$), combined by the Chinese remainder theorem.
 - **Exactness.** A value rebuilt from residues is exact once the product of the moduli exceeds a proven upper
@@ -58,29 +59,34 @@ have not been submitted to the OEIS (see below).
 
 ## Evidence
 
-- Every term that was already in the OEIS is reproduced (matchings $n \le 11$, maximum matchings $n \le 10$,
-  maximal matchings $n \le 6$, dominating sets $n \le 9$, longest cycles $n \le 6$).
+- The terms that were already in the OEIS are reproduced (matchings $n \le 11$, maximum matchings
+  $3 \le n \le 10$, maximal matchings $n \le 6$, dominating sets $n \le 9$, longest cycles $3 \le n \le 6$).
 - The cycle programs reproduce published closed-tour counts (5x6, 6x6, 5x8, 6x7, 6x8, 7x8) and three terms of
   Knuth's A383663, one of which is the 7 x 7 board without a corner (682189688).
 - Brute force: 3000 random boards for `hc`; every board up to 30 cells, six modes, 2530 comparisons for `km`.
 - Transposed boards (same count, different table width) agree.
 - **Independent recomputation** by two further AI agents that were given only the definitions and the published
-  terms and were forbidden to read this code: maximal matchings $n = 7, 8$; matchings $n = 12, 13$; maximum
-  matchings $n = 11, 12, 13$. Their programs, logs and reports are in [`indep/`](indep/).
-- **Not** recomputed by a second implementation: maximal matchings $n = 9, 10$; dominating sets $n = 10$;
-  matchings $n = 14, 15$; maximum matchings $n = 14, 15$.
+  terms and were instructed not to read this code: maximal matchings $n = 7, 8$; matchings $n = 12, 13$; maximum
+  matchings $n = 11, 12, 13$. Their programs, logs and reports are in [`indep/`](indep/). Run unchanged on
+  14 x 14 afterwards, their programs also give the residues of matchings and maximum matchings for $n = 14$
+  modulo a 62-bit prime (`runs/postaudit.log`).
+- Plain (not chunked) evaluation for one modulus at full size: 10 x 10 maximal matchings and dominating sets,
+  15 x 15 matchings and matchings missing one cell (`runs/postaudit.log`).
+- **Not** checked by an independently written program: maximal matchings $n = 9, 10$; dominating sets
+  $n = 10$; matchings and maximum matchings $n = 15$.
 
 ## Reproduce
 
 Needs `rustc` (no crates) and `bash`.
 
 ```bash
-bash verify.sh         # under half an hour on 4 cores, under 3 GB
-bash verify.sh full    # adds the 7x7 corner class by enumeration and the 9x9 boards (10 GB)
+bash verify.sh         # about a quarter of an hour on 4 cores, under 3 GB
+bash verify.sh full    # adds the 9x9 boards (10 GB)
 ```
 
-`verify.sh` builds the programs, repeats the self-tests and the comparisons with published values, recomputes
-the 7 x 7 cycle counts with both programs and several of the new values, and stops at the first mismatch. The
+`verify.sh` builds `hc`, `enumhc` and `km`, repeats the self-tests, compares with a selection of the published
+values, recomputes the six class counts of the 7 x 7 board with both programs and several of the new values,
+and stops at the first mismatch. The
 large runs are driven by the scripts in `runs/` (written for Windows; they call `build/*.exe` and wait for free
 memory):
 
@@ -108,17 +114,21 @@ python runs/make_tables.py          # RESULTS.md and the tables of the paper
 | `paper/` | LaTeX source and PDF of the preprint |
 
 Binaries named `mm3.exe` in some logs were an intermediate build of `src/mm.rs`; everything they produced was
-obtained again with the sources in this repository (`runs/final_km.log`, `runs/validate.log`).
+obtained again with the sources in this repository (`runs/final_km.log`, `runs/postaudit.log`,
+`runs/validate.log`).
 
 ## Who did what
 
 Jing Qian (`Civitasmass`) opened a Claude Code session without a task in mind and asked the model whether there
 was anything it would like to do. Everything in this repository followed from the model's answer: Claude
-(Anthropic; model "Mythos 5.2") proposed to look in the OEIS for sequences that needed more terms, searched it,
+Mythos 5.2 (Anthropic) proposed to look in the OEIS for sequences that needed more terms, searched it,
 chose these five sequences, wrote the programs, designed and ran the checks, commissioned the two independent
 recomputations (separate instances of Claude Sonnet that were told not to read its code or results), and wrote the
-preprint and this README. Jing Qian supplied the computer, decided that the results should be published and
-where, and is responsible for the publication.
+preprint and this README. Before publication the paper, the code and the logs were audited by a model from a
+different developer (Gemini 4 Carbon); its report and the changes made in response are in `reports/`. Jing Qian
+supplied the computer and its working environment (including standing rules on verification and record keeping
+that the session followed), decided that the results should be published and where, and is responsible for
+the publication.
 
 The values were not submitted to the OEIS: its policy on AI-assisted contributions
 (<https://oeis.org/wiki/Use_of_AI_for_OEIS_Submissions>) asks for more direct human authorship than this work

@@ -83,4 +83,4 @@ a(7) = **3468176392** cycles through 48 cells (none through 49).
 | 7 | 140629309631387 | in OEIS | 2^64 and 2^64-1, product 128 bits > bound "2^cells" (50 bits) |
 | 8 | 3967227644736410265 | in OEIS | 2^64 and 2^64-1, product 128 bits > bound "2^cells" (65 bits) |
 | 9 | 449972212664372225366189 | in OEIS | 2^64 and 2^64-1, product 128 bits > bound "2^cells" (82 bits) |
-| 10 | 202752342144738857809669295107 | **new** | 13 moduli, product 103 bits > bound "2^cells" (100 bits) |
+| 10 | 202752342144738857809669295107 | **new** | 13 moduli, product 103 bits > bound "2^cells" (101 bits) |

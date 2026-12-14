@@ -1,6 +1,6 @@
 # LEDGER: counts on knight graphs
 
-Working ledger of the session that produced this repository. State written 2026-12-15 00:34 JST (clock read
+Working ledger of the session that produced this repository. State written 2026-12-15 01:40 JST (clock read
 with `TZ=JST-9 date`). Values: `RESULTS.md` and `results/values.json`. Dated reports with full commands:
 `reports/`. Raw logs: `runs/`.
 
@@ -57,20 +57,38 @@ $K_n$ = knight graph of the $n \times n$ board.
 - `indep/mm/`: maximal matchings a(1..8), two programs (Rust, C++) | a(7), a(8) equal to ours
   (`indep/mm/RESULT.md`) | a(9), a(10) by an independent program | not attempted (memory cap given to the agent)
 - `indep/pm/`: matchings a(1..13), maximum matchings a(1..13) | a(12), a(13) and a(11), a(12), a(13) equal to
-  ours (`indep/pm/RESULT.md`) | a(14), a(15) by an independent program | not attempted
+  ours (`indep/pm/RESULT.md`) | a(14): see the audit section below; a(15) by an independent program
+  | a(15) not attempted
 
 ### One-command check
-- `bash verify.sh` (builds, self-tests, published values, both 7 x 7 computations, several new values)
-  | local trial: `runs/verify_local_run.txt` | - | also runs in CI (`.github/workflows/verify.yml`)
+- `bash verify.sh` (builds, self-tests, a selection of published values, the six 7 x 7 class counts with both
+  programs, several new values) | local trial of the first version: `runs/verify_local_run.txt`; CI run on
+  GitHub (Linux, rustc 1.100.1) passed in 10 minutes for the first commit | - | runs in CI on every push
+
+### Audit by another model family, and the checks it prompted
+- Gemini 4 Carbon read the paper, code and logs (`reports/audit_brief_carbon.md` ->
+  `reports/2026-12-15_audit_carbon.md`) | no error found in any value; about a dozen sentences corrected
+  (`reports/2026-12-15_audit_response.md`) | a second audit round after the corrections was not run | -
+- `runs/run_postaudit.py`, one job at a time: independent programs `indep/pm/dense_mod`, `dense_b` on
+  14 x 14 mod a 62-bit prime; plain (not chunked) pass mod 251 for 10 x 10 maximal matchings and dominating
+  sets and 15 x 15 matchings and one-cell-unmatched; chunked pass with 5-digit chunks at 10 x 10; residues
+  of an intermediate build recomputed with `km.exe` | all 19 comparisons agree (`runs/postaudit.log`)
+  | the independent programs at 15 x 15 (17 GB and 34 GB with their 64-bit counters) | not run
+- `indep/mm/dp_b.exe 9` (independent C++ program for maximal matchings) | no result: stopped at step 50 of 81
+  with 139 M states when memory ran out (`runs/dp_b_n9_attempt.log`); this run also caused the session's
+  memory protection to end two other background jobs, which were then rerun one at a time
+  | the same program with about 26 GB free, or a disk-backed table | needs more free memory than this
+  machine had (about 23 GiB)
 
 ## Inferred (each with the cheapest test that could falsify it)
 - The new values were not in the OEIS: the five entries were fetched live on 2026-12-14 23:43 JST and ended
   at n = 6, 6, 9, 11, 10; searches of the OEIS and of the web for the new numbers on 2026-12-14 and 12-15
   found only Knuth's 682189688. Falsifier: fetch the entries again.
-- Maximal matchings a(9), a(10), dominating sets a(10), matchings a(14), a(15), maximum matchings a(14),
-  a(15) are correct: they come from one program and rest on its checks (published terms, brute force on
-  small boards, transposed boards, certificates), not on a second implementation. Falsifier: an independent
-  program for any of them.
+- Maximal matchings a(9), a(10), dominating sets a(10), matchings a(15), maximum matchings a(15) are
+  correct: they come from one program and rest on its checks (published terms, brute force on small boards,
+  transposed boards, plain against chunked pass, certificates), not on a second implementation; for
+  matchings and maximum matchings a(14) the independent check is modulo one 62-bit prime. Falsifier: an
+  independent program for any of them.
 
 ## Not tried (neighbours of the above, no measurement behind them)
 - A289204 paths in $K_n$ (6 terms in the OEIS): needs `hc.rs` extended to unused cells and path ends.
