@@ -80,8 +80,9 @@ have not been submitted to the OEIS (see below).
 Needs `rustc` (no crates) and `bash`.
 
 ```bash
-bash verify.sh         # about a quarter of an hour on 4 cores, under 3 GB
-bash verify.sh full    # adds the 9x9 boards (10 GB)
+sha256sum -c SHA256SUMS   # sources and result files
+bash verify.sh            # 23 minutes on the 4-core CI machine, under 3 GB
+bash verify.sh full       # adds the 9x9 boards (10 GB)
 ```
 
 `verify.sh` builds `hc`, `enumhc` and `km`, repeats the self-tests, compares with a selection of the published

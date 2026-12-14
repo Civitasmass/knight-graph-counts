@@ -63,7 +63,8 @@ $K_n$ = knight graph of the $n \times n$ board.
 ### One-command check
 - `bash verify.sh` (builds, self-tests, a selection of published values, the six 7 x 7 class counts with both
   programs, several new values) | local trial of the first version: `runs/verify_local_run.txt`; CI run on
-  GitHub (Linux, rustc 1.100.1) passed in 10 minutes for the first commit | - | runs in CI on every push
+  GitHub (Linux, rustc 1.100.1) passed in 10 minutes for the first commit and in 23 minutes once the corner
+  class was enumerated by default | - | runs in CI on every push
 
 ### Audit by another model family, and the checks it prompted
 - Gemini 4 Carbon read the paper, code and logs (`reports/audit_brief_carbon.md` ->

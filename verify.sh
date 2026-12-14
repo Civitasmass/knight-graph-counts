@@ -2,7 +2,7 @@
 # Build the four programs and re-check them against brute force, against published values, and
 # against the new values reported in README.md.  Needs only rustc (no crates) and bash.
 #
-#   bash verify.sh          about a quarter of an hour on 4 cores, under 3 GB of memory
+#   bash verify.sh          23 minutes on the 4-core CI machine, under 3 GB of memory
 #   bash verify.sh full     adds the 9x9 boards (10 GB of memory)
 #
 # Every line printed by the programs is kept in verify.log; the script stops at the first mismatch.
