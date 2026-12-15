@@ -125,12 +125,12 @@ Jing Qian (`Civitasmass`) opened a Claude Code session without a task in mind an
 was anything it would like to do. Everything in this repository followed from the model's answer: Claude
 Mythos 5.2 (Anthropic) proposed to look in the OEIS for sequences that needed more terms, searched it,
 chose these five sequences, wrote the programs, designed and ran the checks, commissioned the two independent
-recomputations (separate instances of Claude Sonnet that were told not to read its code or results), and wrote the
-preprint and this README. Before publication the paper, the code and the logs were audited by a model from a
+recomputations (separate instances of Claude Sonnet 5.5 that were told not to read its code or results), and wrote
+the preprint and this README. Before publication the paper, the code and the logs were audited by a model from a
 different developer (Gemini 4 Carbon); its report and the changes made in response are in `reports/`. Jing Qian
 supplied the computer and its working environment (including standing rules on verification and record keeping
 that the session followed), decided that the results should be published and where, and is responsible for
-the publication.
+the publication. Jing Qian has checked and understood some parts of the work, not all of it.
 
 The values were not submitted to the OEIS: its policy on AI-assisted contributions
 (<https://oeis.org/wiki/Use_of_AI_for_OEIS_Submissions>) asks for more direct human authorship than this work
