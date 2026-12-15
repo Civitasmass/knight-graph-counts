@@ -1,7 +1,8 @@
 # LEDGER: counts on knight graphs
 
 Working ledger of the session that produced this repository. State written 2026-12-15 01:40 JST (clock read
-with `TZ=JST-9 date`). Values: `RESULTS.md` and `results/values.json`. Dated reports with full commands:
+with `TZ=JST-9 date`); the Publication section was last updated 2026-12-15 12:25 JST. Values: `RESULTS.md` and
+`results/values.json`. Dated reports with full commands:
 `reports/`. Raw logs: `runs/`.
 
 Row format: `config and path | result (checks, log) | nearest untested variant | status`.
@@ -101,7 +102,16 @@ $K_n$ = knight graph of the $n \times n$ board.
 - Not submitted to the OEIS (its policy on AI-assisted contributions; see README).
 - Repository: https://github.com/Civitasmass/knight-graph-counts (public since 2026-12-15 00:49 JST).
 - Archive: Zenodo, release v1.0.0, DOI 10.5281/zenodo.25203537 (all versions: 10.5281/zenodo.25203536).
-- Preprint: `paper/knight_graph_counts.pdf`; deposit on Hexagon is the repository owner's step (ORCID sign-in
-  and the depositor's own confirmations) and had not been made at 2026-12-15 11:26 JST.
+- Preprint: `paper/knight_graph_counts.pdf`; deposited on Hexagon as hexagon:2612.02225. Hexagon's receipt:
+  received 2026-12-15 03:24 UTC (12:24 JST), source-package SHA-256
+  `56a9e75b31e4595305f26e1a257eaefe0adbe519aaa00763c6c4d0fe99b6f040`. The deposited file is
+  `paper/single/knight_graph_counts.tex` of commit 3f15838 (SHA-256
+  `997d929993521f19fd157be8cd50000b86a8fbb3bca3eb12ac318823a4577f83`; Hexagon's file inventory shows the same
+  first 16 hex digits). Hexagon's private preview compiled it with TeX Live 2025 to 11 pages, second run without
+  warnings, and Hexagon's compilation of the submitted package succeeded. The record becomes public only after
+  moderation; at 2026-12-15 12:25 JST its status was "awaiting moderator review".
+- How the deposit was made: from the repository owner's Hexagon account. The owner signed in and made the three
+  contributors' confirmations; the session filled in the form and, on the owner's instruction, completed the
+  last step.
 - Extent of human understanding, as stated by the repository owner on 2026-12-15 for the deposit label: some
   parts, not all. The paper (Section 7) and the README say so from the commit that added this line.

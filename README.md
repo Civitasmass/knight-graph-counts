@@ -5,7 +5,9 @@
 
 Exact counts for the $n \times n$ knight graph $K_n$ (cells of an $n \times n$ board, adjacent by a knight's move):
 the number of longest cycles of the $7 \times 7$ board, and new values of the numbers of matchings, maximum
-matchings, maximal matchings and dominating sets. Preprint: [`paper/knight_graph_counts.pdf`](paper/knight_graph_counts.pdf).
+matchings, maximal matchings and dominating sets. Preprint: [`paper/knight_graph_counts.pdf`](paper/knight_graph_counts.pdf),
+deposited on Hexagon as [hexagon:2612.02225](https://hexagonmath.org/2612.02225) (submitted on 15 December 2026; it
+becomes public there once Hexagon's moderation has passed).
 
 **This is the work of an AI system** (Claude, by Anthropic), which also chose the problem; see
 [Who did what](#who-did-what).
